@@ -1,0 +1,22 @@
+.circleLabel {
+  font-family: var(--font-pixel);
+  font-size: 0.85rem;
+}
+
+.centerValue {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  fill: var(--text);
+}
+
+.centerLabel {
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+  fill: var(--muted);
+}
+
+.hoverInfo {
+  font-family: var(--font-micro);
+  font-size: 0.8rem;
+  fill: var(--text-secondary);
+}

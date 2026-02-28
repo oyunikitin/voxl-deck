@@ -1,0 +1,27 @@
+.switcher {
+  display: flex;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 2px;
+  gap: 2px;
+}
+
+.tab {
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+  padding: 8px 16px;
+  border-radius: calc(var(--radius) - 2px);
+  color: var(--muted);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.tab:hover {
+  color: var(--text);
+}
+
+.active {
+  background: var(--bg);
+  color: var(--color-voxl-blue);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}

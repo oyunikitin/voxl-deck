@@ -1,0 +1,335 @@
+.slide {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: var(--space-2xl) 0 var(--space-lg);
+}
+
+.headline {
+  font-family: var(--font-pixel);
+  font-size: 2rem;
+  color: var(--text);
+  margin-bottom: var(--space-sm);
+}
+
+.sub {
+  font-family: var(--font-body);
+  color: var(--text-secondary);
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Venn diagram */
+.vennSection {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-lg) 0;
+}
+
+.vennWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+}
+
+/* Player labels */
+.playerLabels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.playerLabel {
+  position: absolute;
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  pointer-events: auto;
+  cursor: default;
+  white-space: nowrap;
+}
+
+.playerDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.voxlCenter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--color-voxl-gold);
+  text-align: center;
+  text-shadow: 0 0 12px rgba(255, 215, 0, 0.4);
+  z-index: 2;
+}
+
+.voxlCenterSub {
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: var(--muted);
+  display: block;
+  margin-top: 2px;
+}
+
+/* Convergence callout */
+.convergenceCallout {
+  padding: var(--space-md);
+}
+
+.convergenceTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  margin-bottom: var(--space-sm);
+  color: var(--text);
+}
+
+.convergenceList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.convergenceItem {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.convergenceBottom {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text);
+  font-weight: 600;
+  margin-top: var(--space-sm);
+}
+
+/* Segment detail cards */
+.segmentGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .segmentGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.segmentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-sm);
+}
+
+.segmentLabel {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+}
+
+.segmentSize {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+}
+
+.segmentGrowth {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+.segmentPlayers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin: var(--space-sm) 0;
+}
+
+.segmentPlayerTag {
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: var(--surface-2);
+  color: var(--text-secondary);
+}
+
+.segmentAdvantage {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-top: var(--space-sm);
+  padding: var(--space-sm);
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+.signalItem {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.signalTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+/* Megatrends */
+.megatrendsSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.megatrendsTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+}
+
+.megatrendsRow {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-sm);
+}
+
+@media (max-width: 768px) {
+  .megatrendsRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.trendLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  margin-bottom: var(--space-xs);
+}
+
+.trendDetail {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* Market sizing bars */
+.sizingSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.sizingTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+}
+
+.sizingBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xs);
+}
+
+.sizingLabel {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  width: 140px;
+  flex-shrink: 0;
+}
+
+.sizingFill {
+  height: 20px;
+  border-radius: var(--radius);
+  transition: width var(--transition-slow);
+}
+
+.sizingValue {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+/* VR beachhead */
+.vrBeachhead {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .vrBeachhead {
+    grid-template-columns: 1fr;
+  }
+}
+
+.vrMetric {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.vrMetricLabel {
+  color: var(--text-secondary);
+}
+
+.vrMetricValue {
+  font-family: var(--font-pixel);
+  color: var(--color-voxl-gold);
+}
+
+.benchmarkMiniGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.benchmarkMini {
+  text-align: center;
+  padding: var(--space-sm);
+  background: var(--bg);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.benchmarkMiniName {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+}
+
+.benchmarkMiniDau {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--color-voxl-gold);
+}

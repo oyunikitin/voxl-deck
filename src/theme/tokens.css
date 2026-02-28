@@ -1,0 +1,74 @@
+:root {
+  /* ---- VOXL Brand (from Styling Guide) ---- */
+  --color-voxl-blue: #008CFF;
+  --color-voxl-gold: #FFD700;
+  --color-robot-teal: #7FDFDF;
+
+  /* ---- Backgrounds ---- */
+  --bg: #FFFFFF;
+  --bg-sky: linear-gradient(180deg, #0A3B8C 0%, #4DA6FF 100%);
+  --surface: #F5F5F5;
+  --surface-2: #EAEAEF;
+  --border: #E0E0E0;
+  --border-accent: #008CFF;
+
+  /* ---- Text ---- */
+  --text: #0F0F0F;
+  --text-secondary: #444444;
+  --muted: #888888;
+  --text-on-dark: #FFFFFF;
+
+  /* ---- Layer Colors ---- */
+  --color-layer-1: #FFD700;
+  --color-layer-2: #00CC66;
+  --color-layer-3: #9966FF;
+
+  /* ---- Data Viz Status ---- */
+  --color-confirmed: #00C853;
+  --color-target: #008CFF;
+  --color-assumption: #FF6B35;
+  --color-derived: #9B59B6;
+
+  /* ---- Risk / Scenario ---- */
+  --color-risk-high: #E74C3C;
+  --color-risk-medium: #F39C12;
+  --color-risk-low: #27AE60;
+  --color-base: #00D4AA;
+  --color-upside: #FFD700;
+  --color-downside: #FF4444;
+
+  /* ---- Revenue chain ---- */
+  --color-break: #FF3333;
+  --color-heal: #00CC66;
+  --color-money: #00CC66;
+
+  /* ---- Typography ---- */
+  --font-pixel: 'eagle', Arial, sans-serif;
+  --font-body: 'kappa', Arial, sans-serif;
+  --font-micro: 'misaki', 'eagle', monospace;
+
+  /* ---- Layout ---- */
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 4px 24px rgba(0, 0, 0, 0.12);
+
+  /* ---- Spacing (generous for readability) ---- */
+  --space-xs: 6px;
+  --space-sm: 12px;
+  --space-md: 20px;
+  --space-lg: 32px;
+  --space-xl: 44px;
+  --space-2xl: 48px;
+  --space-3xl: 80px;
+
+  /* ---- Slide ---- */
+  --slide-max-width: 1320px;
+  --nav-height: 60px;
+
+  /* ---- Transitions ---- */
+  --transition-fast: 0.12s ease-out;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.6s ease;
+}

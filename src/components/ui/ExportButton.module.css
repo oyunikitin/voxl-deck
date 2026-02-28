@@ -1,0 +1,16 @@
+.btn {
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+  padding: 8px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--color-voxl-blue);
+  transition: all var(--transition-fast);
+}
+
+.btn:hover {
+  background: var(--color-voxl-blue);
+  color: white;
+  border-color: var(--color-voxl-blue);
+}

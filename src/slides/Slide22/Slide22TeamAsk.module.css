@@ -1,0 +1,529 @@
+.slide {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Hero Banner */
+.heroBanner {
+  text-align: center;
+  padding: var(--space-3xl) 0 var(--space-xl);
+  min-height: 20vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heroHeadline {
+  font-family: var(--font-pixel);
+  font-size: 2rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.heroSub {
+  font-family: var(--font-body);
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Section Titles */
+.sectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+/* Headcount Bar */
+.headcountBar {
+  display: flex;
+  height: 40px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: var(--space-md);
+}
+
+.headcountSegment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  transition: width var(--transition-slow);
+}
+
+.headcountLabels {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+}
+
+.headcountPhase {
+  text-align: center;
+}
+
+.headcountPhaseName {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  display: block;
+  text-transform: uppercase;
+}
+
+.headcountPhaseCount {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  display: block;
+}
+
+/* Functional Area Cards */
+.areaGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .areaGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.areaCard {
+  padding: var(--space-lg);
+}
+
+.areaHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-sm);
+}
+
+.areaLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.areaHeadcount {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.areaDesc {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin: 0 0 var(--space-sm);
+  line-height: 1.5;
+}
+
+.deliverablesList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.deliverableItem {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  padding: 2px 0 2px var(--space-md);
+  position: relative;
+}
+
+.deliverableItem::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--color-confirmed);
+}
+
+/* Team Member Cards */
+.teamMemberGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+@media (max-width: 900px) {
+  .teamMemberGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .teamMemberGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.memberCard {
+  padding: var(--space-sm) var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.memberInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.memberTitle {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.memberPhase {
+  display: inline-block;
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: white;
+  padding: 1px 5px;
+  border-radius: 3px;
+  margin-right: var(--space-xs);
+}
+
+.memberSalary {
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+/* The Ask */
+.askSection {
+  text-align: center;
+  padding: var(--space-2xl) 0;
+  border-top: 1px solid var(--border);
+}
+
+.askAmount {
+  font-family: var(--font-pixel);
+  font-size: 4.5rem;
+  color: var(--text);
+  margin: 0;
+  text-shadow: 0 0 40px rgba(0, 140, 255, 0.25);
+}
+
+.askLabel {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin: var(--space-xs) 0 var(--space-sm);
+}
+
+.askSub {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-xl);
+}
+
+/* Runway Bar */
+.runwayBar {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.runwayTrack {
+  display: flex;
+  height: 28px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: var(--space-sm);
+}
+
+.runwaySegment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+}
+
+.runwayBuffer {
+  border: 2px dashed var(--muted);
+  color: var(--muted);
+  background: transparent;
+}
+
+.runwayLabels {
+  display: flex;
+  justify-content: space-around;
+}
+
+.runwayPhaseLabel {
+  text-align: center;
+}
+
+.runwayPhaseName {
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: var(--muted);
+  display: block;
+}
+
+.runwayPhaseBurn {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+  display: block;
+}
+
+/* Use of Funds */
+.fundsSection {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: var(--space-xl);
+  align-items: flex-start;
+}
+
+@media (max-width: 768px) {
+  .fundsSection {
+    grid-template-columns: 1fr;
+  }
+}
+
+.donutWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.donutCenter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+}
+
+.donutCenterAmount {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--text);
+  display: block;
+}
+
+.donutCenterLabel {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+  display: block;
+}
+
+.bucketCards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.bucketCard {
+  padding: var(--space-md) var(--space-lg);
+}
+
+.bucketHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-xs);
+}
+
+.bucketLabel {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.bucketPill {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.bucketAmount {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin-bottom: var(--space-sm);
+}
+
+.bucketDeliverables {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.bucketDeliverable {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  padding: 2px 0 2px var(--space-md);
+  position: relative;
+}
+
+.bucketDeliverable::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--border);
+}
+
+/* Milestones */
+.milestonesSection {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-xl);
+}
+
+.milestoneLine {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: var(--space-xl);
+}
+
+.milestoneLine::before {
+  content: '';
+  position: absolute;
+  top: calc(var(--space-xl) + 14px);
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+}
+
+.milestoneNode {
+  position: relative;
+  text-align: center;
+  flex: 1;
+  padding: 0 var(--space-sm);
+}
+
+.milestoneCircle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid;
+  background: var(--bg);
+  margin: 0 auto var(--space-sm);
+  position: relative;
+  z-index: 1;
+}
+
+.milestonePhaseBadge {
+  display: inline-block;
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 3px;
+  margin-bottom: var(--space-xs);
+}
+
+.milestoneTitle {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 var(--space-xs);
+}
+
+.milestoneTimeline {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.milestoneMetric {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  display: block;
+}
+
+/* CTA */
+.ctaSection {
+  text-align: center;
+  padding: var(--space-3xl) 0;
+  border-top: 1px solid var(--border);
+}
+
+.ctaHeadline {
+  font-family: var(--font-pixel);
+  font-size: 2rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.ctaSub {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto var(--space-xl);
+  line-height: 1.6;
+}
+
+.closingStats {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.statPill {
+  padding: var(--space-md) var(--space-lg);
+  min-width: 120px;
+  text-align: center;
+}
+
+.statValue {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  display: block;
+}
+
+.statLabel {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  display: block;
+  margin-top: 2px;
+  text-transform: uppercase;
+}

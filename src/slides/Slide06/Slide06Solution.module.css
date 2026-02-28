@@ -1,0 +1,354 @@
+.slide {
+  background: var(--bg);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* ---- Hero Formula ---- */
+.heroSection {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.heroHeadline {
+  font-family: var(--font-pixel);
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  color: var(--text);
+  margin: 0 0 var(--space-lg);
+}
+
+.formulaBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+.formulaNode {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.formulaNodeIcon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+}
+
+.formulaNodeIconResult {
+  composes: formulaNodeIcon;
+  width: 72px;
+  height: 72px;
+  border-color: var(--color-voxl-gold);
+  box-shadow: 0 0 16px rgba(255, 215, 0, 0.25);
+  animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.formulaNodeLabel {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+.formulaOperator {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--color-voxl-blue);
+}
+
+/* ---- Stack Layers ---- */
+.stackSection {
+  margin-bottom: var(--space-2xl);
+}
+
+.stackSectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.stackLayers {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--space-md);
+}
+
+.layerBar {
+  background: var(--surface);
+  border-radius: var(--radius);
+  border-left: 8px solid;
+  cursor: pointer;
+  transition: box-shadow var(--transition-base);
+  overflow: hidden;
+}
+
+.layerBar:hover {
+  box-shadow: var(--shadow);
+}
+
+.layerBarActive {
+  composes: layerBar;
+}
+
+.layerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) var(--space-lg);
+  min-height: 72px;
+}
+
+.layerHeaderLeft {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-md);
+}
+
+.layerNumber {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--text);
+}
+
+.layerName {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.layerSubtitle {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--muted);
+  margin-left: var(--space-sm);
+}
+
+.layerOneLiner {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  margin-top: var(--space-xs);
+}
+
+.layerChevron {
+  font-size: 1.2rem;
+  color: var(--muted);
+  transition: transform var(--transition-base);
+}
+
+.layerChevronOpen {
+  composes: layerChevron;
+  transform: rotate(90deg);
+}
+
+/* ---- Layer Expanded Content ---- */
+.layerContent {
+  padding: 0 var(--space-lg) var(--space-lg);
+}
+
+.layerDescription {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: var(--space-lg);
+}
+
+.subComponentsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.subCard {
+  padding: var(--space-md);
+}
+
+.subCardName {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.subCardDesc {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  margin: 0;
+}
+
+.subCardProps {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-sm) 0 0;
+}
+
+.subCardProp {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.subCardPropLabel {
+  font-weight: bold;
+  color: var(--text-secondary);
+}
+
+.solvesBadge {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: #00CC66;
+  background: rgba(0, 204, 102, 0.08);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius);
+  display: inline-block;
+  margin-top: var(--space-sm);
+}
+
+/* ---- Video Demo Section ---- */
+.videosSection {
+  margin-bottom: var(--space-2xl);
+}
+
+.videosSectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  margin-bottom: var(--space-lg);
+}
+
+.videoGroup {
+  margin-bottom: var(--space-lg);
+}
+
+.videoGroupLabel {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  display: inline-block;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-sm);
+  color: #fff;
+}
+
+.videoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: var(--space-md);
+}
+
+/* ---- Flywheel Section ---- */
+.flywheelSection {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.flywheelTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  margin-bottom: var(--space-lg);
+}
+
+.flywheelTagline {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--color-voxl-blue);
+  margin-top: var(--space-md);
+}
+
+/* ---- What Are Voxels? ---- */
+.voxelExplainSection {
+  margin-bottom: var(--space-2xl);
+}
+
+.voxelExplainGrid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+  margin-bottom: var(--space-xl);
+}
+
+.voxelExplainImage {
+  display: flex;
+  justify-content: center;
+}
+
+.voxelRenderImg {
+  width: 280px;
+  height: auto;
+  filter: drop-shadow(0 8px 32px rgba(0, 140, 255, 0.15));
+}
+
+.voxelExplainTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.voxelExplainBody {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0 0 var(--space-sm);
+}
+
+.voxelMockupArea {
+  margin-top: var(--space-lg);
+}
+
+.layerMockup {
+  margin-top: var(--space-lg);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .formulaBar {
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+
+  .subComponentsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .videoGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .voxelExplainGrid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .voxelRenderImg {
+    width: 200px;
+  }
+}

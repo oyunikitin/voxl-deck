@@ -1,0 +1,14 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+  transition: all var(--transition-base);
+}
+
+.hoverable:hover {
+  border-left-color: var(--color-voxl-blue);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}

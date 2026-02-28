@@ -1,0 +1,278 @@
+.slide {
+  background: var(--bg);
+}
+
+/* ---- Hero ---- */
+.heroSection {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.heroHeadline {
+  font-family: var(--font-pixel);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.heroSub {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* ---- Tab Navigation ---- */
+.tabSection {
+  margin-bottom: var(--space-lg);
+}
+
+/* ---- Active Panel (single panel view) ---- */
+.activePanel {
+  border-left: 4px solid;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--space-xl);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--space-sm);
+}
+
+.panelNumber {
+  font-family: var(--font-pixel);
+  font-size: 1.4rem;
+  color: var(--text);
+}
+
+.panelLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  color: var(--text);
+  margin-left: var(--space-sm);
+}
+
+.panelSubtitle {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.panelTagline {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-bottom: var(--space-md);
+}
+
+.timeBadge {
+  font-family: var(--font-micro);
+  font-size: 0.9rem;
+  color: var(--muted);
+  background: var(--surface-2);
+  padding: 2px 10px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+/* ---- Mockup Area ---- */
+.mockupArea {
+  margin: var(--space-lg) 0;
+  min-height: 400px;
+}
+
+.buildMockups {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* ---- Steps + Videos side by side ---- */
+.stepsAndVideos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  margin-top: var(--space-lg);
+}
+
+.stepsColumn {
+  min-width: 0;
+}
+
+.videosColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* ---- Steps ---- */
+.stepsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: step;
+}
+
+.stepItem {
+  counter-increment: step;
+  position: relative;
+  padding: var(--space-sm) 0 var(--space-sm) var(--space-lg);
+  border-left: 2px solid var(--border);
+  margin-left: var(--space-sm);
+}
+
+.stepItem::before {
+  content: counter(step);
+  position: absolute;
+  left: -11px;
+  top: var(--space-sm);
+  width: 20px;
+  height: 20px;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-pixel);
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.stepLabel {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.stepDesc {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.stepTime {
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ---- Live Demo Embed ---- */
+.liveDemoWrap {
+  margin-bottom: var(--space-md);
+  position: relative;
+}
+
+.liveDemoBadge {
+  font-family: var(--font-pixel);
+  font-size: 0.95rem;
+  color: var(--color-voxl-blue);
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-sm);
+}
+
+.liveIndicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #00CC66;
+  animation: livePulse 1.5s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+/* ---- Journey Flow Bar ---- */
+.journeySection {
+  margin-bottom: var(--space-lg);
+}
+
+.journeyTitle {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  text-align: center;
+  color: var(--text);
+  margin-bottom: var(--space-md);
+}
+
+.journeyBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.journeyNode {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  font-family: var(--font-pixel);
+  font-size: 0.95rem;
+  color: #fff;
+  text-align: center;
+}
+
+.journeyArrow {
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+
+.journeyTime {
+  display: block;
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+  opacity: 0.8;
+  margin-top: 2px;
+}
+
+.journeyLoop {
+  text-align: center;
+  font-family: var(--font-micro);
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: var(--space-sm);
+}
+
+/* ---- Deep Dive (Investor) ---- */
+.deepDiveSection {
+  margin-top: var(--space-lg);
+}
+
+.competitiveNote {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--muted);
+  text-align: center;
+  font-style: italic;
+  padding: var(--space-md);
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .stepsAndVideos {
+    grid-template-columns: 1fr;
+  }
+
+  .journeyBar {
+    flex-direction: column;
+  }
+
+  .journeyArrow {
+    transform: rotate(90deg);
+  }
+}

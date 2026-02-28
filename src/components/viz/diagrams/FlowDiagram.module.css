@@ -1,0 +1,11 @@
+.nodeLabel {
+  font-family: var(--font-pixel);
+  font-size: 0.9rem;
+  fill: var(--text);
+}
+
+.nodeSub {
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+  fill: var(--muted);
+}

@@ -1,0 +1,584 @@
+{
+  "slide": 7,
+  "title": "The Asset Graph — VOXL's Core Differentiator",
+  "purpose": "THE magic slide. Show how every creation on VOXL becomes a composable building block with economic rights that cascade through every remix. Assets are not files — they are nodes in a living graph of provenance, attribution, and revenue. This is what Roblox, Fortnite, and Minecraft cannot do.",
+
+  "hero": {
+    "headline": "Assets Are Building Blocks. Remix Preserves Economic Rights.",
+    "sub": "Every creation on VOXL is a node in a living graph. When it's remixed, forked, or mutated — the original creator earns. Automatically. Forever.",
+    "source": "voxl_pitch.pdf p15, p20"
+  },
+
+  "asset_graph": {
+    "description": "An interactive directed acyclic graph (DAG) showing how a single voxel creation spawns remixes, mutations, and derivatives — each preserving the full attribution chain and triggering automatic royalty payouts upstream.",
+
+    "example_chain": {
+      "narrative": "A mech is created, remixed into color variants, mutated into new builds, and deployed into game worlds. At every step, the original creator earns.",
+      "nodes": [
+        {
+          "id": "mech_original",
+          "label": "Mech — White",
+          "type": "original",
+          "creator": "Alice",
+          "creator_id": "alice.voxl",
+          "generation": 0,
+          "description": "Original voxel mech blueprint. 847 vox boxes, 3 glyphs (walk, grab, boost). Built in 2 hours.",
+          "license_preset": "open_remix",
+          "sale_price": 500,
+          "currency": "Bytes",
+          "video_ref": "Mech Video Showcase/white.MP4",
+          "video_duration": "8s",
+          "color": "#FFFFFF",
+          "position": {"x": 100, "y": 300}
+        },
+        {
+          "id": "mech_mint",
+          "label": "Mech — Mint",
+          "type": "remix",
+          "creator": "Bob",
+          "creator_id": "bob.voxl",
+          "generation": 1,
+          "parent": "mech_original",
+          "description": "Color remix of Alice's mech. Swapped palette to mint/teal, added ice glyph. 12 vox boxes modified.",
+          "license_preset": "open_remix",
+          "sale_price": 350,
+          "currency": "Bytes",
+          "video_ref": "Mech Video Showcase/mint.MP4",
+          "video_duration": "8s",
+          "color": "#98FF98",
+          "position": {"x": 400, "y": 150}
+        },
+        {
+          "id": "mech_orange",
+          "label": "Mech — Orange",
+          "type": "mutation",
+          "creator": "Carol",
+          "creator_id": "carol.voxl",
+          "generation": 1,
+          "parent": "mech_original",
+          "description": "Structural mutation. Took Alice's mech frame, replaced arms with cannons, added fire glyph. 200+ vox boxes changed. New behavior, same skeleton.",
+          "license_preset": "commercial",
+          "sale_price": 600,
+          "currency": "Bytes",
+          "video_ref": "Mech Video Showcase/ORANGE2.MP4",
+          "video_duration": "8s",
+          "color": "#FF8800",
+          "position": {"x": 400, "y": 450}
+        },
+        {
+          "id": "mech_reef",
+          "label": "Mech — Reef",
+          "type": "derivative",
+          "creator": "Dave",
+          "creator_id": "dave.voxl",
+          "generation": 2,
+          "parent": "mech_orange",
+          "description": "Second-generation derivative. Took Carol's cannon mech, converted to underwater theme with reef textures and swim glyph. Deployed in Dave's ocean racing Atlas world.",
+          "license_preset": "open_remix",
+          "sale_price": 400,
+          "currency": "Bytes",
+          "video_ref": "Mech Video Showcase/reef.MP4",
+          "video_duration": "8s",
+          "color": "#20B2AA",
+          "position": {"x": 700, "y": 450}
+        },
+        {
+          "id": "mech_battle_world",
+          "label": "MechaFight Arena",
+          "type": "world",
+          "creator": "Eve",
+          "creator_id": "eve.voxl",
+          "generation": 2,
+          "parent": "mech_mint",
+          "description": "Atlas world built using Bob's mint mech as the default player vehicle. PvP arena with 4 maps. Uses mech blueprint + arena blueprints + custom glyphs.",
+          "license_preset": "commercial",
+          "sale_price": 1000,
+          "currency": "Bytes",
+          "video_ref": null,
+          "color": "#9966FF",
+          "position": {"x": 700, "y": 150}
+        }
+      ],
+
+      "edges": [
+        {
+          "from": "mech_original",
+          "to": "mech_mint",
+          "type": "remix",
+          "label": "Color remix",
+          "royalty_to_parent": 0.10
+        },
+        {
+          "from": "mech_original",
+          "to": "mech_orange",
+          "type": "mutation",
+          "label": "Structural mutation",
+          "royalty_to_parent": 0.10
+        },
+        {
+          "from": "mech_orange",
+          "to": "mech_reef",
+          "type": "derivative",
+          "label": "Theme derivative",
+          "royalty_to_parent": 0.10,
+          "royalty_to_grandparent": 0.05
+        },
+        {
+          "from": "mech_mint",
+          "to": "mech_battle_world",
+          "type": "deployment",
+          "label": "Used in world",
+          "royalty_to_parent": 0.10,
+          "royalty_to_grandparent": 0.05
+        }
+      ]
+    },
+
+    "node_types": {
+      "original": {
+        "label": "Original",
+        "description": "First creation. No upstream parent. Creator owns 100% of direct sale rights.",
+        "border_style": "solid 3px #FFD700",
+        "icon": "star"
+      },
+      "remix": {
+        "label": "Remix",
+        "description": "Palette, texture, or minor modification of a parent. Same structure, different skin.",
+        "border_style": "solid 2px #00CC66",
+        "icon": "palette"
+      },
+      "mutation": {
+        "label": "Mutation",
+        "description": "Structural change — new parts, new glyphs, new behavior. Same skeleton/blueprint ancestry.",
+        "border_style": "solid 2px #FF8800",
+        "icon": "dna"
+      },
+      "derivative": {
+        "label": "Derivative",
+        "description": "Second-generation or deeper. Built on a remix or mutation. Full upstream chain preserved.",
+        "border_style": "solid 2px #9966FF",
+        "icon": "branch"
+      },
+      "world": {
+        "label": "World / Game",
+        "description": "An Atlas world or game mode that uses the asset. Revenue from the world triggers upstream royalties.",
+        "border_style": "solid 2px #00AAFF",
+        "icon": "globe"
+      }
+    }
+  },
+
+  "royalty_system": {
+    "source": "voxl_pitch.pdf p20",
+    "headline": "Revenue Splits Route Automatically to Upstream Creators",
+    "description": "When any asset in the graph is sold, the blockchain automatically splits revenue to every upstream creator in the attribution chain. No manual tracking, no disputes, no platform intervention.",
+
+    "cascade": {
+      "direct_creator": {"share": 0.70, "label": "Creator (direct sale)", "color": "#00CC66"},
+      "first_upstream": {"share": 0.10, "label": "1st parent creator", "color": "#FFD700"},
+      "second_upstream": {"share": 0.05, "label": "2nd parent (grandparent)", "color": "#FF8800"},
+      "third_upstream": {"share": 0.025, "label": "3rd parent (great-grandparent)", "color": "#9966FF"},
+      "platform": {"share": 0.075, "label": "Platform (VOXL)", "color": "#666666"},
+      "note": "Remaining 0.075 (7.5%) goes to platform. Total = 100%."
+    },
+
+    "key_insight": "Profit could lie 3+ remixes down the road, so creators focus on creating quality content that makes the platform stronger.",
+    "competitive_gap": {
+      "roblox": "Roblox Limiteds (2024): Big success for creators, but no remixing — just direct P2P resales. $0 to upstream.",
+      "minecraft": "Minecraft Marketplace: No re-sale royalties, no remixing.",
+      "fortnite": "Fortnite UEFN: Creator share based on engagement, but no remix attribution chain.",
+      "nfts": "NFTs tried to solve this but failed — they were a signal that creators want ownership, not the solution itself.",
+      "source": "voxl_pitch.pdf p20"
+    }
+  },
+
+  "revenue_simulator": {
+    "purpose": "Interactive widget where the user enters a sale amount and watches animated revenue flow through the graph, with each upstream node receiving its split in real time.",
+
+    "default_scenario": {
+      "sale_event": {
+        "asset_sold": "mech_reef",
+        "sold_by": "Dave",
+        "sale_price": 10000,
+        "currency": "Bytes",
+        "currency_symbol": "F",
+        "label": "Dave sells Reef Mech for 10,000 Bytes"
+      },
+      "payout_breakdown": [
+        {"recipient": "Dave (Reef Mech creator)", "role": "direct_creator", "share": 0.70, "amount": 7000, "color": "#20B2AA"},
+        {"recipient": "Carol (Orange Mech creator)", "role": "first_upstream", "share": 0.10, "amount": 1000, "color": "#FF8800"},
+        {"recipient": "Alice (Original Mech creator)", "role": "second_upstream", "share": 0.05, "amount": 500, "color": "#FFFFFF"},
+        {"recipient": "VOXL Platform", "role": "platform", "share": 0.15, "amount": 1500, "color": "#666666"}
+      ],
+      "total_distributed": 10000
+    },
+
+    "compound_scenario": {
+      "purpose": "Show how Alice's original mech earns across ALL downstream sales, not just one.",
+      "alice_earnings_over_time": [
+        {"event": "Direct sale of White Mech", "earnings": 350, "cumulative": 350, "note": "500 × 0.70 = 350 Bytes"},
+        {"event": "Bob buys & remixes → Mint sold (×12 copies)", "earnings": 420, "cumulative": 770, "note": "12 × 350 × 0.10 = 420"},
+        {"event": "Carol buys & mutates → Orange sold (×8 copies)", "earnings": 480, "cumulative": 1250, "note": "8 × 600 × 0.10 = 480"},
+        {"event": "Dave creates Reef from Orange (×20 copies)", "earnings": 400, "cumulative": 1650, "note": "20 × 400 × 0.05 = 400"},
+        {"event": "Eve creates MechaFight (uses Mint, ×50 copies)", "earnings": 2500, "cumulative": 4150, "note": "50 × 1000 × 0.05 = 2500"},
+        {"event": "3rd-gen remixes of Reef (×100 copies)", "earnings": 1000, "cumulative": 5150, "note": "100 × 400 × 0.025 = 1000"}
+      ],
+      "punchline": "Alice built one mech. She earned 5,150 Bytes. She directly sold it for 350. The other 4,800 came from people she never met, building things she never imagined.",
+      "multiplier": "14.7× her direct sale earnings"
+    },
+
+    "parameters": {
+      "sale_amount": {
+        "label": "Sale Amount (Bytes)",
+        "default": 10000,
+        "min": 100,
+        "max": 1000000,
+        "step": 100
+      },
+      "direct_creator_split": {
+        "label": "Direct Creator %",
+        "default": 70,
+        "min": 10,
+        "max": 95,
+        "step": 5,
+        "editable_in_builder_mode": true
+      },
+      "first_upstream_split": {
+        "label": "1st Parent %",
+        "default": 10,
+        "min": 0,
+        "max": 30,
+        "step": 1,
+        "editable_in_builder_mode": true
+      },
+      "second_upstream_split": {
+        "label": "2nd Parent %",
+        "default": 5,
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "editable_in_builder_mode": true
+      },
+      "third_upstream_split": {
+        "label": "3rd Parent %",
+        "default": 2.5,
+        "min": 0,
+        "max": 10,
+        "step": 0.5,
+        "editable_in_builder_mode": true
+      }
+    }
+  },
+
+  "license_presets": {
+    "purpose": "License presets are 'one-click' configurations that determine what downstream creators can do with an asset. They control remix permissions, commercial use, and royalty splits.",
+
+    "presets": [
+      {
+        "id": "open_remix",
+        "label": "Open Remix",
+        "icon": "unlock",
+        "color": "#00CC66",
+        "description": "Anyone can remix, mutate, or use in worlds. Standard royalty cascade applies. Maximum discoverability and compounding potential.",
+        "permissions": {
+          "remix_allowed": true,
+          "mutation_allowed": true,
+          "commercial_use": true,
+          "world_deployment": true
+        },
+        "royalty_override": null,
+        "recommended_for": "Most assets. Maximizes network effects and long-tail earning.",
+        "analogy": "Like Creative Commons BY-SA — remix freely, attribute always."
+      },
+      {
+        "id": "commercial",
+        "label": "Commercial",
+        "icon": "briefcase",
+        "color": "#FFD700",
+        "description": "Remix and mutation allowed, but all downstream uses trigger elevated royalty payments to the original creator. For premium or flagship assets.",
+        "permissions": {
+          "remix_allowed": true,
+          "mutation_allowed": true,
+          "commercial_use": true,
+          "world_deployment": true
+        },
+        "royalty_override": {
+          "first_upstream": 0.15,
+          "note": "15% instead of standard 10% — creator negotiates higher cut for premium content"
+        },
+        "recommended_for": "High-effort, flagship creations that justify premium pricing.",
+        "analogy": "Like a music sync license — use it, but the original artist gets a bigger cut."
+      },
+      {
+        "id": "non_commercial",
+        "label": "Non-Commercial",
+        "icon": "heart",
+        "color": "#FF6699",
+        "description": "Remix and use allowed in non-commercial (free) contexts. Commercial world deployments require explicit approval. Protects IP-sensitive or collaboration-stage assets.",
+        "permissions": {
+          "remix_allowed": true,
+          "mutation_allowed": true,
+          "commercial_use": false,
+          "world_deployment": "approval_required"
+        },
+        "royalty_override": null,
+        "recommended_for": "WIP assets, collaborative builds, or IP-protected creations.",
+        "analogy": "Like CC BY-NC — share and remix, but don't sell without asking."
+      },
+      {
+        "id": "locked",
+        "label": "Collector Only",
+        "icon": "lock",
+        "color": "#FF3333",
+        "description": "No remixing, no mutation. P2P resale allowed (like Roblox Limiteds). For rare cosmetics, limited-edition drops, and collector items.",
+        "permissions": {
+          "remix_allowed": false,
+          "mutation_allowed": false,
+          "commercial_use": false,
+          "world_deployment": false,
+          "resale_allowed": true
+        },
+        "royalty_override": {
+          "original_creator_on_resale": 0.05,
+          "note": "5% of every P2P resale goes back to original creator"
+        },
+        "recommended_for": "Limited editions, rare drops, collector cosmetics.",
+        "analogy": "Like NBA Top Shot moments — own it, sell it, but don't remix it."
+      }
+    ]
+  },
+
+  "inspector_panel": {
+    "purpose": "Click any node in the graph to see its full metadata in a side panel.",
+    "fields": [
+      {"field": "Asset Name", "example": "Mech — Orange"},
+      {"field": "Creator", "example": "carol.voxl"},
+      {"field": "Generation", "example": "Gen 1 (Mutation)"},
+      {"field": "Parent", "example": "Mech — White by alice.voxl"},
+      {"field": "License Preset", "example": "Commercial"},
+      {"field": "Sale Price", "example": "600 Bytes"},
+      {"field": "Total Sales", "example": "8 copies sold"},
+      {"field": "Revenue Generated", "example": "4,800 Bytes"},
+      {"field": "Upstream Royalties Paid", "example": "480 Bytes to alice.voxl"},
+      {"field": "Downstream Remixes", "example": "1 (Reef Mech by dave.voxl)"},
+      {"field": "Downstream Royalties Earned", "example": "400 Bytes from reef sales"},
+      {"field": "Attribution Trail", "example": "alice.voxl → carol.voxl → (this asset)"},
+      {"field": "On-Chain TX", "example": "Sui object ID (click to view on explorer)"},
+      {"field": "Vox Box Count", "example": "847 boxes, 200+ modified from parent"},
+      {"field": "Glyphs", "example": "walk, grab, fire"}
+    ]
+  },
+
+  "graph_visual_spec": {
+    "layout": "Force-directed DAG (left-to-right flow, generations as columns)",
+    "node_size": "80px circles with asset thumbnail inside (video frame or CSS voxel)",
+    "node_border": "3px solid, color varies by node_type",
+    "edge_style": "Bezier curves with animated dashes flowing in direction of remix",
+    "edge_label": "Small chip at midpoint showing relationship type",
+    "revenue_flow_animation": {
+      "description": "When revenue simulator triggers, animated green dots flow BACKWARD along edges from sold asset to all upstream parents. Dot size proportional to payout amount.",
+      "duration": "3s for full cascade",
+      "easing": "ease-in-out",
+      "dot_color": "#00CC66",
+      "trail_glow": true
+    },
+    "generation_columns": {
+      "gen_0": {"x": 100, "label": "Original", "color": "#FFD700"},
+      "gen_1": {"x": 400, "label": "Remix / Mutation", "color": "#00CC66"},
+      "gen_2": {"x": 700, "label": "Derivative / World", "color": "#9966FF"}
+    }
+  },
+
+  "investor_mode_deep_notes": {
+    "ip_enforcement": {
+      "headline": "On-Chain Provenance = Automatic IP Enforcement",
+      "points": [
+        "Every asset on VOXL is a Sui blockchain object with immutable creation timestamp, creator ID, and parent reference.",
+        "The attribution chain is trustless — it cannot be forged, deleted, or disputed. The graph IS the source of truth.",
+        "Unlike Roblox where 'you can't even prove you made it' (Slide 4), VOXL's provenance is cryptographic.",
+        "This eliminates the entire category of IP disputes that plague existing UGC platforms."
+      ],
+      "source": "voxl_pitch.pdf p19-20, pathtovoxl.pdf p3"
+    },
+    "dispute_resolution": {
+      "headline": "Disputes Resolve Structurally, Not Legally",
+      "points": [
+        "Since every remix relationship is recorded at creation time (not retroactively), there's no ambiguity about who created what.",
+        "License presets are enforced at the protocol level — if an asset is 'Non-Commercial,' the marketplace won't allow commercial listing of derivatives.",
+        "The only dispute category that remains is 'did this person actually build this, or did they copy from outside the platform?' — which is a smaller, solvable problem.",
+        "Long-term: Boxy ML can detect structural similarity between assets and flag potential off-platform copies."
+      ],
+      "source": "Inferred from architecture — ASSUMPTION (reasonable given on-chain design)"
+    },
+    "on_chain_settlement": {
+      "headline": "Royalty Settlement is Instant and Trustless",
+      "points": [
+        "Sui's object model allows atomic multi-party transactions — when an asset sells, ALL upstream royalties are distributed in a single on-chain transaction.",
+        "No escrow, no 30-day payout windows, no minimum thresholds. Revenue arrives instantly.",
+        "The 2-layer economy (public mainnet Bytes + upper layer $BYTE) means casual players see simple Bytes balances while competitive players can access full blockchain functionality.",
+        "This is the 'new tech' that makes remix royalties viable at scale — existing platforms can't do this without blockchain infrastructure."
+      ],
+      "source": "voxl_pitch.pdf p19-20"
+    },
+    "market_opportunity": {
+      "headline": "The Remix Economy is the Uncaptured Market",
+      "points": [
+        "Roblox has 3M+ creators but only ~24.5k earn through DevEx (<1%). The other 99% create for free.",
+        "On VOXL, EVERY creator in the chain earns — from the original blueprint maker to the 4th-generation remixer.",
+        "If VOXL's marketplace reaches 100K monthly active creators at avg 20 remixes per asset at avg 400 Bytes per sale → 800M Bytes monthly in remix royalties alone.",
+        "Industry UGC giants (Minecraft, Roblox) are experimenting with revenue-share with royalties, but it will take new tech for this to become norm. NFTs failed — we think they were a signal."
+      ],
+      "source": "voxl_pitch.pdf p6, p20"
+    },
+    "key_quotes": [
+      {
+        "quote": "Long-tail remix royalties inspire players to create remixable kits collaboratively to increase chance of kickback. Profit could lie 3+ remixes down the road, so creators focus on creating quality content that makes the platform stronger.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "quote": "NFTs tried to solve this but failed — they were a signal that creators want ownership, not the solution itself.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "quote": "The voxel constraint as a shared medium means every creator on VOXL starts from the same aesthetic foundation, which lowers the trust barrier and allows organic discovery across the long tail.",
+        "source": "Claude Roblox VS Voxl.pdf p2"
+      },
+      {
+        "quote": "Voxboxes make blueprints ownable, tradeable and remixable. Players use them to create worlds.",
+        "source": "voxl_pitch.pdf p15"
+      },
+      {
+        "quote": "Every creation becomes the blueprint for the next, compounding from single object → world scale.",
+        "source": "voxl_pitch.pdf p16"
+      },
+      {
+        "quote": "You built the most popular sword model on the platform. 10,000 games use it. You can't even prove you made it.",
+        "source": "Slide 4, Card 2 — the pain this slide solves"
+      }
+    ]
+  },
+
+  "compound_earnings_chart": {
+    "purpose": "Line chart showing how Alice's cumulative earnings grow over time as downstream remixes compound.",
+    "x_axis": "Events (sales, remixes, deployments)",
+    "y_axis": "Cumulative Earnings (Bytes)",
+    "data_points": [
+      {"x": 0, "y": 0, "label": "Creation"},
+      {"x": 1, "y": 350, "label": "Direct sale"},
+      {"x": 2, "y": 770, "label": "+12 mint remixes"},
+      {"x": 3, "y": 1250, "label": "+8 orange mutations"},
+      {"x": 4, "y": 1650, "label": "+20 reef derivatives"},
+      {"x": 5, "y": 4150, "label": "+50 MechaFight worlds"},
+      {"x": 6, "y": 5150, "label": "+100 3rd-gen remixes"}
+    ],
+    "comparison_line": {
+      "label": "Traditional Platform (no remix royalties)",
+      "data_points": [
+        {"x": 0, "y": 0},
+        {"x": 1, "y": 500},
+        {"x": 2, "y": 500},
+        {"x": 3, "y": 500},
+        {"x": 4, "y": 500},
+        {"x": 5, "y": 500},
+        {"x": 6, "y": 500}
+      ],
+      "note": "On Roblox, Alice sells her mech once for 500 Robux and earns nothing from any remix. On VOXL, she earns 10.3× that amount."
+    },
+    "visual": {
+      "voxl_line_color": "#00CC66",
+      "traditional_line_color": "#FF3333",
+      "fill_between": "gradient green (area between the two lines = captured value)",
+      "annotation_at_end": "10.3× more earnings on VOXL"
+    }
+  },
+
+  "mech_example_assets": {
+    "purpose": "The 4 mech color variants serve as the concrete example in the graph. They visually demonstrate how a single creation spawns mutations.",
+    "videos": [
+      {
+        "file": "Mech Video Showcase/white.MP4",
+        "label": "Original — White Mech",
+        "role_in_graph": "Original (Gen 0)",
+        "creator_persona": "Alice",
+        "duration": "8s",
+        "size": "~12MB"
+      },
+      {
+        "file": "Mech Video Showcase/mint.MP4",
+        "label": "Remix — Mint Mech",
+        "role_in_graph": "Remix (Gen 1)",
+        "creator_persona": "Bob",
+        "duration": "8s",
+        "size": "~11MB"
+      },
+      {
+        "file": "Mech Video Showcase/ORANGE2.MP4",
+        "label": "Mutation — Orange Mech",
+        "role_in_graph": "Mutation (Gen 1)",
+        "creator_persona": "Carol",
+        "duration": "8s",
+        "size": "~13MB"
+      },
+      {
+        "file": "Mech Video Showcase/reef.MP4",
+        "label": "Derivative — Reef Mech",
+        "role_in_graph": "Derivative (Gen 2)",
+        "creator_persona": "Dave",
+        "duration": "8s",
+        "size": "~12MB"
+      }
+    ]
+  },
+
+  "web3_context": {
+    "source": "voxl_pitch.pdf p19",
+    "two_layer_economy": {
+      "public_mainnet": {
+        "currency": "Bytes",
+        "symbol": "F",
+        "description": "Hidden on-chain economy using Bytes (tethered, fiat interface). Accessible on all platforms. Kid friendly.",
+        "purpose": "Casual players interact with Bytes like any in-game currency. They don't need to know it's on-chain."
+      },
+      "upper_layer": {
+        "currency": "$BYTE",
+        "description": "For competitive players, builders, and collectors. Expanded trading, market dynamics. Age verified, opt-in through web portal.",
+        "purpose": "Power users who want full blockchain functionality — DeFi, P2P trading, governance."
+      }
+    },
+    "key_insight": "A 2 layer economy that starts simple and unlocks utility without forcing crypto on kids or casual players."
+  },
+
+  "competitive_comparison": {
+    "source": "voxl_pitch.pdf p20, Claude Roblox VS Voxl.pdf",
+    "platforms": [
+      {
+        "platform": "Roblox",
+        "remix_royalties": "None. Limiteds allow P2P resale but no upstream attribution.",
+        "provenance": "No on-chain provenance. IP disputes resolved manually.",
+        "creator_share": "~25% via DevEx to <1% who qualify",
+        "discovery": "Algorithm-driven. Aesthetic incoherence creates winner-take-all dynamics."
+      },
+      {
+        "platform": "Minecraft",
+        "remix_royalties": "None. Marketplace has no re-sale royalties, no remixing.",
+        "provenance": "None. Server-based.",
+        "creator_share": "Varies by marketplace partner",
+        "discovery": "No integrated marketplace on base game."
+      },
+      {
+        "platform": "Fortnite UEFN",
+        "remix_royalties": "Engagement-based creator share (~40% of net). No upstream attribution chain.",
+        "provenance": "None.",
+        "creator_share": "Engagement-based, opaque formula",
+        "discovery": "Algorithm-driven. Platform-curated."
+      },
+      {
+        "platform": "VOXL",
+        "remix_royalties": "Automatic cascade: 70% → 10% → 5% → 2.5%. Every upstream creator earns from every downstream sale.",
+        "provenance": "On-chain (Sui). Every asset has immutable creation timestamp, creator ID, parent reference.",
+        "creator_share": "70% of direct sales + cascading royalties from ALL downstream remixes",
+        "discovery": "Voxel aesthetic constraint = coherent quality floor. Organic long-tail discovery."
+      }
+    ]
+  }
+}

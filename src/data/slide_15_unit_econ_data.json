@@ -1,0 +1,792 @@
+{
+  "slide": 15,
+  "title": "Unit Economics — Formulas, Variables & Target Ranges",
+  "purpose": "Give investors a fully transparent, interactive unit economics model. Every variable is labeled as CONFIRMED, TARGET, or ASSUMPTION. Two GMV calculation paths (MAU-driven and Creator-driven) cross-validate. Three scenario presets (Base/Upside/Downside) show sensitivity. The investor should think: 'This team knows their numbers and has built real guardrails around the unknowns.'",
+
+  "hero": {
+    "headline": "The Math Behind the Business.",
+    "sub": "Four formulas. Every variable sourced or flagged. Two GMV paths that cross-validate.",
+    "source": "voxl_pitch.pdf p17, pathtovoxl.pdf p3, p6"
+  },
+
+  "formulas": [
+    {
+      "id": "gmv",
+      "number": 1,
+      "label": "Gross Merchandise Volume (GMV)",
+      "description": "Total value of all marketplace transactions. This is the economic throughput of the platform — the total spend flowing through VOXL.",
+      "formula_mau": "GMV = MAU × payer% × ARPPU × 12",
+      "formula_creator": "GMV = Active_Creators × Annual_GMV_per_Creator",
+      "formula_arpdau": "GMV = DAU × ARPDAU_p2p ÷ P2P_take_rate × 365 + DAU × ARPDAU_d2p × 365",
+      "note": "GMV includes P2P marketplace volume (player-to-player trades) AND D2P direct sales. These are additive. Toggle between MAU-driven and Creator-driven to cross-validate.",
+      "color": "#FFD700",
+      "variables": ["mau", "dau", "dau_mau_ratio", "payer_pct", "arppu", "active_creators", "gmv_per_creator"]
+    },
+    {
+      "id": "net_revenue",
+      "number": 2,
+      "label": "Net Revenue (to VOXL)",
+      "description": "What VOXL actually keeps. D2P revenue at 100% margin plus the 30% take on P2P marketplace transactions plus ecosystem fees.",
+      "formula": "Net Revenue = D2P_Revenue + (P2P_GMV × P2P_take_rate) + Ecosystem_Fees",
+      "formula_simplified": "Net Revenue = DAU × ARPDAU × 365",
+      "note": "ARPDAU already represents net revenue per user to VOXL. At checkpoint: $0.10 ARPDAU = $0.065 (D2P) + $0.035 (P2P take on ~$0.117 P2P GMV).",
+      "color": "#00D4AA",
+      "variables": ["d2p_revenue", "p2p_gmv", "p2p_take_rate", "ecosystem_fees", "arpdau"]
+    },
+    {
+      "id": "creator_payouts",
+      "number": 3,
+      "label": "Creator Payouts",
+      "description": "Total value flowing to creators. The creator share of P2P GMV (70%) plus downstream royalties from the remix cascade. This is the economic incentive that drives content creation.",
+      "formula": "Creator Payouts = P2P_GMV × creator_share + Σ(downstream_royalties)",
+      "formula_expanded": "Creator Payouts = P2P_GMV × 70% + P2P_GMV × 10% (Lv1) + P2P_GMV × 5% (Lv2) + P2P_GMV × 2.5% (Lv3)",
+      "note": "Total creator payout exceeds 70% because upstream creators earn from downstream remixes. The effective total payout ratio is ~87.5% of P2P GMV when remix depth = 3. Platform keeps 30% on initial sale; the remaining 70% cascades through the creation chain.",
+      "color": "#4A90D9",
+      "variables": ["p2p_gmv", "creator_share", "remix_depth", "royalty_rates"]
+    },
+    {
+      "id": "gross_profit",
+      "number": 4,
+      "label": "Gross Profit",
+      "description": "Net revenue minus cost of goods sold. COGS includes payment processing, infrastructure, moderation, and blockchain operations. This is the margin VOXL operates on before OpEx.",
+      "formula": "Gross Profit = Net Revenue − (Payments + Infrastructure + Moderation + Chain_Ops)",
+      "formula_simplified": "Gross Profit = Net Revenue × (1 − COGS%)",
+      "note": "At the checkpoint stage, estimated gross margin is 65-75%. Blockchain operations on Sui have negligible gas costs. Largest COGS component is payment processing (3-5% of GMV).",
+      "color": "#9B59B6",
+      "variables": ["net_revenue", "payment_processing", "infrastructure", "moderation", "chain_ops"]
+    }
+  ],
+
+  "variable_catalog": {
+    "description": "Complete catalog of every variable in the unit economics model. Each variable has a confirmed value, range, and status flag.",
+
+    "demand_side": [
+      {
+        "id": "dau",
+        "label": "DAU (Daily Active Users)",
+        "unit": "users",
+        "status": "TARGET",
+        "default": 70000,
+        "range": { "min": 1000, "max": 1000000 },
+        "scenarios": {
+          "base": 70000,
+          "upside": 150000,
+          "downside": 20000
+        },
+        "source_value": "70K (checkpoint), 40K (Wedge end), 5K (Seed end)",
+        "rationale": "Gorilla Tag ~1M DAU, Animal Combats ~500K, YEEPS ~300-500K. 40-70K is conservative for quality VR social game with IP partnerships.",
+        "source": "voxl_pitch.pdf p17, pathtovoxl.pdf p3, p6"
+      },
+      {
+        "id": "mau",
+        "label": "MAU (Monthly Active Users)",
+        "unit": "users",
+        "status": "DERIVED",
+        "default": 210000,
+        "range": { "min": 3000, "max": 3000000 },
+        "scenarios": {
+          "base": 210000,
+          "upside": 450000,
+          "downside": 60000
+        },
+        "derivation": "MAU = DAU ÷ DAU/MAU ratio",
+        "source": "[DERIVED from DAU × 3]"
+      },
+      {
+        "id": "dau_mau_ratio",
+        "label": "DAU/MAU Ratio (Stickiness)",
+        "unit": "%",
+        "status": "ASSUMPTION",
+        "default": 33,
+        "range": { "min": 15, "max": 50 },
+        "scenarios": {
+          "base": 33,
+          "upside": 40,
+          "downside": 20
+        },
+        "rationale": "VR games typically 20-40% DAU/MAU. Social games trend higher. Roblox ~25%. VRChat ~35%. Target 33% (1 in 3 monthly users play daily).",
+        "source": "[ASSUMPTION — industry benchmarks]"
+      },
+      {
+        "id": "d30_retention",
+        "label": "D30 Retention",
+        "unit": "%",
+        "status": "TARGET",
+        "default": 25,
+        "range": { "min": 10, "max": 50 },
+        "scenarios": {
+          "base": 25,
+          "upside": 35,
+          "downside": 15
+        },
+        "source_value": "25% (stated target)",
+        "rationale": "pathtovoxl.pdf explicitly states 'target 25% D30 retention'. Industry: Gorilla Tag ~30%, Roblox ~20-25%, mobile games ~8-12%. VR social games with creation loops should be sticky.",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "id": "payer_pct",
+        "label": "Payer %",
+        "unit": "%",
+        "status": "ASSUMPTION",
+        "default": 7,
+        "range": { "min": 2, "max": 15 },
+        "scenarios": {
+          "base": 7,
+          "upside": 12,
+          "downside": 3
+        },
+        "rationale": "VR games typically 5-12% payer conversion (higher than mobile ~2-5% due to committed audience). Fortnite ~5-7%. Roblox ~5-8%. VR users have higher intent-to-pay because they already invested in hardware.",
+        "source": "[ASSUMPTION — VR industry benchmarks]"
+      },
+      {
+        "id": "arppu",
+        "label": "ARPPU (Avg Revenue Per Paying User)",
+        "unit": "$/month",
+        "status": "DERIVED",
+        "default": 43,
+        "range": { "min": 5, "max": 200 },
+        "scenarios": {
+          "base": 43,
+          "upside": 75,
+          "downside": 20
+        },
+        "derivation": "ARPPU = ARPDAU ÷ payer% × 30",
+        "rationale": "At base: $0.10 ARPDAU ÷ 7% = $1.43/day for payers = ~$43/month. Roblox ARPPU ~$15-20/month. VR users trend higher — Gorilla Tag cosmetics average $5-15/item.",
+        "source": "[DERIVED from ARPDAU and payer%]"
+      },
+      {
+        "id": "arpdau",
+        "label": "ARPDAU (Avg Revenue Per DAU)",
+        "unit": "$/day",
+        "status": "CONFIRMED",
+        "default": 0.10,
+        "range": { "min": 0.01, "max": 0.50 },
+        "scenarios": {
+          "base": 0.10,
+          "upside": 0.20,
+          "downside": 0.05
+        },
+        "source_value": "Launch $0.05, Checkpoint $0.10, Target $0.20",
+        "rationale": "Confirmed in revenue milestones. Roblox ~$0.06-0.08. Fortnite ~$0.15-0.20. VOXL's D2P + P2P mix targets $0.10 at Wedge checkpoint.",
+        "source": "voxl_pitch.pdf p17"
+      }
+    ],
+
+    "supply_side": [
+      {
+        "id": "active_creators",
+        "label": "Active Creators",
+        "unit": "creators",
+        "status": "ASSUMPTION",
+        "default": 2000,
+        "range": { "min": 100, "max": 50000 },
+        "scenarios": {
+          "base": 2000,
+          "upside": 5000,
+          "downside": 500
+        },
+        "rationale": "At 5% creator density × 40K DAU = 2,000. VOXL's runtime creation loop (5 min to first asset) targets higher density than industry (<1%). Even 2% gives 800 active creators.",
+        "source": "[ASSUMPTION — see slide 13 for sensitivity]"
+      },
+      {
+        "id": "creator_density",
+        "label": "Creator Density",
+        "unit": "%",
+        "status": "ASSUMPTION",
+        "default": 5,
+        "range": { "min": 0.5, "max": 20 },
+        "scenarios": {
+          "base": 5,
+          "upside": 10,
+          "downside": 1
+        },
+        "rationale": "Industry: Fortnite 0.08%, Roblox 0.1%. VOXL targets 5%+ because creation IS the gameplay — every player is a potential creator. Blueprint system lowers barrier to 5 minutes.",
+        "source": "voxl_pitch.pdf p6, Claude Roblox VS Voxl.pdf"
+      },
+      {
+        "id": "gmv_per_creator",
+        "label": "Annual GMV per Creator",
+        "unit": "$/year",
+        "status": "ASSUMPTION",
+        "default": 4200,
+        "range": { "min": 500, "max": 25000 },
+        "scenarios": {
+          "base": 4200,
+          "upside": 8000,
+          "downside": 1500
+        },
+        "rationale": "~$350/month. Higher than Roblox median (~$0, most don't monetize) but lower than top creators ($10K+/month). Royalty cascade lifts median via passive downstream income.",
+        "source": "[ASSUMPTION — needs validation with marketplace data]"
+      },
+      {
+        "id": "reuse_rate",
+        "label": "Asset Reuse Rate (Remixes per Asset)",
+        "unit": "×",
+        "status": "ASSUMPTION",
+        "default": 3,
+        "range": { "min": 1, "max": 15 },
+        "scenarios": {
+          "base": 3,
+          "upside": 8,
+          "downside": 1.5
+        },
+        "rationale": "How many times an average asset gets remixed/reused by other creators. Higher reuse = more royalty cascade revenue. The voxel constraint + Blueprint system encourages composability. Minecraft mods average 2-5× reuse.",
+        "source": "[ASSUMPTION — key driver to validate]"
+      }
+    ],
+
+    "economics": [
+      {
+        "id": "p2p_take_rate",
+        "label": "P2P Marketplace Take Rate",
+        "unit": "%",
+        "status": "CONFIRMED",
+        "default": 30,
+        "range": { "min": 15, "max": 40 },
+        "scenarios": {
+          "base": 30,
+          "upside": 30,
+          "downside": 20
+        },
+        "source_value": "30%",
+        "rationale": "Confirmed: Roblox model, 30% transaction fee on all P2P sales. Industry standard (Apple 30%, Steam 30%). Lower than Roblox (~75%).",
+        "source": "voxl_pitch.pdf p17"
+      },
+      {
+        "id": "d2p_margin",
+        "label": "D2P Margin (First-Party Content)",
+        "unit": "%",
+        "status": "CONFIRMED",
+        "default": 100,
+        "range": { "min": 80, "max": 100 },
+        "scenarios": {
+          "base": 100,
+          "upside": 100,
+          "downside": 85
+        },
+        "source_value": "100% (first-party direct sales)",
+        "rationale": "VOXL creates and sells official content. 100% margin minus COGS (payment processing, hosting). Effective ~95% after payment processing.",
+        "source": "voxl_pitch.pdf p17"
+      },
+      {
+        "id": "creator_share",
+        "label": "Creator Share (P2P)",
+        "unit": "%",
+        "status": "CONFIRMED",
+        "default": 70,
+        "range": { "min": 50, "max": 85 },
+        "scenarios": {
+          "base": 70,
+          "upside": 70,
+          "downside": 60
+        },
+        "source_value": "70%",
+        "rationale": "Confirmed: creators keep 70% on P2P sales. This is the primary share — upstream royalties come from the buyer's 100%, not the creator's 70%.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "id": "d2p_p2p_mix",
+        "label": "D2P / P2P Revenue Mix",
+        "unit": "D2P:P2P:Eco",
+        "status": "CONFIRMED",
+        "default": "65:35:0",
+        "scenarios": {
+          "base": "65:35:0",
+          "upside": "35:45:20",
+          "downside": "80:20:0"
+        },
+        "source_value": "Launch 100:0:0 → Checkpoint 65:35:0 → Target 35:45:20",
+        "rationale": "Revenue mix shifts from D2P-heavy (launch) to P2P-heavy (scale) as marketplace liquidity grows. Ecosystem fees activate in Expand phase.",
+        "source": "voxl_pitch.pdf p17"
+      },
+      {
+        "id": "royalty_rates",
+        "label": "Royalty Cascade Rates",
+        "unit": "% per level",
+        "status": "CONFIRMED",
+        "default": [70, 10, 5, 2.5],
+        "rationale": "Direct creator: 70%, Downstream Lv1: 10%, Lv2: 5%, Lv3: 2.5%. Compound multiplier: 14.7× for deeply remixed content.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "id": "ecosystem_fee",
+        "label": "World Publishing Fee",
+        "unit": "Bytes/week",
+        "status": "CONFIRMED",
+        "default": 25,
+        "rationale": "25 Bytes/week per published world on the Atlas.",
+        "source": "voxl_pitch.pdf p17"
+      }
+    ],
+
+    "cost_buckets": [
+      {
+        "id": "payment_processing",
+        "label": "Payment Processing",
+        "unit": "% of GMV",
+        "status": "ASSUMPTION",
+        "default": 4,
+        "range": { "min": 2.5, "max": 6 },
+        "scenarios": {
+          "base": 4,
+          "upside": 3,
+          "downside": 5
+        },
+        "rationale": "Standard payment processing: Stripe/Apple/Google 2.9-3.5% + currency conversion. App store take on mobile purchases adds to this. Blended ~4% of total GMV.",
+        "source": "[ASSUMPTION — industry standard]"
+      },
+      {
+        "id": "infrastructure",
+        "label": "Infrastructure (Hosting + CDN + Servers)",
+        "unit": "% of net revenue",
+        "status": "ASSUMPTION",
+        "default": 12,
+        "range": { "min": 8, "max": 20 },
+        "scenarios": {
+          "base": 12,
+          "upside": 8,
+          "downside": 18
+        },
+        "rationale": "VR game hosting, CDN for voxel assets, multiplayer server costs. Higher than web apps due to real-time multiplayer. Roblox COGS is ~25-30% of revenue (but they host everything).",
+        "source": "[ASSUMPTION — VR platform benchmarks]"
+      },
+      {
+        "id": "moderation",
+        "label": "Trust & Safety / Moderation",
+        "unit": "% of net revenue",
+        "status": "ASSUMPTION",
+        "default": 5,
+        "range": { "min": 3, "max": 10 },
+        "scenarios": {
+          "base": 5,
+          "upside": 3,
+          "downside": 8
+        },
+        "rationale": "Content moderation, asset review, user safety. Voxel constraint makes moderation easier (limited aesthetic space). Partially automated via Boxy ML.",
+        "source": "[ASSUMPTION]"
+      },
+      {
+        "id": "chain_ops",
+        "label": "Blockchain Operations (Sui Gas + Settlement)",
+        "unit": "% of net revenue",
+        "status": "ASSUMPTION",
+        "default": 1,
+        "range": { "min": 0.5, "max": 3 },
+        "scenarios": {
+          "base": 1,
+          "upside": 0.5,
+          "downside": 2
+        },
+        "rationale": "Sui has negligible gas fees (~$0.003 per transaction). Provenance registry, license contracts, royalty settlement all on-chain. At scale, chain ops cost is <1% of revenue.",
+        "source": "[ASSUMPTION — Sui cost benchmarks]"
+      },
+      {
+        "id": "total_cogs_pct",
+        "label": "Total COGS (% of Net Revenue)",
+        "unit": "%",
+        "status": "DERIVED",
+        "default": 22,
+        "range": { "min": 14, "max": 35 },
+        "scenarios": {
+          "base": 22,
+          "upside": 14.5,
+          "downside": 33
+        },
+        "derivation": "payment_processing_adjusted + infrastructure + moderation + chain_ops",
+        "note": "Payment processing is % of GMV; others are % of net revenue. Need to convert to common base for total COGS."
+      }
+    ],
+
+    "operating_costs": [
+      {
+        "id": "quarterly_burn",
+        "label": "Quarterly Burn Rate",
+        "unit": "$/quarter",
+        "status": "CONFIRMED",
+        "scenarios": {
+          "seed": 550000,
+          "wedge": 750000,
+          "expand": 940000
+        },
+        "source": "pathtovoxl.pdf p3"
+      },
+      {
+        "id": "total_burn",
+        "label": "Total Phase Burn",
+        "unit": "$",
+        "status": "CONFIRMED",
+        "scenarios": {
+          "seed": 550000,
+          "wedge": 2600000,
+          "expand": 5400000
+        },
+        "source": "pathtovoxl.pdf p3"
+      },
+      {
+        "id": "headcount",
+        "label": "Team Size",
+        "unit": "people",
+        "status": "CONFIRMED",
+        "scenarios": {
+          "seed": 21,
+          "wedge": 29,
+          "expand": 33
+        },
+        "source": "pathtovoxl.pdf p3"
+      }
+    ]
+  },
+
+  "scenario_presets": {
+    "description": "Three scenario presets that change all slider defaults. Base matches the phased growth plan. Upside assumes strong VR adoption. Downside stress-tests the model.",
+
+    "base": {
+      "label": "Base Case (Wedge Checkpoint)",
+      "description": "Matches the phased growth plan. 70K DAU, $0.10 ARPDAU, 65/35 D2P/P2P mix. $2.5M annual revenue.",
+      "color": "#00D4AA",
+      "inputs": {
+        "dau": 70000,
+        "dau_mau_ratio": 33,
+        "d30_retention": 25,
+        "payer_pct": 7,
+        "arpdau": 0.10,
+        "active_creators": 2000,
+        "gmv_per_creator": 4200,
+        "reuse_rate": 3,
+        "p2p_take_rate": 30,
+        "creator_share": 70,
+        "d2p_share": 65,
+        "payment_processing": 4,
+        "infrastructure": 12,
+        "moderation": 5,
+        "chain_ops": 1
+      },
+      "outputs": {
+        "mau": 212121,
+        "arppu_monthly": 43,
+        "d2p_revenue_annual": 1660750,
+        "p2p_gmv_annual": 2987917,
+        "p2p_revenue_annual": 896375,
+        "total_net_revenue": 2557125,
+        "total_gmv": 4648667,
+        "creator_payouts_annual": 2091542,
+        "cogs_total": 563568,
+        "gross_profit": 1993557,
+        "gross_margin_pct": 78
+      }
+    },
+
+    "upside": {
+      "label": "Upside Case (Strong VR Adoption)",
+      "description": "VR adoption exceeds expectations. Higher DAU, higher ARPDAU from ecosystem revenue, P2P-heavy mix. Assumes Expand phase metrics.",
+      "color": "#FFD700",
+      "inputs": {
+        "dau": 150000,
+        "dau_mau_ratio": 40,
+        "d30_retention": 35,
+        "payer_pct": 12,
+        "arpdau": 0.20,
+        "active_creators": 5000,
+        "gmv_per_creator": 8000,
+        "reuse_rate": 8,
+        "p2p_take_rate": 30,
+        "creator_share": 70,
+        "d2p_share": 35,
+        "payment_processing": 3,
+        "infrastructure": 8,
+        "moderation": 3,
+        "chain_ops": 0.5
+      },
+      "outputs": {
+        "mau": 375000,
+        "arppu_monthly": 50,
+        "d2p_revenue_annual": 3832500,
+        "p2p_gmv_annual": 12167500,
+        "p2p_revenue_annual": 3650250,
+        "total_net_revenue": 10950000,
+        "total_gmv": 16000000,
+        "creator_payouts_annual": 8517250,
+        "cogs_total": 1423500,
+        "gross_profit": 9526500,
+        "gross_margin_pct": 87
+      }
+    },
+
+    "downside": {
+      "label": "Downside Case (Slow VR Adoption)",
+      "description": "VR market growth stalls. Lower DAU, lower conversion, D2P-heavy (marketplace takes longer to activate). Stress-tests viability.",
+      "color": "#FF4444",
+      "inputs": {
+        "dau": 20000,
+        "dau_mau_ratio": 20,
+        "d30_retention": 15,
+        "payer_pct": 3,
+        "arpdau": 0.05,
+        "active_creators": 500,
+        "gmv_per_creator": 1500,
+        "reuse_rate": 1.5,
+        "p2p_take_rate": 30,
+        "creator_share": 70,
+        "d2p_share": 80,
+        "payment_processing": 5,
+        "infrastructure": 18,
+        "moderation": 8,
+        "chain_ops": 2
+      },
+      "outputs": {
+        "mau": 100000,
+        "arppu_monthly": 50,
+        "d2p_revenue_annual": 292000,
+        "p2p_gmv_annual": 243333,
+        "p2p_revenue_annual": 73000,
+        "total_net_revenue": 365000,
+        "total_gmv": 535333,
+        "creator_payouts_annual": 170333,
+        "cogs_total": 120450,
+        "gross_profit": 244550,
+        "gross_margin_pct": 67
+      }
+    }
+  },
+
+  "sensitivity_analysis": {
+    "headline": "Which Variables Move Gross Profit Most?",
+    "description": "Tornado chart showing the impact of a ±20% change in each key variable on annual Gross Profit. Variables are ranked by impact — the longest bars have the most leverage.",
+
+    "ranked_variables": [
+      {
+        "rank": 1,
+        "variable": "DAU",
+        "impact_label": "Highest Impact",
+        "impact_description": "DAU is the primary driver. ±20% DAU = ±20% revenue (linear). All other variables are multiplied by DAU. Focus: user acquisition, retention, and virality.",
+        "pct_change_on_gp": 20,
+        "color": "#FF4444"
+      },
+      {
+        "rank": 2,
+        "variable": "ARPDAU",
+        "impact_label": "High Impact",
+        "impact_description": "ARPDAU determines revenue intensity. ±20% ARPDAU = ±20% revenue. Driven by payer%, ARPPU, and D2P/P2P mix. Focus: content quality, pricing, marketplace liquidity.",
+        "pct_change_on_gp": 20,
+        "color": "#FF6B35"
+      },
+      {
+        "rank": 3,
+        "variable": "D30 Retention",
+        "impact_label": "High Impact (Compound)",
+        "impact_description": "Retention compounds over time — higher D30 → higher DAU at steady state. A 5pp improvement in D30 can increase steady-state DAU by 25-40%. Focus: creation loop stickiness, social features.",
+        "pct_change_on_gp": 15,
+        "color": "#FF6B35"
+      },
+      {
+        "rank": 4,
+        "variable": "Payer %",
+        "impact_label": "Medium Impact",
+        "impact_description": "Higher payer % means more monetizing users per DAU. Moving from 5% to 7% (industry VR average) is +40% revenue with same DAU. Focus: value proposition clarity, low-friction purchasing.",
+        "pct_change_on_gp": 12,
+        "color": "#FFB300"
+      },
+      {
+        "rank": 5,
+        "variable": "Reuse Rate",
+        "impact_label": "Medium Impact (Compound)",
+        "impact_description": "Higher asset reuse rate = more remix royalties = more GMV without new content creation. Reuse rate is the unique VOXL lever that competitors don't have. Focus: composability, Blueprint quality.",
+        "pct_change_on_gp": 10,
+        "color": "#FFB300"
+      },
+      {
+        "rank": 6,
+        "variable": "Creator Density",
+        "impact_label": "Medium Impact",
+        "impact_description": "More creators = more content = better discovery = more players. Creator density is the flywheel variable. Even small improvements (1% → 3%) transform marketplace liquidity.",
+        "pct_change_on_gp": 8,
+        "color": "#4A90D9"
+      },
+      {
+        "rank": 7,
+        "variable": "Take Rate",
+        "impact_label": "Low Impact (Fixed)",
+        "impact_description": "Take rate is strategically fixed at 30%. Changing it has linear impact on revenue but inverse impact on creator attraction. Not a lever to pull — it's a commitment.",
+        "pct_change_on_gp": 6,
+        "color": "#00D4AA"
+      },
+      {
+        "rank": 8,
+        "variable": "COGS %",
+        "impact_label": "Low Impact",
+        "impact_description": "COGS is relatively fixed at 22% of net revenue. Infrastructure costs scale sub-linearly. Blockchain ops on Sui are negligible. Not a primary lever.",
+        "pct_change_on_gp": 4,
+        "color": "#999999"
+      }
+    ],
+
+    "key_insight": "The three variables that matter most are DAU, ARPDAU, and D30 Retention. These are all driven by the same thing: the quality of the creation-play loop. If the product works, the economics follow. Reuse Rate is the VOXL-specific lever — it's the royalty cascade multiplier that doesn't exist on any other platform."
+  },
+
+  "key_drivers": {
+    "headline": "Four Key Drivers to Move",
+    "drivers": [
+      {
+        "driver": "Reuse Rate",
+        "current": "Unknown — need marketplace data",
+        "target": "3× average reuse per asset",
+        "why_it_matters": "Higher reuse = more royalty cascade revenue = more creator incentive = more content. This is VOXL's unique economic lever. No other platform has it.",
+        "how_to_move": "Better composability tools, Blueprint quality, remix-friendly asset design, featured remix showcases"
+      },
+      {
+        "driver": "D30 Retention",
+        "current": "Unknown — pre-launch",
+        "target": "25%",
+        "why_it_matters": "Retention compounds DAU. A 5pp improvement in D30 = 25-40% higher steady-state DAU. Retention IS the product-market fit signal.",
+        "how_to_move": "Creation loop stickiness, social features, daily/weekly content drops, progression system, community events"
+      },
+      {
+        "driver": "Creator Earnings",
+        "current": "Unknown — pre-marketplace",
+        "target": "$350/month median for active creators",
+        "why_it_matters": "Creator earnings = creator retention = content supply = player retention. The flywheel starts with creators earning enough to keep creating.",
+        "how_to_move": "Royalty cascade, featured creator program, low marketplace listing barrier, Boxy ML asset enhancement"
+      },
+      {
+        "driver": "Marketplace Liquidity",
+        "current": "Zero — pre-launch",
+        "target": "1,000+ listed items by Wedge month 6",
+        "why_it_matters": "Liquidity = buyers find what they want, sellers find buyers. Without liquidity, the marketplace is a ghost town. This is the cold-start problem.",
+        "how_to_move": "D2P seed content (official VOXL items), Blueprint starter packs, creator onboarding program, IP collabs (Atari), community challenges"
+      }
+    ]
+  },
+
+  "guardrails": {
+    "headline": "Input Guardrails",
+    "description": "The calculator flags nonsensical inputs to prevent garbage-in-garbage-out.",
+    "rules": [
+      {
+        "rule": "take_rate + creator_share ≤ 100%",
+        "message": "Platform take + creator share cannot exceed 100%. The remainder goes to upstream royalties and reserves.",
+        "severity": "error"
+      },
+      {
+        "rule": "payer_pct ≤ 30%",
+        "message": "Payer conversion above 30% is unrealistic for any free-to-play game. Even top-performing games rarely exceed 15%.",
+        "severity": "warning"
+      },
+      {
+        "rule": "ARPDAU ≤ $1.00",
+        "message": "ARPDAU above $1.00 is extremely rare in gaming. Only gacha-heavy mobile games approach this. VR games typically $0.05-$0.20.",
+        "severity": "warning"
+      },
+      {
+        "rule": "DAU ≤ MAU",
+        "message": "DAU cannot exceed MAU. Typical DAU/MAU ratio is 20-40%.",
+        "severity": "error"
+      },
+      {
+        "rule": "D2P% + P2P% + Eco% = 100%",
+        "message": "Revenue mix must sum to 100%.",
+        "severity": "error"
+      },
+      {
+        "rule": "gross_margin ≥ 0",
+        "message": "Negative gross margin means COGS exceeds revenue. The model is unsustainable at these cost levels.",
+        "severity": "error"
+      }
+    ]
+  },
+
+  "cross_validation": {
+    "headline": "MAU-Driven vs Creator-Driven: Both Should Converge",
+    "mau_driven": {
+      "label": "MAU-Driven GMV",
+      "formula": "GMV = MAU × payer% × ARPPU × 12",
+      "base_result": "210K × 7% × $43 × 12 = $7.6M total player spend",
+      "note": "This is total player spend (GMV). Net revenue is the platform's share."
+    },
+    "creator_driven": {
+      "label": "Creator-Driven GMV",
+      "formula": "GMV = Active Creators × Annual GMV/Creator",
+      "base_result": "2,000 × $4,200 = $8.4M total marketplace volume",
+      "note": "This is total marketplace volume. Includes D2P + P2P."
+    },
+    "convergence": "Both models produce GMV in the $7-9M range at base case. The ~10% gap is within expected estimation error. If the models diverge significantly, it signals a pricing or volume assumption problem.",
+    "source": "[ANALYSIS — cross-validation of slide 13 models]"
+  },
+
+  "investor_notes": [
+    {
+      "id": 1,
+      "note": "DAU and ARPDAU are the only two variables needed to compute net revenue (DAU × ARPDAU × 365). Everything else is decomposition for understanding what drives those two numbers.",
+      "category": "simplification"
+    },
+    {
+      "id": 2,
+      "note": "The gross margin of 67-87% across scenarios is healthy for a platform business. Roblox gross margin is ~25-30% (they bear developer costs). VOXL's model is more capital-efficient because creators bear their own development costs.",
+      "category": "margin"
+    },
+    {
+      "id": 3,
+      "note": "Reuse Rate is the VOXL-specific sensitivity lever. No other gaming platform has a comparable variable because no other platform has derivative royalties at the protocol level. If reuse rate reaches 5×+, the creator economics become dramatically better than any competitor.",
+      "category": "unique_lever"
+    },
+    {
+      "id": 4,
+      "note": "The downside case ($365K revenue) still produces positive gross profit ($245K) at 67% margin. The model is resilient even under stress because D2P provides a revenue floor independent of marketplace liquidity.",
+      "category": "resilience"
+    },
+    {
+      "id": 5,
+      "note": "Breakeven is approximately $750K/quarter burn ÷ ($0.10 ARPDAU × 365) = ~20.5K DAU needed to cover Wedge-phase operating costs from revenue alone. This is within the Seed → Wedge ramp.",
+      "category": "breakeven"
+    }
+  ],
+
+  "design_tokens": {
+    "bg_primary": "#0D0D0D",
+    "bg_card": "#1A1A2E",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#AAAAAA",
+    "color_formula_1": "#FFD700",
+    "color_formula_2": "#00D4AA",
+    "color_formula_3": "#4A90D9",
+    "color_formula_4": "#9B59B6",
+    "color_confirmed": "#00C853",
+    "color_target": "#4A90D9",
+    "color_assumption": "#FF6B35",
+    "color_derived": "#9B59B6",
+    "color_base": "#00D4AA",
+    "color_upside": "#FFD700",
+    "color_downside": "#FF4444",
+    "font_mono": "'JetBrains Mono', 'Fira Code', monospace",
+    "border_radius": "8px"
+  },
+
+  "mode_behavior": {
+    "presenter": {
+      "formulas": "Clean display, variable values filled in (base case)",
+      "model_panel": "Hidden",
+      "output_dashboard": "Headline outputs only (GMV, Revenue, Gross Profit)",
+      "scenario_toggle": "Hidden (base case shown)",
+      "sensitivity": "Hidden",
+      "guardrails": "Hidden",
+      "source_citations": "Hidden"
+    },
+    "investor": {
+      "formulas": "Click any variable to see its details + source",
+      "model_panel": "Interactive — all sliders visible and adjustable",
+      "output_dashboard": "Full computed outputs with breakdown bars",
+      "scenario_toggle": "3 scenario buttons (Base/Upside/Downside)",
+      "sensitivity": "Tornado chart visible with ranked variables",
+      "guardrails": "Active — warnings shown in real-time",
+      "source_citations": "On hover/click per variable"
+    },
+    "builder": {
+      "formulas": "Editable — change formula structure",
+      "model_panel": "All inputs editable (free text), add/remove variables",
+      "output_dashboard": "Fully editable",
+      "scenario_toggle": "Edit scenario presets + add custom scenarios",
+      "sensitivity": "Editable impact values",
+      "guardrails": "Editable rules",
+      "source_citations": "Editable"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface);
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.videoWrap {
+  position: relative;
+  aspect-ratio: 16/9;
+  cursor: pointer;
+  background: #000;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.playOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.25);
+  transition: background var(--transition-fast);
+}
+
+.videoWrap:hover .playOverlay {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.playIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  color: var(--text);
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.2);
+  transition: transform var(--transition-fast);
+}
+
+.videoWrap:hover .playIcon {
+  transform: scale(1.1);
+}
+
+.info {
+  padding: var(--space-md) var(--space-lg);
+}
+
+.title {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  margin-bottom: var(--space-xs);
+}
+
+.desc {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--muted);
+}

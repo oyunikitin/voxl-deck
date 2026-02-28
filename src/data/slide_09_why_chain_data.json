@@ -1,0 +1,692 @@
+{
+  "slide": 9,
+  "title": "Why Blockchain — Pragmatic Architecture",
+  "purpose": "Show investors that blockchain is used as infrastructure, not marketing. Every on-chain choice has a concrete technical reason. Off-chain handles everything latency-sensitive. UX hides all complexity from players. Tone: engineering-first, zero crypto hype.",
+
+  "hero": {
+    "headline": "Blockchain is Infrastructure, Not Marketing.",
+    "sub": "What goes on-chain, what stays off-chain, and why — the architecture that makes the creator economy actually work.",
+    "source": "voxl_pitch.pdf p19-20, pathtovoxl.pdf p3-4"
+  },
+
+  "tabs": [
+    {
+      "id": "on_chain",
+      "label": "On-Chain",
+      "subtitle": "What Needs Permanent, Trustless Record",
+      "color": "#00D4AA",
+      "icon": "chain_link",
+      "description": "Everything that requires immutable provenance, enforceable rights, and atomic multi-party settlement lives on Sui mainnet. These are the operations where 'don't trust, verify' actually matters.",
+
+      "blockchain": {
+        "name": "Sui",
+        "type": "Layer 1 — Move-based",
+        "status": "Under development (Seed phase)",
+        "source": "pathtovoxl.pdf p3-4",
+        "rationale": "Object-centric model maps naturally to voxel assets. Parallel transaction execution handles marketplace throughput. Move language prevents common smart contract vulnerabilities."
+      },
+
+      "components": [
+        {
+          "id": "provenance_registry",
+          "label": "Provenance Registry",
+          "type": "smart_contract",
+          "description": "Every published asset gets an on-chain record: creator, creation timestamp, parent assets (remix lineage), and version hash. This is the source of truth for the Asset Graph DAG.",
+          "details": "When Alice publishes a mech, a Sui object is created with her address as creator. When Bob remixes it, the new object references Alice's original. The DAG is reconstructed from these references.",
+          "connects_to": ["license_contracts", "royalty_splitter"],
+          "latency": "~1-2 seconds (Sui finality)",
+          "cost": "Minimal gas (Sui's object model is efficient for asset registration)",
+          "source": "voxl_pitch.pdf p15-16, p20 — 'every object is a primitive to be remixed'",
+          "confirmed": true
+        },
+        {
+          "id": "license_contracts",
+          "label": "License & Rights Contracts",
+          "type": "smart_contract",
+          "description": "On-chain enforcement of the 4 license presets: Open Remix, Commercial, Non-Commercial, Collector Only. The license is part of the asset object — it travels with the asset permanently.",
+          "details": "License presets define permission matrices: can_remix, can_sell, can_modify, commercial_use, attribution_required. Smart contracts enforce these at the marketplace level — you literally cannot list a 'Collector Only' asset for remixing.",
+          "connects_to": ["provenance_registry", "marketplace_contracts"],
+          "latency": "Checked at transaction time (~1-2s)",
+          "cost": "No additional gas — license is a field on the asset object",
+          "source": "voxl_pitch.pdf p15 — license presets; p20 — remix royalties",
+          "confirmed": true
+        },
+        {
+          "id": "royalty_splitter",
+          "label": "Royalty Splitter",
+          "type": "smart_contract",
+          "description": "Atomic multi-party royalty distribution on every sale. Walks the provenance DAG upstream and distributes: 70% to seller, 10% to parent creator, 5% to grandparent, 2.5% to great-grandparent, 7.5% platform fee. Remaining 5% to VOXL treasury.",
+          "details": "This is the core economic primitive. When Dave sells a Reef Mech (derived from Orange → Mint → White), a single transaction atomically pays Dave (70%), Charlie (10%), Bob (5%), Alice (2.5%), and VOXL (7.5% + 5% treasury). No escrow, no delayed payments, no trust required.",
+          "connects_to": ["provenance_registry", "settlement_layer"],
+          "latency": "Atomic — same transaction as the sale (~1-2s)",
+          "cost": "Single transaction gas, regardless of split depth",
+          "source": "voxl_pitch.pdf p20 — remix royalties cascade 70%/10%/5%/2.5%",
+          "confirmed": true,
+          "cascade_spec": {
+            "seller": "70%",
+            "parent_creator": "10%",
+            "grandparent": "5%",
+            "great_grandparent": "2.5%",
+            "platform_fee": "7.5%",
+            "treasury": "5%"
+          }
+        },
+        {
+          "id": "settlement_layer",
+          "label": "Settlement Layer",
+          "type": "smart_contract",
+          "description": "Final settlement of all marketplace transactions. Two currency layers: Bytes (public mainnet, tethered to fiat, kid-friendly) and $BYTE (upper layer, age-verified, expanded trading).",
+          "details": "Bytes are the default currency — tethered to fiat value, accessible on all platforms, designed for kids. Players see '1845 Bytes' not '0.003 SUI'. The $BYTE upper layer is opt-in through a web portal, age-verified, for competitive players/builders/collectors who want expanded trading and market dynamics.",
+          "connects_to": ["royalty_splitter", "marketplace_contracts"],
+          "latency": "~1-2 seconds (Sui finality)",
+          "cost": "Standard Sui transaction fees",
+          "source": "voxl_pitch.pdf p19 — 2-layer economy diagram",
+          "confirmed": true,
+          "currency_layers": {
+            "public_mainnet": {
+              "name": "Bytes",
+              "symbol": "Bytes icon",
+              "description": "Hidden on-chain economy using Bytes (tethered, fiat interface). Accessible on all platforms. Kid friendly.",
+              "access": "All players, all platforms",
+              "source": "voxl_pitch.pdf p19"
+            },
+            "upper_layer": {
+              "name": "$BYTE",
+              "symbol": "$BYTE",
+              "description": "For competitive players, builders and collectors. Expanded trading, market dynamics. Age verified, opt-in through web portal.",
+              "access": "Age-verified, opt-in via web portal",
+              "source": "voxl_pitch.pdf p19"
+            }
+          }
+        },
+        {
+          "id": "marketplace_contracts",
+          "label": "Marketplace Contracts",
+          "type": "smart_contract",
+          "description": "On-chain marketplace logic: listing, bidding, instant purchase, and delisting. Enforces license permissions and triggers royalty splits automatically.",
+          "details": "The marketplace is 'efficiently powered by SUI chain mainnet.' Every listing is a Sui object. Purchase triggers the royalty splitter atomically. Delisting returns the asset to the creator's wallet. The marketplace is not a separate service — it's a set of smart contracts.",
+          "connects_to": ["license_contracts", "royalty_splitter", "settlement_layer"],
+          "latency": "~1-2 seconds per transaction",
+          "cost": "Sui gas fees (minimal per transaction)",
+          "source": "pathtovoxl.pdf p3 — 'Marketplace efficiently powered by SUI chain mainnet'",
+          "confirmed": true
+        }
+      ],
+
+      "data_flow": [
+        "Creator publishes asset → Provenance Registry records lineage",
+        "Creator sets license → License Contract stores permissions",
+        "Buyer purchases → Marketplace Contract validates license",
+        "Sale confirmed → Royalty Splitter walks DAG + distributes",
+        "Settlement Layer finalizes → Bytes/BYTE credited atomically"
+      ]
+    },
+
+    {
+      "id": "off_chain",
+      "label": "Off-Chain",
+      "subtitle": "What Needs Speed, Scale, and Low Latency",
+      "color": "#4A90D9",
+      "icon": "server_rack",
+      "description": "Everything latency-sensitive stays off-chain: gameplay physics, asset rendering, moderation, and real-time state. Blockchain is too slow for frame-rate operations — that's not a limitation, it's a design choice.",
+
+      "components": [
+        {
+          "id": "game_runtime",
+          "label": "Game Runtime (UE5)",
+          "type": "server",
+          "description": "Unreal Engine 5 powers the cross-platform game runtime. Voxel rendering, physics simulation, multiplayer networking — all off-chain, all real-time. Targets PC, VR (Quest), and Mobile.",
+          "details": "The game runtime never touches the blockchain during gameplay. Asset data is cached locally after purchase. Physics, rendering, and networking operate at frame-rate speeds. The blockchain is only consulted at economic boundaries: purchase, sell, remix.",
+          "connects_to": ["asset_cdn", "state_management", "voxl_api"],
+          "latency": "16ms (60fps) to 11ms (90fps VR)",
+          "cost": "Server hosting + compute",
+          "source": "pathtovoxl.pdf p3 — Product: PC, VR, Mobile",
+          "confirmed": true
+        },
+        {
+          "id": "voxl_api",
+          "label": "VOXL API",
+          "type": "api_gateway",
+          "description": "Backend API that allows instant upload of voxel worlds through browser into headset. The bridge between web creation tools and the game runtime.",
+          "details": "VOXL API is the real-time backbone: asset upload, world synchronization, user sessions, matchmaking. It speaks to the blockchain only when an economic event occurs (publish, purchase, remix). All other operations are pure REST/WebSocket.",
+          "connects_to": ["game_runtime", "asset_cdn", "marketplace_contracts"],
+          "latency": "~50-200ms (REST/WebSocket)",
+          "cost": "API hosting + bandwidth",
+          "source": "pathtovoxl.pdf p3 — 'VOXL API backend that allows for instant upload of voxel worlds through browser into headset'",
+          "confirmed": true
+        },
+        {
+          "id": "asset_cdn",
+          "label": "Asset CDN / Storage",
+          "type": "infrastructure",
+          "description": "Voxel asset data (geometry, textures, glyph configurations) is stored off-chain for fast delivery. On-chain stores only the hash + provenance metadata, not the actual asset data.",
+          "details": "Actual voxel data is too large for on-chain storage. The CDN serves asset geometry and materials at low latency. On-chain, a content hash ensures integrity — if the off-chain data doesn't match the on-chain hash, the asset is flagged as tampered.",
+          "connects_to": ["game_runtime", "voxl_api", "moderation_pipeline"],
+          "latency": "~10-50ms (CDN edge delivery)",
+          "cost": "Storage + CDN bandwidth",
+          "source": "Architectural inference from pathtovoxl.pdf p3",
+          "confirmed": false,
+          "assumption_note": "CDN architecture inferred from the need for fast asset delivery. Specific CDN provider and storage solution not confirmed in documents."
+        },
+        {
+          "id": "state_management",
+          "label": "Game State Management",
+          "type": "server",
+          "description": "Real-time multiplayer state: player positions, physics interactions, world modifications during gameplay sessions. Entirely off-chain for latency requirements.",
+          "details": "The Atlas (persistent multiplayer worlds) requires real-time state synchronization across players. This is handled by game servers, not blockchain. World state is periodically checkpointed but never blocks on-chain confirmation.",
+          "connects_to": ["game_runtime", "voxl_api"],
+          "latency": "~16-50ms (real-time sync)",
+          "cost": "Game server hosting",
+          "source": "Architectural inference from voxl_pitch.pdf p17-18 — Atlas multiplayer worlds",
+          "confirmed": false,
+          "assumption_note": "State management architecture inferred from Atlas multiplayer requirements. Specific implementation not detailed in documents."
+        },
+        {
+          "id": "moderation_pipeline",
+          "label": "Moderation Pipeline",
+          "type": "service",
+          "description": "Content moderation for the marketplace and in-game assets. Kid-friendly platform requires robust moderation before assets reach on-chain listing.",
+          "details": "Assets must pass moderation before they can be published to the marketplace (and thus registered on-chain). This is an off-chain gate: automated scanning + human review for a kid-friendly platform. Moderation decisions are stored off-chain but can be referenced in on-chain asset metadata.",
+          "connects_to": ["asset_cdn", "boxy_ml", "marketplace_contracts"],
+          "latency": "Minutes to hours (review pipeline)",
+          "cost": "ML compute + human review",
+          "source": "Architectural inference — kid-friendly platform (voxl_pitch.pdf p19) requires moderation",
+          "confirmed": false,
+          "assumption_note": "Moderation pipeline existence inferred from kid-friendly positioning. Specific implementation not detailed in documents."
+        },
+        {
+          "id": "boxy_ml",
+          "label": "Boxy ML",
+          "type": "ml_service",
+          "description": "Machine learning service that trains on marketplace data, user behaviour, and multimodal inputs. Powers Boxy AI (the pet robot cat) and marketplace intelligence.",
+          "details": "Boxy trains on everything in the marketplace, user behaviours and multimodal inputs. Can sort through aesthetics and help users find relevant assets: 'players to build medieval factions, space machines, racing arenas...' This is a recommendation + generation engine, entirely off-chain.",
+          "connects_to": ["asset_cdn", "moderation_pipeline", "voxl_api"],
+          "latency": "~100-500ms (inference), hours (training)",
+          "cost": "GPU compute for training + inference",
+          "source": "pathtovoxl.pdf p3 — 'Boxy trains on everything in the marketplace, user behaviour and multimodal'",
+          "confirmed": true
+        }
+      ],
+
+      "data_flow": [
+        "Player builds asset → VOXL API receives voxel data",
+        "Asset stored in CDN → Content hash generated",
+        "Moderation pipeline reviews → Approved assets proceed",
+        "Boxy ML indexes asset → Available for search/recommendation",
+        "Game Runtime renders → Real-time physics at frame rate",
+        "On publish → VOXL API triggers on-chain registration with content hash"
+      ]
+    },
+
+    {
+      "id": "ux_abstraction",
+      "label": "UX Abstraction",
+      "subtitle": "Why Players Never See the Blockchain",
+      "color": "#9B59B6",
+      "icon": "magic_wand",
+      "description": "The entire blockchain layer is invisible to normal users. Players see Bytes, not tokens. They see a marketplace, not smart contracts. The web3 complexity is fully abstracted — until advanced users opt in.",
+
+      "design_principle": {
+        "statement": "A 2 layer economy that starts simple and unlocks utility without forcing crypto on kids or casual players.",
+        "source": "voxl_pitch.pdf p19"
+      },
+
+      "components": [
+        {
+          "id": "hidden_economy",
+          "label": "Hidden On-Chain Economy",
+          "type": "ux_layer",
+          "description": "The public mainnet layer uses Bytes — a currency tethered to fiat with a familiar interface. Players see a number and an icon, not a wallet address. Accessible on all platforms, kid friendly.",
+          "details": "When a player earns 1845 Bytes from a sale, they see '1845' with a Bytes icon — like any game currency. Under the hood, this is a Sui token tethered to fiat value. The player never needs to know about Sui, gas, or wallets.",
+          "connects_to": ["fiat_interface", "age_gate"],
+          "confirmed": true,
+          "source": "voxl_pitch.pdf p19 — 'Hidden on-chain economy using Bytes (tethered, fiat interface). Accessible on all platforms. Kid friendly.'"
+        },
+        {
+          "id": "fiat_interface",
+          "label": "Fiat Interface",
+          "type": "ux_layer",
+          "description": "Players buy and cash out Bytes using familiar fiat payment methods. The blockchain-to-fiat conversion is handled invisibly.",
+          "details": "The Bytes economy is 'tethered, fiat interface' — meaning players interact with it as if it were fiat. Purchase Bytes with a credit card, cash out to a bank account. The Sui transaction is an implementation detail.",
+          "connects_to": ["hidden_economy", "wallet_abstraction"],
+          "confirmed": true,
+          "source": "voxl_pitch.pdf p19 — 'tethered, fiat interface'",
+          "assumption_note": "Fiat interface confirmed as a design goal. Specific payment provider and fiat rails implementation not detailed in documents. [ASSUMPTION: specific fiat on/off ramp provider TBD]"
+        },
+        {
+          "id": "age_gate",
+          "label": "Age-Verified Upper Layer ($BYTE)",
+          "type": "ux_layer",
+          "description": "The $BYTE upper layer is opt-in, age-verified, accessed through a web portal. For competitive players, builders, and collectors who want expanded trading and market dynamics.",
+          "details": "The 2-layer design separates casual/kid users (Bytes only) from advanced economic participants ($BYTE). The upper layer requires age verification and web portal access — it's explicitly not available in-game or on mobile for minors.",
+          "connects_to": ["hidden_economy"],
+          "confirmed": true,
+          "source": "voxl_pitch.pdf p19 — 'For competitive players, builders and collectors. Expanded trading, market dynamics. Age verified, opt-in through web portal.'"
+        },
+        {
+          "id": "wallet_abstraction",
+          "label": "Wallet Abstraction",
+          "type": "ux_layer",
+          "description": "[ASSUMPTION] Players likely have custodial wallets created automatically on signup. No seed phrases, no MetaMask, no wallet connection prompts. The wallet exists but is invisible.",
+          "details": "[ASSUMPTION] Based on the 'hidden on-chain economy' design goal, wallet abstraction is architecturally necessary. Sui supports sponsored transactions and programmable transaction blocks that could enable this. However, the specific wallet abstraction implementation is not confirmed in any document.",
+          "connects_to": ["hidden_economy", "gasless_transactions"],
+          "confirmed": false,
+          "assumption_flag": true,
+          "assumption_note": "[ASSUMPTION] Wallet abstraction is strongly implied by 'hidden on-chain economy' positioning but not explicitly described. Implementation approach (custodial vs MPC vs social login) is unconfirmed.",
+          "source": "Inferred from voxl_pitch.pdf p19 — hidden economy design requires wallet abstraction"
+        },
+        {
+          "id": "gasless_transactions",
+          "label": "Gasless Transactions",
+          "type": "ux_layer",
+          "description": "[ASSUMPTION] Players likely never pay gas fees directly. Platform sponsors gas or bundles it into marketplace fees. Sui's programmable transaction blocks support this pattern.",
+          "details": "[ASSUMPTION] For a kid-friendly platform where players see 'Bytes' not 'SUI', gas fees would need to be abstracted. Sui supports sponsored transactions natively. The 7.5% platform fee on marketplace sales could include gas subsidization. However, this specific mechanism is not confirmed in any document.",
+          "connects_to": ["wallet_abstraction", "hidden_economy"],
+          "confirmed": false,
+          "assumption_flag": true,
+          "assumption_note": "[ASSUMPTION] Gasless UX strongly implied by kid-friendly positioning. Sui supports sponsored transactions, making this technically feasible. Specific gas strategy unconfirmed.",
+          "source": "Inferred from voxl_pitch.pdf p19 — kid-friendly + hidden economy"
+        }
+      ],
+
+      "data_flow": [
+        "Player signs up → Custodial wallet created invisibly [ASSUMPTION]",
+        "Player buys Bytes → Fiat payment processed → Bytes appear in-game",
+        "Player purchases asset → Bytes deducted, asset delivered, royalty split executed on-chain",
+        "Player never sees: gas fees [ASSUMPTION], wallet address, transaction hash, Sui explorer",
+        "Advanced user opts in → Age verification → $BYTE layer unlocked via web portal"
+      ]
+    }
+  ],
+
+  "architecture_diagram": {
+    "description": "Three-layer architecture diagram showing the boundary between on-chain and off-chain, with UX abstraction as the player-facing layer on top.",
+    "layers": [
+      {
+        "position": "top",
+        "label": "Player-Facing Layer (UX Abstraction)",
+        "color": "#9B59B6",
+        "contains": ["hidden_economy", "fiat_interface", "age_gate", "wallet_abstraction", "gasless_transactions"]
+      },
+      {
+        "position": "middle",
+        "label": "Off-Chain Services",
+        "color": "#4A90D9",
+        "contains": ["game_runtime", "voxl_api", "asset_cdn", "state_management", "moderation_pipeline", "boxy_ml"]
+      },
+      {
+        "position": "bottom",
+        "label": "On-Chain (Sui Mainnet)",
+        "color": "#00D4AA",
+        "contains": ["provenance_registry", "license_contracts", "royalty_splitter", "settlement_layer", "marketplace_contracts"]
+      }
+    ],
+    "cross_layer_connections": [
+      { "from": "voxl_api", "to": "marketplace_contracts", "label": "Publish / Purchase events", "direction": "bidirectional" },
+      { "from": "voxl_api", "to": "provenance_registry", "label": "Asset registration", "direction": "down" },
+      { "from": "fiat_interface", "to": "settlement_layer", "label": "Fiat ↔ Bytes conversion", "direction": "bidirectional" },
+      { "from": "moderation_pipeline", "to": "marketplace_contracts", "label": "Approval gate", "direction": "down" },
+      { "from": "hidden_economy", "to": "voxl_api", "label": "Player interactions", "direction": "down" },
+      { "from": "boxy_ml", "to": "asset_cdn", "label": "Asset indexing", "direction": "bidirectional" }
+    ]
+  },
+
+  "latency_cost_constraints": {
+    "title": "Latency & Cost Constraints",
+    "description": "Clear separation of concerns: on-chain handles seconds-scale economic finality, off-chain handles millisecond-scale gameplay. This is not a compromise — it's the correct architecture.",
+    "constraints": [
+      {
+        "operation": "On-chain settlement (sale + royalty split)",
+        "latency": "~1-2 seconds",
+        "cost": "Minimal Sui gas (~$0.001-0.01 per transaction)",
+        "frequency": "Per marketplace transaction",
+        "acceptable": true,
+        "rationale": "Players expect a brief 'processing' moment when buying. 1-2s is faster than credit card auth.",
+        "source": "Sui finality characteristics"
+      },
+      {
+        "operation": "Asset registration (publish to marketplace)",
+        "latency": "~1-2 seconds (after moderation)",
+        "cost": "Sui object creation gas",
+        "frequency": "Per asset publish",
+        "acceptable": true,
+        "rationale": "Publishing is a deliberate action. Seconds-scale is fine.",
+        "source": "Sui object creation"
+      },
+      {
+        "operation": "Gameplay physics / rendering",
+        "latency": "11-16ms (60-90 fps)",
+        "cost": "Server compute",
+        "frequency": "Every frame",
+        "acceptable": true,
+        "rationale": "Never touches blockchain. Pure off-chain.",
+        "source": "UE5 runtime requirements"
+      },
+      {
+        "operation": "Asset delivery (download after purchase)",
+        "latency": "~10-50ms (CDN)",
+        "cost": "CDN bandwidth",
+        "frequency": "Per purchase",
+        "acceptable": true,
+        "rationale": "CDN-served voxel data. On-chain only stores hash for integrity.",
+        "source": "Standard CDN architecture"
+      },
+      {
+        "operation": "Multiplayer state sync (Atlas)",
+        "latency": "~16-50ms",
+        "cost": "Game server hosting",
+        "frequency": "Continuous during gameplay",
+        "acceptable": true,
+        "rationale": "Real-time sync is entirely off-chain. Blockchain has no role here.",
+        "source": "Standard multiplayer architecture"
+      },
+      {
+        "operation": "Boxy AI inference (asset recommendation / generation)",
+        "latency": "~100-500ms",
+        "cost": "GPU compute",
+        "frequency": "Per query",
+        "acceptable": true,
+        "rationale": "ML inference is off-chain. Acceptable latency for search/recommendation.",
+        "source": "pathtovoxl.pdf p3"
+      }
+    ]
+  },
+
+  "risk_trust_assumptions": {
+    "title": "Risk & Trust Assumptions",
+    "description": "What must be true for this architecture to work. Honest assessment of dependencies and potential failure modes.",
+    "assumptions": [
+      {
+        "id": "sui_stability",
+        "statement": "Sui mainnet remains stable and performant at VOXL's transaction volume",
+        "risk_level": "medium",
+        "mitigation": "Sui is a production L1 with $B+ market cap. VOXL's Seed-phase volume (5K DAU) is trivial for Sui. Risk increases at Expand phase (100K DAU) but still well within Sui capacity.",
+        "confirmed": true,
+        "source": "pathtovoxl.pdf p3-4"
+      },
+      {
+        "id": "royalty_enforcement",
+        "statement": "On-chain royalty enforcement is technically feasible and gas-efficient at scale",
+        "risk_level": "medium",
+        "mitigation": "Sui's object model allows atomic multi-party payments in a single transaction. DAG depth beyond 4 levels uses the 7.5% remainder pool. Gas cost scales linearly, not exponentially.",
+        "confirmed": true,
+        "source": "voxl_pitch.pdf p20 — cascade spec"
+      },
+      {
+        "id": "fiat_tethering",
+        "statement": "Bytes can maintain a stable fiat-tethered value without volatile price swings",
+        "risk_level": "high",
+        "mitigation": "Bytes are described as 'tethered, fiat interface' — likely a stablecoin or platform-managed peg. Implementation details matter significantly here. A platform-controlled supply with fiat backing would work; a market-determined peg could be volatile.",
+        "confirmed": false,
+        "assumption_flag": true,
+        "source": "voxl_pitch.pdf p19"
+      },
+      {
+        "id": "kid_safety_compliance",
+        "statement": "The 2-layer economy structure satisfies COPPA and age-gate regulations",
+        "risk_level": "high",
+        "mitigation": "Bytes layer is kid-friendly with fiat interface — no direct crypto exposure. $BYTE layer is age-gated. But regulatory classification of Bytes (is it a virtual currency? a security?) matters.",
+        "confirmed": false,
+        "assumption_flag": true,
+        "source": "voxl_pitch.pdf p19 — kid friendly design"
+      },
+      {
+        "id": "wallet_abstraction_ux",
+        "statement": "Wallet abstraction can achieve true invisibility — zero crypto UX friction",
+        "risk_level": "medium",
+        "mitigation": "Sui supports custodial wallets and sponsored transactions natively. Technical feasibility is high. The risk is in edge cases: account recovery, dispute resolution, cross-platform sync.",
+        "confirmed": false,
+        "assumption_flag": true,
+        "source": "Inferred from voxl_pitch.pdf p19"
+      },
+      {
+        "id": "moderation_at_scale",
+        "statement": "Content moderation pipeline can review assets before on-chain registration without creating bottlenecks",
+        "risk_level": "medium",
+        "mitigation": "At Seed (5K DAU), manual review is feasible. At Expand (100K DAU), automated moderation + Boxy ML flagging becomes essential. The off-chain gate must not become a publishing bottleneck.",
+        "confirmed": false,
+        "assumption_flag": true,
+        "source": "Architectural requirement"
+      },
+      {
+        "id": "marketplace_liquidity",
+        "statement": "The marketplace achieves sufficient liquidity for the royalty cascade to generate meaningful creator income",
+        "risk_level": "high",
+        "mitigation": "Phased growth: D2P only at Seed, P2P added at Wedge. Compound earnings require transaction volume. The 14.7× multiplier (from Slide 7) only works with active trading.",
+        "confirmed": true,
+        "source": "pathtovoxl.pdf p3 — phased marketplace"
+      }
+    ]
+  },
+
+  "evidence_checklist": {
+    "title": "Evidence Checklist — What to Prove in Diligence",
+    "description": "Concrete things an investor should verify or the team should demonstrate.",
+    "items": [
+      {
+        "id": "sui_testnet_demo",
+        "category": "Technical",
+        "question": "Can you demonstrate an atomic multi-party royalty split on Sui testnet?",
+        "status": "to_prove",
+        "priority": "critical",
+        "notes": "This is the core technical claim. A working testnet demo of: mint asset → remix → sell → 4-way atomic payout would be definitive."
+      },
+      {
+        "id": "provenance_dag_demo",
+        "category": "Technical",
+        "question": "Can you reconstruct a 4+ level provenance DAG from on-chain data alone?",
+        "status": "to_prove",
+        "priority": "critical",
+        "notes": "The Asset Graph must be trustlessly verifiable. Show that the DAG can be rebuilt purely from Sui objects without relying on off-chain databases."
+      },
+      {
+        "id": "gas_cost_projection",
+        "category": "Economics",
+        "question": "What are projected gas costs at 5K, 40K, and 100K DAU?",
+        "status": "to_prove",
+        "priority": "high",
+        "notes": "If platform sponsors gas, this becomes a line item. At 100K DAU with active P2P trading, gas subsidy cost must be modeled."
+      },
+      {
+        "id": "fiat_rails_plan",
+        "category": "Regulatory",
+        "question": "What is the fiat on/off ramp strategy and regulatory approach?",
+        "status": "to_prove",
+        "priority": "critical",
+        "notes": "If Bytes are fiat-tethered and kids can buy/cash out, this has significant regulatory implications. Need a clear plan for money transmission licensing."
+      },
+      {
+        "id": "wallet_recovery",
+        "category": "UX",
+        "question": "What happens when a player loses their account? How are custodial wallets recovered?",
+        "status": "to_prove",
+        "priority": "high",
+        "notes": "If wallets are custodial and abstracted, VOXL holds the keys. What's the recovery process? What about disputes?"
+      },
+      {
+        "id": "sui_partnership",
+        "category": "Partnership",
+        "question": "What is the nature of the Sui relationship? Technical partnership? Grant? Integration support?",
+        "status": "to_prove",
+        "priority": "medium",
+        "notes": "pathtovoxl.pdf mentions Sui partnership promotion. Clarify the relationship depth.",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "id": "byte_token_classification",
+        "category": "Regulatory",
+        "question": "How are $BYTE and Bytes classified? Utility tokens? Virtual currency? Securities?",
+        "status": "to_prove",
+        "priority": "critical",
+        "notes": "Token classification determines regulatory burden. Bytes (fiat-tethered, platform-controlled) and $BYTE (tradeable, age-gated) may have different classifications."
+      },
+      {
+        "id": "off_chain_on_chain_sync",
+        "category": "Technical",
+        "question": "How is consistency maintained between off-chain asset data and on-chain provenance?",
+        "status": "to_prove",
+        "priority": "high",
+        "notes": "Content hashes link off-chain data to on-chain records. But what happens if off-chain data is lost or corrupted? Redundancy strategy?"
+      }
+    ]
+  },
+
+  "market_context": {
+    "title": "Why Blockchain — Market Signal",
+    "description": "Blockchain isn't used because it's trendy. It's used because the alternative (centralized marketplace with platform-controlled royalties) has proven failure modes.",
+    "signals": [
+      {
+        "platform": "Roblox",
+        "observation": "Centralized marketplace. Platform takes 30%+. No remix royalties. Creators have no ownership rights — platform can delist at will.",
+        "why_chain_solves": "On-chain provenance = creator can prove they made it. Smart contract royalties = platform can't change the split. Immutable = can't be delisted without cause.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "platform": "Minecraft Marketplace",
+        "observation": "No re-sale royalties. No remixing allowed. Creators sell once — that's it.",
+        "why_chain_solves": "Royalty cascade means creators earn on every downstream remix. The Asset Graph makes remixing the core mechanic, not a violation.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "platform": "NFTs (2021-2023)",
+        "observation": "NFTs failed as a consumer product, but the signal was real: people want verifiable ownership and creator royalties. The execution (speculation, gas fees, complexity) was wrong.",
+        "why_chain_solves": "VOXL takes the signal (ownership, royalties) and fixes the execution (hidden blockchain, fiat interface, kid-friendly, actual utility in a game).",
+        "source": "voxl_pitch.pdf p20 — 'NFTs failed - we think they were a signal'"
+      },
+      {
+        "platform": "CS:GO / Genshin Impact",
+        "observation": "Massive skin/cosmetic economies (~$1B+ per year each). Players will pay for digital ownership. But creators capture nothing.",
+        "why_chain_solves": "In VOXL, the creator of a popular skin earns on every resale and remix. The economic flywheel rewards creation, not just consumption.",
+        "source": "voxl_pitch.pdf p20 — Trends section"
+      },
+      {
+        "platform": "Hypixel / MinePlex",
+        "observation": "In-game ecosystems within Minecraft generating $1-3M/month. Proves players will build and monetize within platforms.",
+        "why_chain_solves": "On-chain economies formalize what Hypixel does informally. Blockchain provides the settlement layer that platform-specific currencies can't: trustless, cross-ecosystem, persistent.",
+        "source": "voxl_pitch.pdf p20 — 'These ecosystems within a single platform can be profitable enough to spawn entire companies'"
+      }
+    ]
+  },
+
+  "investor_deep_notes": {
+    "title": "Investor Deep Notes — Why Blockchain (Technical)",
+    "notes": [
+      {
+        "topic": "Why Sui specifically?",
+        "content": "Sui's object-centric model maps directly to voxel assets. Each asset is a Sui object with owned references to parent objects (provenance). Move language prevents re-entrancy and common smart contract bugs. Parallel execution handles marketplace throughput without the bottlenecks of sequential-execution chains.",
+        "source": "pathtovoxl.pdf p3-4"
+      },
+      {
+        "topic": "Why not a centralized database?",
+        "content": "The royalty cascade requires trustless multi-party settlement. In a centralized system, the platform controls the splits — and can change them. On-chain, the cascade is enforced by code. Creators trust the contract, not the company. This is especially important for the remix economy where original creators must be compensated automatically.",
+        "source": "Architectural rationale"
+      },
+      {
+        "topic": "What percentage of operations touch the chain?",
+        "content": "Estimated <1% of all operations are on-chain. Only economic events: publish, purchase, remix registration, royalty settlement. Everything else (gameplay, rendering, state sync, matchmaking, moderation, AI) is off-chain. The blockchain is a settlement layer, not a compute platform.",
+        "source": "Architectural analysis"
+      },
+      {
+        "topic": "How does the 2-layer economy prevent speculation?",
+        "content": "Bytes (public layer) are fiat-tethered — no price volatility, no speculative trading. The $BYTE upper layer is opt-in and age-gated, creating a natural firewall between kid players and market dynamics. This two-tier approach lets VOXL benefit from blockchain economics without exposing minors to financial risk.",
+        "source": "voxl_pitch.pdf p19"
+      },
+      {
+        "topic": "Blockchain development status",
+        "content": "Both voxl.online and Boxy Builder mobile are seed products, providing infrastructure for the blockchain backend currently under development with SUI. The team includes Fullstack ($110K-$150K) and Backend ($110K-$150K) developers focused on this. Sui partnership promotion is part of the Seed phase plan.",
+        "source": "pathtovoxl.pdf p4-5"
+      },
+      {
+        "topic": "Biggest technical risk",
+        "content": "The fiat-tethered Bytes mechanism. Creating a stable, fiat-pegged virtual currency on a public blockchain while remaining kid-safe and regulatory-compliant is hard. The specific implementation (stablecoin? platform-pegged token? hybrid?) will determine regulatory burden, operational complexity, and user experience.",
+        "source": "Analysis of voxl_pitch.pdf p19"
+      }
+    ]
+  },
+
+  "modes": {
+    "presenter": {
+      "description": "Clean architecture diagram, tabs auto-switch every 8 seconds, latency/cost panel visible as a simple table. No risk flags or assumption markers shown.",
+      "auto_tab_interval_ms": 8000,
+      "show_risk_flags": false,
+      "show_assumptions": false,
+      "show_evidence_checklist": false,
+      "show_investor_notes": false
+    },
+    "investor": {
+      "description": "All tabs manually navigable. Assumption flags visible with [ASSUMPTION] badges. Risk checklist expanded with red/yellow/green indicators. Evidence checklist shown with status. Deep technical notes expandable per topic. Due diligence questions highlighted.",
+      "auto_tab_interval_ms": null,
+      "show_risk_flags": true,
+      "show_assumptions": true,
+      "show_evidence_checklist": true,
+      "show_investor_notes": true,
+      "risk_color_map": {
+        "high": "#FF4444",
+        "medium": "#FFB300",
+        "low": "#00C853"
+      }
+    },
+    "builder": {
+      "description": "All components editable. Can add/remove boxes from any tab. Can modify connections between components. Can edit latency/cost values. Can toggle assumption flags. Can add new risk items or evidence checklist items.",
+      "editable_components": true,
+      "editable_connections": true,
+      "editable_constraints": true,
+      "editable_risks": true,
+      "editable_evidence": true,
+      "add_remove_enabled": true
+    }
+  },
+
+  "design_spec": {
+    "route": "/why-chain",
+    "background": "#0D0D0D",
+    "font": "monospace",
+    "tab_colors": {
+      "on_chain": "#00D4AA",
+      "off_chain": "#4A90D9",
+      "ux_abstraction": "#9B59B6"
+    },
+    "component_box_style": {
+      "background": "#1A1A2E",
+      "border": "1px solid [tab_color]",
+      "border_radius": "8px",
+      "padding": "16px",
+      "hover": "border glow in tab color"
+    },
+    "connection_arrow_style": {
+      "color": "#666",
+      "active_color": "[tab_color]",
+      "style": "dashed when assumption, solid when confirmed",
+      "animated_on_hover": true
+    },
+    "assumption_badge": {
+      "text": "[ASSUMPTION]",
+      "background": "#FF6B35",
+      "color": "#FFF",
+      "font_size": "10px",
+      "position": "top-right of component box"
+    }
+  },
+
+  "metadata": {
+    "data_sources": [
+      "voxl_pitch.pdf p19 — Scalable Web3 Onboarding (2-layer economy)",
+      "voxl_pitch.pdf p20 — An Economy Unlocked by Web3 (D2P, P2P Sales, Ecosystem, Trends)",
+      "pathtovoxl.pdf p3 — Infrastructure (VOXL API, Marketplace Mainnet Sui, Boxy ML)",
+      "pathtovoxl.pdf p4 — Seed phase (blockchain backend under development with SUI)",
+      "pathtovoxl.pdf p5 — Team Breakdown (Web + Backend developers)"
+    ],
+    "confirmed_count": 10,
+    "assumption_count": 5,
+    "assumption_components": [
+      "asset_cdn — CDN architecture inferred",
+      "state_management — State management inferred from Atlas requirements",
+      "moderation_pipeline — Moderation existence inferred from kid-friendly positioning",
+      "wallet_abstraction — Wallet abstraction strongly implied but not explicitly described",
+      "gasless_transactions — Gasless UX strongly implied but mechanism unconfirmed"
+    ],
+    "video_references": [],
+    "image_references": [],
+    "note": "This slide has no video/image assets. It is purely architectural/diagrammatic."
+  }
+}

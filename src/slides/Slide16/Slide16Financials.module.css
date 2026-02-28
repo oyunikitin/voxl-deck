@@ -1,0 +1,161 @@
+.slide {
+  min-height: calc(100vh - var(--nav-height));
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.headline {
+  font-family: var(--font-pixel);
+  font-size: 2.25rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.sub {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--space-xl);
+}
+
+/* Phases Bar */
+.phasesBar {
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+}
+
+.phaseChip {
+  flex: 1;
+  text-align: center;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.phaseName {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+  margin: 0;
+}
+
+.phaseFocus {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  color: var(--muted);
+  margin: var(--space-xs) 0 0;
+}
+
+/* Section Title */
+.sectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.25rem;
+  color: var(--text);
+  margin: 0 0 var(--space-lg);
+}
+
+.sectionSub {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-lg);
+}
+
+/* Projection Table */
+.tableSection {
+  margin-bottom: var(--space-2xl);
+  overflow-x: auto;
+}
+
+/* Charts Grid */
+.chartsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.chartCard {
+  min-height: 280px;
+}
+
+.chartTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+/* KPI Summary */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-2xl);
+}
+
+.kpiCard {
+  text-align: center;
+}
+
+.kpiVal {
+  font-family: var(--font-pixel);
+  font-size: 1.25rem;
+  color: var(--text);
+  margin: 0 0 var(--space-xs);
+}
+
+.kpiLabel {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  color: var(--muted);
+}
+
+.kpiYear {
+  font-family: var(--font-body);
+  font-size: 0.625rem;
+  color: var(--text-secondary);
+}
+
+/* Breakeven callout */
+.breakevenCallout {
+  padding: var(--space-md) var(--space-lg);
+  background: var(--surface);
+  border-left: 3px solid var(--color-confirmed);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-2xl);
+}
+
+.breakevenText {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .chartsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .kpiGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .phasesBar {
+    flex-direction: column;
+  }
+}

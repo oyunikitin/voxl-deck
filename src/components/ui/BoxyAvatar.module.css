@@ -1,0 +1,31 @@
+.avatar {
+  background: var(--color-robot-teal);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.face {
+  width: 70%;
+  height: 50%;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eyes {
+  display: flex;
+  gap: 20%;
+}
+
+.eye {
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 1px;
+  display: block;
+}

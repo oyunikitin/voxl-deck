@@ -1,0 +1,629 @@
+{
+  "slide": 19,
+  "title": "GTM Strategy — Beachhead Wedge & Go-to-Market Sequence",
+  "purpose": "Show investors a disciplined go-to-market strategy that starts with a narrow beachhead (asset creators), builds supply-side liquidity, then expands to builders, worlds, and finally mass-market players. The investor should think: 'This team isn't trying to boil the ocean — they have a precise wedge and a clear expansion sequence.'",
+
+  "hero": {
+    "headline": "Win Creators First. Everything Else Follows.",
+    "sub": "A cold-start platform needs supply before demand. We start with the narrowest, highest-leverage wedge — asset creators — and expand outward in 5 stages.",
+    "source": "voxl_pitch.pdf p6-7, FAQQQ.pdf p2-5, p8-10"
+  },
+
+  "beachhead_selector": {
+    "title": "Choose Your Beachhead",
+    "description": "Three plausible wedge strategies. We evaluated each on supply-side leverage, defensibility, and alignment with VOXL's core mechanic (creation-as-play). One is chosen.",
+    "wedges": [
+      {
+        "id": "asset_creators",
+        "label": "Asset Creators",
+        "tagline": "Compound royalties on every voxel",
+        "chosen": true,
+        "chosen_reason": "Highest supply-side leverage. Every asset seeds 10+ downstream creations. 70% creator share + royalty cascade = strongest economic pull. Aligns perfectly with VOXL's core thesis: creation must be built in, not bolted on.",
+        "icon": "cube",
+        "color": "#FF6B35",
+        "strategy_card": {
+          "target_persona": {
+            "label": "Voxel Artists & 3D Hobbyists",
+            "description": "Creators who build 3D assets for fun, portfolio, or side income. Currently scattered across MagicaVoxel, Blockbench, Minecraft marketplace, Roblox catalog. Age 16-30, digital-native, want ownership + monetization of their work.",
+            "size_estimate": "~2M addressable globally (voxel + low-poly 3D communities)",
+            "key_insight": "67% of Roblox map builders have a CS background. VOXL's no-code voxel language opens the door to the other 93% who can't code.",
+            "source": "voxl_pitch.pdf p7, p11"
+          },
+          "acquisition_channels": [
+            {
+              "channel": "Discord & Twitter/X",
+              "tactic": "Founding Creator Program — invite-only cohorts of 50 creators. Weekly build challenges with $BYTES prizes. Showcase 'Creator of the Week' on social.",
+              "cost": "Low ($0 CAC for organic, ~$2-5 for promoted posts)",
+              "expected_yield": "200 founding creators in first 3 months"
+            },
+            {
+              "channel": "ArtStation & DeviantArt",
+              "tactic": "Targeted outreach to voxel/low-poly artists. 'Import your portfolio, start earning royalties' messaging. Commission top artists to create starter packs.",
+              "cost": "Medium (~$10-20 per acquired creator)",
+              "expected_yield": "500 creators in first 6 months"
+            },
+            {
+              "channel": "Atari Partnership (Q3 2026)",
+              "tactic": "Co-branded blueprint packs. Atari IP as starter templates. Cross-promotion to Atari's 30M+ social followers.",
+              "cost": "Revenue share (no upfront CAC)",
+              "expected_yield": "1,000+ creators + 100K brand impressions",
+              "source": "pathtovoxl.pdf p6"
+            },
+            {
+              "channel": "YouTube & TikTok",
+              "tactic": "Speed-build content: '5-minute blueprint challenge' videos. Boxy (AI cat) as content mascot. UGC creation-process content is inherently shareable.",
+              "cost": "Low (creator partnerships, not paid ads)",
+              "expected_yield": "Organic viral loop — each video is a product demo"
+            }
+          ],
+          "activation_metric": {
+            "primary": "First Asset Listed on Marketplace",
+            "time_to_activate": "< 48 hours from signup",
+            "activation_flow": "Sign up → Pick a template OR start from scratch → Build with Boxy assistance → Publish to marketplace → First sale notification",
+            "why_this_metric": "A listed asset is supply. It can be discovered, purchased, remixed, and cascade royalties. It's the smallest unit of platform value.",
+            "source": "pathtovoxl.pdf p4-5"
+          },
+          "retention_hooks": [
+            {
+              "hook": "Royalty Cascade Income",
+              "mechanism": "Every time your asset is used in a remix, and that remix is used in another creation, you earn downstream royalties. The 14.7x compound multiplier means early assets accumulate passive income.",
+              "frequency": "Continuous (every transaction triggers notifications)",
+              "source": "voxl_pitch.pdf p15-16"
+            },
+            {
+              "hook": "Remix Notifications",
+              "mechanism": "'Your Flame Sword was remixed into a Dragon Boss by @creator42!' — social proof + income alert. Creators see their work propagate through the ecosystem.",
+              "frequency": "Per-event (daily for active assets)"
+            },
+            {
+              "hook": "Creator Leaderboard & Reputation",
+              "mechanism": "Cumulative reputation score based on assets created, remixes, revenue generated. Top creators get featured placement, early access to new tools, and Founding Creator badge.",
+              "frequency": "Weekly rankings update"
+            },
+            {
+              "hook": "Boxy AI Creative Partner",
+              "mechanism": "Boxy suggests variations of your assets, helps you iterate faster, and proposes trending categories to build for. Reduces creative blocks.",
+              "frequency": "Every session",
+              "source": "FAQQQ.pdf p6-7"
+            }
+          ],
+          "monetization_path": {
+            "creator_revenue": [
+              { "stream": "D2P Sales", "share": "70%", "description": "Direct sales of original blueprints to players", "margin_to_voxl": "100% (30% take)" },
+              { "stream": "P2P Marketplace", "share": "70%", "description": "Secondary market sales between players", "margin_to_voxl": "30% take rate" },
+              { "stream": "Remix Royalties", "share": "10% → 5% → 2.5%", "description": "Cascade royalties on downstream remixes (3 levels)", "margin_to_voxl": "Remainder after creator shares" }
+            ],
+            "voxl_revenue": [
+              { "stream": "D2P Take Rate", "amount": "30% of every sale", "phase": "Phase 1+" },
+              { "stream": "P2P Take Rate", "amount": "30% of every resale", "phase": "Phase 2+" },
+              { "stream": "AI Gen Subscription", "amount": "$4.99/mo", "phase": "Phase 2+" },
+              { "stream": "World Publishing Fee", "amount": "25 BYTES/week", "phase": "Phase 2+" }
+            ],
+            "source": "voxl_pitch.pdf p15, pathtovoxl.pdf p3-5"
+          }
+        }
+      },
+      {
+        "id": "indie_dev_builders",
+        "label": "Indie Dev Builders",
+        "tagline": "Ship speed + built-in monetization",
+        "chosen": false,
+        "why_not_chosen": "Builders need assets to build with. Without supply-side liquidity (10K+ assets), builder activation is slow and frustrating. Builders are the second stage, not the first.",
+        "icon": "hammer",
+        "color": "#4A90D9",
+        "strategy_card": {
+          "target_persona": {
+            "label": "Game Jam Devs & Modding Enthusiasts",
+            "description": "Indie developers who participate in game jams (Ludum Dare, GMTK), mod existing games, or build small games on itch.io. Value speed of iteration and community feedback over polish.",
+            "size_estimate": "~500K addressable globally",
+            "key_insight": "Game jam devs already optimize for speed. VOXL's 'simple objects + simple rules = infinite games' formula matches their workflow."
+          },
+          "acquisition_channels": [
+            {
+              "channel": "itch.io & Game Jam Communities",
+              "tactic": "Sponsor VOXL tracks at major game jams. 'Build a world in VOXL' category with BYTES prize pool.",
+              "cost": "Medium (~$5K per jam sponsorship)",
+              "expected_yield": "50-100 builders per jam, 4 jams/year"
+            },
+            {
+              "channel": "Reddit (r/gamedev, r/indiegaming)",
+              "tactic": "Dev diary posts showing VOXL world-building speed. 'I built this multiplayer game in 30 minutes' content.",
+              "cost": "Low (organic)",
+              "expected_yield": "Steady inbound interest"
+            }
+          ],
+          "activation_metric": {
+            "primary": "First World Published",
+            "time_to_activate": "< 30 minutes from first session",
+            "why_this_metric": "A published world is a playable game. It attracts players and creates demand for assets."
+          },
+          "retention_hooks": [
+            {
+              "hook": "Player Engagement Metrics",
+              "mechanism": "Real-time dashboard showing players in your world, session time, return rates. Builders optimize their worlds based on data."
+            },
+            {
+              "hook": "World Ecosystem Revenue",
+              "mechanism": "Earn from every asset transaction that happens inside your world. Builders are incentivized to grow their world's economy."
+            }
+          ],
+          "monetization_path": {
+            "creator_revenue": [
+              { "stream": "World Publishing Revenue", "description": "Revenue from assets sold/used within their worlds" },
+              { "stream": "World Entry Fees", "description": "Optional BYTES entry fee for premium worlds (Phase 3)" }
+            ]
+          }
+        }
+      },
+      {
+        "id": "modding_communities",
+        "label": "Modding Communities",
+        "tagline": "Templates + economics for modders",
+        "chosen": false,
+        "why_not_chosen": "Modding communities are deeply loyal to their parent games (Minecraft, Skyrim). Converting them requires the marketplace to already demonstrate economic value. Better as a Phase 2-3 expansion target.",
+        "icon": "puzzle",
+        "color": "#9B59B6",
+        "strategy_card": {
+          "target_persona": {
+            "label": "Minecraft & Modding Forum Power Users",
+            "description": "Mod creators on Nexus Mods, CurseForge, Planet Minecraft. Build mods for love, not money. Would jump at real monetization with ownership. 14M+ Nexus Mods community alone.",
+            "size_estimate": "~3M active mod creators globally",
+            "key_insight": "Modding is a $5B+ unmonetized market. Creators do the work but capture almost no value. VOXL's royalty cascade could be the first real monetization path.",
+            "source": "slide_17_market_projections_data.json"
+          },
+          "acquisition_channels": [
+            {
+              "channel": "Nexus Mods & CurseForge",
+              "tactic": "Partner with top mod creators. 'Bring your mod IP to VOXL and start earning.' Import tools for common voxel formats.",
+              "cost": "Medium (creator partnerships + import tool development)",
+              "expected_yield": "100-200 high-quality creators with existing audiences"
+            },
+            {
+              "channel": "Discord Modding Servers",
+              "tactic": "Embed in existing modding communities. Showcase VOXL's 'mod once, earn forever' value prop.",
+              "cost": "Low (community management)",
+              "expected_yield": "Organic growth from word-of-mouth"
+            }
+          ],
+          "activation_metric": {
+            "primary": "First Blueprint Remix Published",
+            "time_to_activate": "< 1 hour from signup",
+            "why_this_metric": "Remixing is the modder's native workflow. A published remix proves the value chain works."
+          },
+          "retention_hooks": [
+            {
+              "hook": "Downstream Remix Notifications",
+              "mechanism": "'Your asset was used in 12 new creations this week!' — the modder's dream: seeing their work propagate."
+            },
+            {
+              "hook": "Royalty Income from Derivatives",
+              "mechanism": "Passive income from downstream usage. Unlike traditional modding where you get nothing, VOXL pays you for every derivative."
+            }
+          ],
+          "monetization_path": {
+            "creator_revenue": [
+              { "stream": "Remix Royalties", "description": "10% → 5% → 2.5% cascade on all derivative works" },
+              { "stream": "Template Sales", "description": "Sell 'starter kits' and 'mod packs' as blueprints" }
+            ]
+          }
+        }
+      }
+    ]
+  },
+
+  "gtm_sequence": {
+    "title": "The Domino Sequence",
+    "description": "A cold-start platform must build supply before demand. Each stage creates the precondition for the next. Skip a stage and the chain breaks.",
+    "stages": [
+      {
+        "id": "creators",
+        "order": 1,
+        "label": "Creators",
+        "icon": "paintbrush",
+        "color": "#FF6B35",
+        "phase_map": "Phase 1 (Months 0-6)",
+        "what_happens": "Founding Creator Program seeds the marketplace with 10K+ original blueprints. 200+ creators onboarded via Discord, partnerships, and targeted outreach.",
+        "precondition": "None — this is the ignition point",
+        "output": "10,000 blueprints on marketplace",
+        "key_metric": "Assets listed",
+        "target": "10K assets by Month 6",
+        "source": "pathtovoxl.pdf p4-5"
+      },
+      {
+        "id": "liquidity",
+        "order": 2,
+        "label": "Liquidity",
+        "icon": "droplet",
+        "color": "#FFB347",
+        "phase_map": "Phase 1-2 Transition (Months 4-8)",
+        "what_happens": "Marketplace reaches critical mass — enough variety that any builder can find assets for their project. Browse-to-purchase conversion exceeds 5%. First remix royalties flow.",
+        "precondition": "Creators stage must produce 5K+ diverse assets",
+        "output": "Self-sustaining marketplace with daily transactions",
+        "key_metric": "Daily active transactions",
+        "target": "100+ daily transactions",
+        "source": "voxl_pitch.pdf p15-16"
+      },
+      {
+        "id": "builders",
+        "order": 3,
+        "label": "Builders",
+        "icon": "hammer",
+        "color": "#4A90D9",
+        "phase_map": "Phase 2 (Months 6-12)",
+        "what_happens": "With liquid asset supply, builders can rapidly assemble worlds. VR standalone launches. Game mode templates + Glyphs enable complex world logic. 500+ worlds published per month.",
+        "precondition": "Liquidity stage must produce a browsable, purchasable asset library",
+        "output": "500+ playable worlds per month",
+        "key_metric": "Worlds published / month",
+        "target": "500 worlds/mo by Month 12",
+        "source": "pathtovoxl.pdf p6-7"
+      },
+      {
+        "id": "worlds",
+        "order": 4,
+        "label": "Worlds",
+        "icon": "globe",
+        "color": "#00D4AA",
+        "phase_map": "Phase 2-3 Transition (Months 10-14)",
+        "what_happens": "Enough diverse worlds that players can always find something to play. Discovery algorithms surface content. Cross-pollination between worlds drives player-to-creator conversion.",
+        "precondition": "Builders stage must produce 1K+ diverse, quality worlds",
+        "output": "Sustainable player discovery funnel",
+        "key_metric": "Avg. worlds visited per session",
+        "target": "> 3 worlds per session"
+      },
+      {
+        "id": "players",
+        "order": 5,
+        "label": "Players",
+        "icon": "users",
+        "color": "#9B59B6",
+        "phase_map": "Phase 3 (Months 12-18)",
+        "what_happens": "Cross-platform launch (VR + mobile + web). Mass-market player acquisition via content marketing, streamer partnerships, and organic virality. 100K+ DAU. The flywheel spins: players discover → play → collect → create → become creators.",
+        "precondition": "Worlds stage must provide enough content variety for mainstream appeal",
+        "output": "Self-sustaining flywheel: players become creators",
+        "key_metric": "DAU + Player-to-Creator conversion rate",
+        "target": "100K DAU, 4-6% creator density",
+        "source": "pathtovoxl.pdf p8-9, voxl_pitch.pdf p6"
+      }
+    ],
+    "flywheel_close": {
+      "description": "The sequence is not linear — it's a flywheel. Once Players convert to Creators, they feed back into Stage 1. Each loop increases creator density, which is the #1 lever for platform value.",
+      "target_creator_density": "4-6%",
+      "current_industry_benchmarks": {
+        "fortnite": "0.08%",
+        "roblox": "0.1%",
+        "minecraft": "~1% (estimated, modding)",
+        "voxl_target": "4-6% (40-60x improvement)"
+      },
+      "source": "voxl_pitch.pdf p6"
+    }
+  },
+
+  "why_this_order": {
+    "title": "Why This Order?",
+    "sections": [
+      {
+        "question": "Why not start with players?",
+        "answer": "Empty shelves kill marketplaces. If players arrive before content exists, they churn immediately. D1 retention on an empty platform is near 0%. Roblox spent 8 years building creator tools before going mainstream. We compress that timeline with voxel simplicity and AI assistance, but the sequence is the same: supply → demand.",
+        "source": "voxl_pitch.pdf p7"
+      },
+      {
+        "question": "Why asset creators before world builders?",
+        "answer": "Builders need raw materials. A builder who can't find assets to work with has to create everything from scratch — that's the high-barrier problem VOXL is solving. By seeding 10K+ assets first, builders get a '5-minute to first world' experience instead of '5 hours.'",
+        "source": "voxl_pitch.pdf p8-9"
+      },
+      {
+        "question": "Why not target modding communities first?",
+        "answer": "Modders are loyal to their parent games and skeptical of new platforms. They need proof that VOXL's marketplace actually generates income before they'll invest time migrating. Asset creators, by contrast, are platform-agnostic and follow the best economics. Once the marketplace proves royalties work, modders follow naturally.",
+        "source": "FAQQQ.pdf p8-10"
+      },
+      {
+        "question": "How does this avoid the 'Roblox Killer' trap?",
+        "answer": "'Roblox Killers' compete for the same players on the same terms — and lose. VOXL's GTM never competes for Roblox's players directly. We start in a different lane (VR-native voxel creation), build a different audience (creators, not consumers), and only expand to mass-market players once the flywheel is spinning. Players shouldn't have to choose between VOXL and Roblox — they're different experiences.",
+        "source": "FAQQQ.pdf p8-10"
+      },
+      {
+        "question": "What's the creator density thesis?",
+        "answer": "Creator density (% of users who create content) is the strongest predictor of platform longevity. Roblox: 0.1%. Fortnite: 0.08%. Both rely on a tiny elite to generate all content. VOXL's voxel language + Boxy AI + royalty cascade is designed to push creator density to 4-6% — a 40-60x improvement. Higher creator density = more content = more playtime = more inspiration = more creators. The flywheel accelerates.",
+        "source": "voxl_pitch.pdf p6-7"
+      }
+    ]
+  },
+
+  "differentiation_context": {
+    "title": "We're In Our Own Lane",
+    "core_thesis": "VOXL isn't a Roblox killer. It's a different species of platform — one where every player is a potential creator, not a passive consumer.",
+    "comparison": {
+      "roblox": {
+        "creation_model": "Separate (Roblox Studio → Roblox Player)",
+        "creator_experience": "Passive play. 3D models, programs, assets created offline.",
+        "barrier": "High — 67% of map builders have CS background",
+        "creator_density": "0.1%",
+        "ai_approach": "Amorphous — makes 'anything', hard to constrain",
+        "source": "FAQQQ.pdf p3, p7"
+      },
+      "voxl": {
+        "creation_model": "Built-in (play and create in the same space)",
+        "creator_experience": "Active play/creation loop. Vox Boxes are both play objects and building blocks.",
+        "barrier": "Low — no textures, no topology, no code. Intuitive voxel language.",
+        "creator_density": "Target 4-6%",
+        "ai_approach": "Boxy — makes voxl blueprints, speaks a language you understand, fun, cheaper, faster",
+        "source": "FAQQQ.pdf p3, p7, voxl_pitch.pdf p8-11"
+      }
+    },
+    "coexistence_thesis": "Players shouldn't have to choose between VOXL and Roblox. They should already know what they want to play. VOXL serves a different intent: 'I want to build something and show it to the world' vs 'I want to play someone else's game.'",
+    "source": "FAQQQ.pdf p9-10"
+  },
+
+  "jeff_user_journey": {
+    "title": "Meet Jeff — The Ideal First User",
+    "description": "Jeff's journey illustrates the GTM flywheel in action. He starts as a player, becomes a collector, then a creator — all within the same experience.",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Jeff discovers VOXL via a friend's Discord link",
+        "role": "Player",
+        "platform_value": "DAU +1"
+      },
+      {
+        "step": 2,
+        "action": "Jeff plays a game mode (Tag, Race, PvP). Sees cool assets other players are using.",
+        "role": "Player",
+        "platform_value": "Session time, engagement"
+      },
+      {
+        "step": 3,
+        "action": "Jeff collects assets from the marketplace (D2P). Now has a personal inventory of building blocks.",
+        "role": "Collector",
+        "platform_value": "Revenue (D2P), asset demand signal"
+      },
+      {
+        "step": 4,
+        "action": "Jeff thinks: 'I could make something with these.' Opens his home world. Starts building.",
+        "role": "Creator",
+        "platform_value": "Creator density +1, new content"
+      },
+      {
+        "step": 5,
+        "action": "Boxy helps Jeff iterate on his creation. Jeff publishes his first blueprint.",
+        "role": "Creator",
+        "platform_value": "Supply +1, marketplace listing"
+      },
+      {
+        "step": 6,
+        "action": "Jeff's blueprint gets remixed by other creators. Jeff earns cascade royalties.",
+        "role": "Earning Creator",
+        "platform_value": "Flywheel: Jeff's creation multiplies into 10+ downstream assets"
+      }
+    ],
+    "source": "FAQQQ.pdf p4-5"
+  },
+
+  "metrics_summary": {
+    "title": "GTM Metrics by Stage",
+    "columns": ["Stage", "Timeline", "Primary Metric", "Target", "Unlocks"],
+    "rows": [
+      ["Creators", "Months 0-6", "Assets listed", "10K", "Marketplace liquidity"],
+      ["Liquidity", "Months 4-8", "Daily transactions", "100+", "Builder activation"],
+      ["Builders", "Months 6-12", "Worlds published/mo", "500", "Player discovery"],
+      ["Worlds", "Months 10-14", "Worlds visited/session", "> 3", "Mass-market readiness"],
+      ["Players", "Months 12-18", "DAU", "100K", "Self-sustaining flywheel"]
+    ]
+  },
+
+  "channel_mix": {
+    "title": "Acquisition Channel Strategy (Phase 1 Focus)",
+    "channels": [
+      {
+        "channel": "Discord Community",
+        "type": "Owned",
+        "cost": "Low",
+        "role": "Core community hub. Founding Creator Program. Build challenges. Direct feedback loop.",
+        "phase": "All phases"
+      },
+      {
+        "channel": "Twitter/X",
+        "type": "Owned",
+        "cost": "Low",
+        "role": "Showcase content. Speed-build clips. Creator spotlights. Brand awareness.",
+        "phase": "All phases"
+      },
+      {
+        "channel": "Atari Partnership",
+        "type": "Partner",
+        "cost": "Revenue share",
+        "role": "Legitimacy signal. Co-branded blueprints. Access to 30M+ social followers.",
+        "phase": "Phase 1 (Q3 2026)",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "channel": "YouTube / TikTok",
+        "type": "Earned",
+        "cost": "Low-Medium",
+        "role": "Creation-process content is inherently viral. Boxy as content mascot. UGC is its own marketing.",
+        "phase": "Phase 1-2"
+      },
+      {
+        "channel": "Game Jam Sponsorships",
+        "type": "Partner",
+        "cost": "Medium (~$5K/jam)",
+        "role": "Builder acquisition. 'Build a world in VOXL' tracks. Community credibility in indie dev space.",
+        "phase": "Phase 2"
+      },
+      {
+        "channel": "Streamer Partnerships",
+        "type": "Partner",
+        "cost": "Medium-High",
+        "role": "Player acquisition. VR content is novel and shareable. 'Build battle' format is engaging content.",
+        "phase": "Phase 3"
+      }
+    ]
+  },
+
+  "building_community": {
+    "title": "Building Community — PDF p21",
+    "source": "voxl_pitch.pdf p21",
+    "description": "The voxel art community (both creators and followers) is primed to create in Voxl. Distribution starts here for our seed players; our artists are the best in the business.",
+
+    "community_distribution": {
+      "title": "Voxel Creator Community Distribution",
+      "note": "Existing voxel art influencer reach that seeds early player distribution",
+      "creators": [
+        {
+          "handle": "Mari",
+          "followers": "132.5K",
+          "followers_raw": 132500,
+          "platform": "Social",
+          "role": "Seed creator / influencer"
+        },
+        {
+          "handle": "voxoking",
+          "followers": "41.2K",
+          "followers_raw": 41200,
+          "platform": "Social",
+          "role": "Seed creator / influencer"
+        },
+        {
+          "handle": "bkvoxel",
+          "followers": "11.8K",
+          "followers_raw": 11800,
+          "platform": "Social",
+          "role": "Seed creator / influencer"
+        }
+      ],
+      "additional_creators": "+ 80 more",
+      "total_community_reach_note": "Combined reach of named creators + 80 additional community members provides organic distribution channel for seed players"
+    },
+
+    "creator_to_game_flow": {
+      "title": "Community → Game → Players Pipeline",
+      "description": "The flow from creator community through to player growth and collaboration",
+      "steps": [
+        {
+          "step": 1,
+          "label": "Creator Community",
+          "description": "Existing voxel art community (Mari 132.5K, voxoking 41.2K, bkvoxel 11.8K + 80 more)"
+        },
+        {
+          "step": 2,
+          "label": "Start With Building",
+          "description": "Creators begin building within VOXL using their existing voxel art skills"
+        },
+        {
+          "step": 3,
+          "label": "Publish Game Blueprints",
+          "description": "Creators publish game blueprints to the marketplace — seeding content supply"
+        },
+        {
+          "step": 4,
+          "label": "Release Games",
+          "description": "Games ship on the platform. Example: MECHAFIGHT — a flagship game mode demonstrating creator-built game publishing",
+          "example": "MECHAFIGHT"
+        },
+        {
+          "step": 5,
+          "label": "Players Build On Top of Game",
+          "description": "Players engage with creator-built games and remix/build on top of them — closing the flywheel"
+        },
+        {
+          "step": 6,
+          "label": "Collaboration / IP",
+          "description": "Creator success attracts IP collaboration opportunities. Example: EVANGELION UNIT-01 — demonstrating major IP licensing potential",
+          "example": "EVANGELION UNIT-01"
+        }
+      ]
+    },
+
+    "flywheel_taglines": [
+      {
+        "tagline": "better games = more exposure",
+        "meaning": "Higher quality creator-built games drive organic discovery and word-of-mouth"
+      },
+      {
+        "tagline": "more exposure = more players",
+        "meaning": "Player growth is directly tied to the quality of creator-published content"
+      }
+    ],
+
+    "japan_ip_strategy": {
+      "title": "Japan IP Collaboration",
+      "description": "Japan is the centre of viral IP; our team is based in Tokyo and looking to collaborate with some of its best.",
+      "location_advantage": "Tokyo-based team provides direct access to Japanese IP holders and culture",
+      "target_partners": ["Sega", "Nintendo", "Capcom"],
+      "rationale": "Japan produces the world's most iconic and globally viral IP. Proximity and cultural understanding give VOXL a competitive edge in securing these partnerships.",
+      "example_collaboration": {
+        "ip": "Evangelion Unit-01",
+        "franchise": "Neon Genesis Evangelion",
+        "significance": "Demonstrates appetite for premium anime/mech IP within VOXL's voxel art aesthetic — directly tied to the creator community's mech-building expertise (see: MECHAFIGHT)"
+      }
+    },
+
+    "mechafight_reference": {
+      "title": "MECHAFIGHT",
+      "description": "Flagship creator-built game mode released on VOXL platform. Demonstrates the creator-to-game pipeline in action.",
+      "significance": [
+        "Proof that voxel creator community can ship full game modes — not just assets",
+        "Mech genre directly aligns with VOXL's existing mech asset pipeline (4 mech variants: White, Mint, Orange, Reef)",
+        "Bridges creator community (mech artists) to player-facing game content",
+        "Sets precedent for Evangelion Unit-01 and similar mech/anime IP collaborations"
+      ],
+      "source": "voxl_pitch.pdf p21"
+    },
+
+    "distribution_thesis": {
+      "headline": "Distribution starts with the community",
+      "body": "The voxel art community (both creators and followers) is primed to create in Voxl. Distribution starts here for our seed players; our artists are the best in the business.",
+      "source": "voxl_pitch.pdf p21",
+      "investor_framing": "VOXL does not need to build a community from scratch. An existing, passionate voxel art community with hundreds of thousands of followers is ready to migrate. This reduces cold-start risk and provides an organic seed player distribution channel that most platforms spend years building."
+    }
+  },
+
+  "cold_start_risks": {
+    "title": "Cold Start Risk Mitigations",
+    "risks": [
+      {
+        "risk": "Creator supply grows too slowly",
+        "probability": "Medium",
+        "mitigation": "Boxy AI + templates reduce creation time to 5 min. Founding Creator Program guarantees minimum 200 creators. Atari collab adds IP-driven content. Internal team creates 1,000 seed assets.",
+        "fallback": "Commission professional voxel artists to seed the marketplace"
+      },
+      {
+        "risk": "Marketplace doesn't reach liquidity",
+        "probability": "Medium",
+        "mitigation": "Curated 'starter packs' ensure breadth. Category bounties incentivize underserved asset types. Free starter assets for new builders.",
+        "fallback": "Extend Phase 1 timeline — Gate 1 is metric-gated, not calendar-gated"
+      },
+      {
+        "risk": "Builders don't convert to regular creators",
+        "probability": "Low",
+        "mitigation": "Royalty cascade provides ongoing income. Remix notifications create 'your work matters' feedback loops. Boxy reduces creative blocks.",
+        "fallback": "Focus on D2P revenue from collectors who don't create"
+      },
+      {
+        "risk": "VR-first limits addressable market",
+        "probability": "Low-Medium",
+        "mitigation": "Web + mobile launch in Phase 1. VR is the premium experience, not the only experience. Cross-platform by Phase 3.",
+        "fallback": "Accelerate mobile/web feature parity if VR adoption is slower than expected",
+        "source": "pathtovoxl.pdf p8-9"
+      }
+    ]
+  },
+
+  "citations": [
+    { "id": "C1", "label": "Creator Density Thesis", "source": "voxl_pitch.pdf p6", "quote": "The Key to UGC is Creator Density. More Creators → More Content → More Playtime → More Inspiration → More Creators." },
+    { "id": "C2", "label": "The Bottleneck", "source": "voxl_pitch.pdf p7", "quote": "Game makers set ceiling <1%. It takes hours to make anything good to post and play. The door is open for a new solution." },
+    { "id": "C3", "label": "Creation Built In", "source": "voxl_pitch.pdf p8", "quote": "Creation Must Be Built In, Not Bolted On." },
+    { "id": "C4", "label": "One Formula", "source": "voxl_pitch.pdf p10", "quote": "Simple objects + simple rules + social marketplace = infinite games." },
+    { "id": "C5", "label": "Universal Language", "source": "voxl_pitch.pdf p11", "quote": "Intuitive (no textures, no topology). Modular (every creation fits with every other). Recursive (works at every scale)." },
+    { "id": "C6", "label": "Roblox CS Barrier", "source": "voxl_pitch.pdf p7", "quote": "67% of Roblox map builders have a computer science background." },
+    { "id": "C7", "label": "Own Lane", "source": "FAQQQ.pdf p9", "quote": "'Roblox Killers' improve on the basis but don't differentiate. Even with AI acceleration, competing directly for player attention with Roblox is a losing battle." },
+    { "id": "C8", "label": "Coexistence", "source": "FAQQQ.pdf p10", "quote": "Players shouldn't have to choose between VOXL and Roblox. They should already know what they want to play." },
+    { "id": "C9", "label": "Active vs Passive Play", "source": "FAQQQ.pdf p3", "quote": "Roblox = Passive play (3D models, programs, assets). VOXL = Active play/creation loop (Vox Boxes)." },
+    { "id": "C10", "label": "Jeff Journey", "source": "FAQQQ.pdf p4-5", "quote": "Jeff is at once a player and collector of UGC. Making a new world is easy when you have the right parts." },
+    { "id": "C11", "label": "Boxy vs Amorphous AI", "source": "FAQQQ.pdf p7", "quote": "Boxy makes voxl blueprints, speaks a language you can understand. Fun, cheaper, faster, more imminent." },
+    { "id": "C12", "label": "Platform Clock Speed", "source": "voxl_pitch.pdf p6", "quote": "Creators Are Multiplicative as Fuel. Platform Clock Speed determines how fast content compounds." },
+    { "id": "C13", "label": "Creator Density Benchmarks", "source": "voxl_pitch.pdf p6", "quote": "Fortnite CD=0.08%. Roblox CD=0.1%." },
+    { "id": "C14", "label": "Royalty Cascade", "source": "voxl_pitch.pdf p15-16", "quote": "70% → 10% → 5% → 2.5% cascade. 14.7x compound multiplier." },
+    { "id": "C15", "label": "Atari Partnership", "source": "pathtovoxl.pdf p6", "quote": "Atari collab Q3 2026. Co-branded blueprint packs." },
+    { "id": "C16", "label": "Phase Targets", "source": "pathtovoxl.pdf p4-9", "quote": "Seed: 5K DAU, $550K burn. Wedge: 40K DAU, $2.6M burn. Expand: 100K DAU, $5.4M burn." }
+  ]
+}

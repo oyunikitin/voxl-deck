@@ -1,0 +1,8 @@
+.logo {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.white {
+  filter: brightness(0) invert(1);
+}

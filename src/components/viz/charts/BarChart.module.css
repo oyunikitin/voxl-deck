@@ -1,0 +1,11 @@
+.axisLabel {
+  font-family: var(--font-micro);
+  font-size: 0.8rem;
+  fill: var(--muted);
+}
+
+.barLabel {
+  font-family: var(--font-micro);
+  font-size: 0.8rem;
+  fill: var(--muted);
+}

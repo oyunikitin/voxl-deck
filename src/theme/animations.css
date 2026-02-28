@@ -1,0 +1,126 @@
+/* ---- Fade / Slide ---- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideLeft {
+  from { opacity: 0; transform: translateX(24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ---- Pulse / Glow ---- */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+@keyframes glow {
+  0%, 100% { filter: drop-shadow(0 0 4px transparent); }
+  50% { filter: drop-shadow(0 0 12px var(--color-voxl-blue)); }
+}
+
+/* ---- Flow / Diagram ---- */
+@keyframes dashFlow {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes dashFlowReverse {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 1000; }
+}
+
+@keyframes flow {
+  0% { stroke-dashoffset: 20; }
+  100% { stroke-dashoffset: 0; }
+}
+
+/* ---- Broken chain (Slide 3) ---- */
+@keyframes breakShake {
+  0%, 100% { transform: translate(0); }
+  25% { transform: translate(-3px, 2px); }
+  75% { transform: translate(3px, -2px); }
+}
+
+@keyframes healGlow {
+  0% { filter: drop-shadow(0 0 0 transparent); }
+  100% { filter: drop-shadow(0 0 20px rgba(0, 204, 102, 0.5)); }
+}
+
+@keyframes revenueFlowBack {
+  0% { stroke-dashoffset: 1000; stroke: var(--color-heal); opacity: 0; }
+  50% { opacity: 1; }
+  100% { stroke-dashoffset: 0; stroke: var(--color-heal); opacity: 1; }
+}
+
+/* ---- Star twinkle (Cover) ---- */
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+/* ---- Counter ---- */
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- Draw Path ---- */
+@keyframes drawPath {
+  to { stroke-dashoffset: 0; }
+}
+
+/* ---- Pixel Boot (CRT) ---- */
+@keyframes pixelBoot {
+  0% { opacity: 0; filter: brightness(2) contrast(0.5); }
+  30% { opacity: 1; filter: brightness(1.5) contrast(0.8); }
+  100% { opacity: 1; filter: brightness(1) contrast(1); }
+}
+
+/* ---- Typewriter cursor ---- */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ---- Flywheel spin ---- */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ---- Heartbeat (all nodes pulse) ---- */
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.04); }
+  30% { transform: scale(1); }
+}
+
+/* ---- Reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

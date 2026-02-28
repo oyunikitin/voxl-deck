@@ -1,0 +1,275 @@
+.slide {
+  min-height: calc(100vh - var(--nav-height));
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.headline {
+  font-family: var(--font-pixel);
+  font-size: 2.25rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.sub {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Revenue Stream Cards */
+.streamGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-2xl);
+}
+
+.streamCard {
+  position: relative;
+}
+
+.streamHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.streamIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.125rem;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.streamLabel {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0;
+}
+
+.streamPhase {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin: 0 0 var(--space-xs);
+}
+
+.streamDesc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0 0 var(--space-md);
+}
+
+.takeRateBadge {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.arpdauRow {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin-top: var(--space-sm);
+}
+
+.arpdauVal {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Status badges */
+.statusConfirmed {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(0, 200, 83, 0.12);
+  color: var(--color-confirmed);
+  margin-left: auto;
+}
+
+/* Sankey Section */
+.sankeySection {
+  margin-bottom: var(--space-2xl);
+}
+
+.sectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.25rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.sectionSub {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-lg);
+}
+
+/* Royalty Cascade */
+.cascadeSection {
+  margin-bottom: var(--space-2xl);
+}
+
+.cascadeLevels {
+  display: flex;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.cascadeLevel {
+  flex: 1;
+  text-align: center;
+  padding: var(--space-md);
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.cascadeDepth {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--text);
+  margin: 0 0 var(--space-xs);
+}
+
+.cascadePct {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+.multiplierCallout {
+  text-align: center;
+  padding: var(--space-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-md);
+}
+
+.multiplierBig {
+  font-family: var(--font-pixel);
+  font-size: 2rem;
+  color: var(--color-voxl-gold);
+}
+
+.multiplierLabel {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+/* Later Streams */
+.laterGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-2xl);
+  opacity: 0.6;
+}
+
+.laterLabel {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.laterPhase {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+/* Milestones */
+.milestoneGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-2xl);
+}
+
+.milestoneStat {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--text);
+  margin: 0 0 var(--space-xs);
+}
+
+.milestoneLabel {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin: 0 0 var(--space-xs);
+}
+
+.milestoneContext {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* Investor Notes */
+.investorNotes {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.noteCard {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-start;
+}
+
+.noteIdx {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--color-voxl-blue);
+  min-width: 24px;
+}
+
+.noteText {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .streamGrid,
+  .laterGrid,
+  .milestoneGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .cascadeLevels {
+    flex-direction: column;
+  }
+}

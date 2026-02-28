@@ -1,0 +1,17 @@
+.nodeLabel {
+  font-family: var(--font-pixel);
+  font-size: 14px;
+  pointer-events: none;
+}
+
+.nodeMetric {
+  font-family: var(--font-body);
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.centerLabel {
+  font-family: var(--font-pixel);
+  font-size: 16px;
+  fill: var(--muted);
+}

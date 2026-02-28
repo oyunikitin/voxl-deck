@@ -1,0 +1,422 @@
+{
+  "slide": 6,
+  "title": "Solution Overview — The VOXL Stack",
+  "purpose": "Show the investor that VOXL isn't just a game — it's an integrated technology platform with three interlocking layers that solve every pain point from slides 4 and 5. Each layer is independently defensible and together they create an unbreakable flywheel.",
+
+  "engineered_by": "Engineered by VOXL Studios in Tokyo, Japan",
+
+  "hero_formula": {
+    "tagline": "Digital Lego for Making Games in Real Time",
+    "formula": "simple objects + simple rules + social marketplace = infinite games",
+    "source": "voxl_pitch.pdf p9-10"
+  },
+
+  "stack_layers": [
+    {
+      "id": "voxl_studio",
+      "layer_number": 1,
+      "label": "VOXL Studio",
+      "subtitle": "Creation Layer",
+      "color": "#FFD700",
+      "icon": "cube_builder",
+      "one_liner": "Build anything from voxels — no code, no 3D modeling, no separate tools.",
+      "description": "The creation engine. Vox Boxes are the universal building primitive — intuitive (no textures, no topology), modular (fits with everything), recursive (works at every scale from single voxel to entire world). Glyphs add game logic without scripting. Blueprints teach by doing.",
+      "sub_components": [
+        {
+          "name": "Vox Boxes",
+          "description": "Composable voxel building blocks. The fundamental creative primitive.",
+          "properties": [
+            {"label": "Intuitive", "detail": "Voxels simplify creation to the basics, allowing anyone to create anything. No textures, no topology."},
+            {"label": "Modular", "detail": "Every creation immediately fits with every other. Aesthetic cohesion happens naturally."},
+            {"label": "Recursive", "detail": "A self-similar logic that works at every scale — from individual voxels to entire worlds."}
+          ],
+          "source": "voxl_pitch.pdf p11",
+          "icon": "voxel_cube"
+        },
+        {
+          "name": "Glyphs",
+          "description": "No-code physics modifiers that bring voxel creations to life. Object-specific, so combining them is fun even if you don't know what you're doing.",
+          "logic_chain": ["logic glyph", "behavior", "system", "machine", "world logic"],
+          "properties": [
+            {"label": "Intuitive", "detail": "Players can bring voxel creations to life by applying simple physics modifiers called Glyphs."},
+            {"label": "Modular", "detail": "Glyphs are object specific, so combining them is fun even if you don't know what you're doing."},
+            {"label": "Recursive", "detail": "Simple rules can scale to complex systems that form the basis for games."}
+          ],
+          "source": "voxl_pitch.pdf p12",
+          "icon": "glyph_symbol"
+        },
+        {
+          "name": "Blueprints",
+          "description": "Step-by-step guided builds that turn players into creators in 5 minutes. Every object starts as a blueprint. Build once, quick build forever. Blueprints are stem cells for creativity, speeding up iteration cycles on platform.",
+          "key_concepts": [
+            {"label": "Piece By Piece", "detail": "Blueprints break things down into pieces that can be handled one by one. Just like Lego."},
+            {"label": "Build Once, Quick Build Forever", "detail": "Every object starts as a blueprint. After building once, the player can quick build it at any point, as many times as they like."},
+            {"label": "Customize As You Go", "detail": "Guides, not rules. Players have the power to make things in their own way."},
+            {"label": "Build Together in Co-op", "detail": "Collaborative building in real time."}
+          ],
+          "co_op_indicator": "56% complete",
+          "world_ownership_banner": "Players know they can change the world because they built it themselves.",
+          "proof_point": {
+            "stat": "With blueprints, a player can become a competent creator in 5 minutes.",
+            "examples": [
+              "Follow Instructions → Haunted Lamp (5 min)",
+              "Make Something New → Cracked Stone Lamp (5 min)"
+            ],
+            "source": "voxl_pitch.pdf p13-14"
+          },
+          "icon": "blueprint_scroll"
+        },
+        {
+          "name": "Boxy AI",
+          "description": "Your pet robot cat that generates voxel blueprints. Constrained AI that speaks the voxel language — unlike amorphous AI that makes 'anything' and is hard to control.",
+          "comparison": {
+            "amorphous_ai": {
+              "label": "Amorphous AI (Roblox)",
+              "traits": ["makes 'anything'", "hard to constrain", "takes away your control", "might turn you into a paperclip"]
+            },
+            "boxy": {
+              "label": "Boxy (VOXL)",
+              "traits": ["makes voxl blueprints", "speaks a language you can understand", "fun", "cheaper", "faster", "more imminent"]
+            }
+          },
+          "capabilities": [
+            "Trains on everything in the marketplace, user behaviour and multimodal inputs",
+            "Can sort through aesthetics and help users define the player's build within: medieval factions, space machines, racing arenas, etc."
+          ],
+          "source": "FAQQQ.pdf p5-7, voxl_pitch.pdf p5 (Boxy mention)",
+          "icon": "boxy_cat"
+        }
+      ],
+      "solves_pain": "Slide 5, Card 1 (Months to Ship) — reduces creation time from weeks to minutes",
+      "demo_videos": [
+        {
+          "file": "Boxy AR/AR_STREET_full 2.MP4",
+          "label": "Boxy AR — Street Demo",
+          "duration": "15s",
+          "shows": "Boxy AI generating voxel content in AR"
+        },
+        {
+          "file": "Boxy AR/AR_CAM_01sound 2.MP4",
+          "label": "Boxy AR — Camera Demo",
+          "duration": "12s",
+          "shows": "AR voxel building interaction"
+        },
+        {
+          "file": "Boxy AR/AR_PHONE_CALL_02 2.MP4",
+          "label": "Boxy AR — Phone Demo",
+          "duration": "10s",
+          "shows": "Mobile AR voxel creation"
+        },
+        {
+          "file": "Boxy AR/AR_BRIDGEsound_03 2.MP4",
+          "label": "Boxy AR — Bridge Demo",
+          "duration": "13s",
+          "shows": "AR environment building"
+        },
+        {
+          "file": "Boxy AR/FULL_04sound 2.MP4",
+          "label": "Boxy AR — Full Demo",
+          "duration": "10s",
+          "shows": "Complete AR creation workflow"
+        },
+        {
+          "file": "Web experience/7400236409357889181.MP4",
+          "label": "Web Builder — Session 1",
+          "duration": "~30s",
+          "shows": "voxl.online web building experience"
+        },
+        {
+          "file": "Web experience/894706884179035861.MP4",
+          "label": "Web Builder — Session 2",
+          "duration": "~30s",
+          "shows": "voxl.online web building experience"
+        }
+      ]
+    },
+    {
+      "id": "voxl_runtime",
+      "layer_number": 2,
+      "label": "VOXL Runtime",
+      "subtitle": "Experience Layer",
+      "color": "#00CC66",
+      "icon": "play_controller",
+      "one_liner": "Play, build, and socialize — all in the same world, in real time, across PC/VR/Mobile.",
+      "description": "The game engine and social runtime. Built on UE5, targeting PC, VR, and Mobile. Creation IS play — there's no separate Studio. The Atlas connects persistent player-owned worlds where creation, competition, and economy interlock.",
+      "sub_components": [
+        {
+          "name": "Cross-Platform Runtime",
+          "description": "Unreal Engine 5 powering simultaneous PC, VR, and Mobile experiences. Creation and play happen in the same environment — no separate 'Studio' mode.",
+          "platforms": ["PC (Main Branch)", "VR (Quest / standalone)", "Mobile (iOS + Android)"],
+          "key_differentiator": "Unlike Roblox where creation happens in Studio (a separate, offline, developer-facing environment), VOXL's creation IS the gameplay. This is a fundamental architectural choice.",
+          "source": "pathtovoxl.pdf p3, Claude Roblox VS Voxl.pdf p1",
+          "icon": "multi_platform"
+        },
+        {
+          "name": "The Atlas",
+          "description": "A creation economy at scale. Persistent multiplayer worlds where players host, manage, and monetize their own game environments. Worlds emerge from shared creation and competition.",
+          "world_types": ["Trade", "Explore", "Race", "Fight"],
+          "key_feature": "Atlas fees for players to host and manage their own persistent worlds (25 Bytes/week)",
+          "source": "voxl_pitch.pdf p18",
+          "icon": "atlas_globe"
+        },
+        {
+          "name": "Game Modes",
+          "description": "Proven gameplay mechanics shipped as built-in experiences. Tag, Racing, Obstacle courses, PvP combat — all built with the same voxel + glyph system players use.",
+          "examples": ["Tag", "Racing (Build n Play Racer)", "Obstacle Courses", "PvP (SheepSaber)", "Dojo"],
+          "source": "VR Gameplay demos, pathtovoxl.pdf p4",
+          "icon": "gamepad"
+        }
+      ],
+      "solves_pain": "Slide 5, Card 2 (A Dozen Tools) — everything in one runtime, no app-hopping",
+      "demo_videos": [
+        {
+          "file": "VR Gameplay/build n play racer map1.mp4",
+          "label": "VR — Build & Play Racer",
+          "duration": "long",
+          "size": "314MB",
+          "shows": "Full VR racing game mode — build track then race on it"
+        },
+        {
+          "file": "VR Gameplay/beau RTX DOJO map.mp4",
+          "label": "VR — RTX Dojo Map",
+          "duration": "long",
+          "size": "173MB",
+          "shows": "High-fidelity VR dojo environment with RTX"
+        },
+        {
+          "file": "VR Gameplay/sheepsaber teaser1.mp4",
+          "label": "VR — SheepSaber Teaser",
+          "duration": "long",
+          "size": "105MB",
+          "shows": "PvP combat game mode teaser"
+        },
+        {
+          "file": "welcometovoxl.mp4",
+          "label": "Welcome to VOXL",
+          "duration": "77s",
+          "size": "35MB",
+          "shows": "Platform overview — building, gameplay, social features"
+        }
+      ]
+    },
+    {
+      "id": "asset_graph",
+      "layer_number": 3,
+      "label": "Asset Graph + Marketplace",
+      "subtitle": "Economy Layer",
+      "color": "#9966FF",
+      "icon": "marketplace_network",
+      "one_liner": "Every creation is ownable, tradeable, remixable — with royalties that cascade forever.",
+      "description": "The economic engine. Every voxel creation is a blueprint with on-chain provenance on Sui. The marketplace feels like posting on a feed. Long-tail remix royalties (70% → 10% → 5% → 2.5%) incentivize collaborative creation. Value flows upward — from individual parts to multi-world games.",
+      "sub_components": [
+        {
+          "name": "Marketplace",
+          "description": "Listing on the marketplace feels like posting on a feed. Integrated discovery, not a separate storefront. Each player is by default a creator. Voxboxes make blueprints ownable, tradeable, and remixable.",
+          "key_features": [
+            "Social feed-style listing",
+            "Integrated discovery (no separate app)",
+            "Value flows upward — innovations in quality appear from the bottom up"
+          ],
+          "source": "voxl_pitch.pdf p15",
+          "icon": "storefront"
+        },
+        {
+          "name": "Remix Royalties",
+          "description": "Long-tail royalty cascade that rewards every creator in the chain. Profit could lie 3+ remixes down the road, so creators focus on quality.",
+          "royalty_cascade": {
+            "original_creator": "70%",
+            "first_remix": "10%",
+            "second_remix": "5%",
+            "third_remix": "2.5%"
+          },
+          "key_insight": "Long-tail remix royalties inspire players to create remixable kits collaboratively to increase chance of kickback.",
+          "source": "voxl_pitch.pdf p17, p20",
+          "icon": "cascade_arrows"
+        },
+        {
+          "name": "Sui Blockchain Backend",
+          "description": "On-chain marketplace powered by Sui. Every object is a primitive to be remixed in the future. Asset provenance, ownership, and royalty tracking are trustless and transparent.",
+          "key_features": [
+            "Marketplace efficiently powered by Sui chain mainnet",
+            "Every object is a primitive to be remixed in the future",
+            "On-chain provenance and ownership"
+          ],
+          "source": "pathtovoxl.pdf p3-4",
+          "icon": "blockchain_nodes"
+        },
+        {
+          "name": "Boxy ML (Marketplace Intelligence)",
+          "description": "Boxy trains on everything in the marketplace, user behaviour and multimodal inputs. Can sort through aesthetics and help users find content they want to build with.",
+          "source": "pathtovoxl.pdf p3",
+          "icon": "boxy_search"
+        }
+      ],
+      "solves_pain": "Slide 4 (all cards) + Slide 5, Card 3 (Platform Eats) — creators earn from every remix, forever",
+      "demo_videos": [
+        {
+          "file": "Mech Video Showcase/ORANGE2.MP4",
+          "label": "Mech Showcase — Orange",
+          "duration": "8s",
+          "shows": "Tradeable voxel mech asset"
+        },
+        {
+          "file": "Mech Video Showcase/reef.MP4",
+          "label": "Mech Showcase — Reef",
+          "duration": "8s",
+          "shows": "Tradeable voxel mech asset"
+        },
+        {
+          "file": "Mech Video Showcase/mint.MP4",
+          "label": "Mech Showcase — Mint",
+          "duration": "8s",
+          "shows": "Tradeable voxel mech asset"
+        },
+        {
+          "file": "Mech Video Showcase/white.MP4",
+          "label": "Mech Showcase — White",
+          "duration": "8s",
+          "shows": "Tradeable voxel mech asset"
+        }
+      ]
+    }
+  ],
+
+  "infrastructure_roadmap": {
+    "source": "pathtovoxl.pdf p3",
+    "built_today": [
+      {"name": "Boxy Builder Mobile", "description": "Tamagotchi app ready to ship", "status": "built"},
+      {"name": "voxl.online", "description": "Web editing, world upload. Ready to ship.", "status": "built"},
+      {"name": "Demo APK", "description": "Tech MVP shows that full-scale world building on standalone Quest hardware (VR) is possible.", "status": "built"}
+    ],
+    "target_early_2028": [
+      {"name": "PC (Main Branch)", "description": "Full desktop client via Unreal Engine 5"},
+      {"name": "VR", "description": "Standalone Quest / VR headset support"},
+      {"name": "Mobile", "description": "iOS + Android cross-platform"}
+    ],
+    "infrastructure_components": [
+      {"name": "VOXL API", "description": "Voxl API backend that allows for instant upload of voxel worlds through browser into headset."},
+      {"name": "Marketplace Mainnet", "description": "Marketplace efficiently powered by Sui chain mainnet. Every object is a primitive to be remixed in the future."},
+      {"name": "Boxy ML", "description": "Boxy trains on everything in the marketplace, user behaviour and multimodal inputs. Can sort through aesthetics and help users define the player's build."}
+    ]
+  },
+
+  "revenue_model_context": {
+    "source": "voxl_pitch.pdf p17",
+    "currency": "Bytes",
+    "three_streams": [
+      {
+        "stream": "Premium Assets (D2P)",
+        "description": "Direct sales of official Voxl logic, Blueprints, cosmetics, and rare items"
+      },
+      {
+        "stream": "Transaction Fees (P2P)",
+        "description": "Roblox model: 30% transaction fee on all P2P sales. Long-tail remix royalties inspire collaborative creation."
+      },
+      {
+        "stream": "World Publishing (Ecosystems)",
+        "description": "Atlas fees for players to host and manage their own persistent worlds. 25 Bytes/week."
+      }
+    ],
+    "revenue_milestones": [
+      {"stage": "Launch (Seed)", "dau": "2K-5K", "arpdau": "$0.05", "monthly": "$3K", "annual": "$36K", "mix": "100% D2P"},
+      {"stage": "Checkpoint (Wedge)", "dau": "40K-70K", "arpdau": "$0.10", "monthly": "$210K", "annual": "$2.5M", "mix": "65% D2P + 35% P2P"},
+      {"stage": "Target (Expand)", "dau": "100K-500K", "arpdau": "$0.20", "monthly": "$3M", "annual": "$36M", "mix": "35% D2P + 45% P2P + 20% Ecosystem"}
+    ]
+  },
+
+  "economic_flywheel": {
+    "source": "voxl_pitch.pdf p16",
+    "formula": "Voxels (5 min to create) x Blueprints (content compounds) x Marketplace (knowledge + motivation = more creators)",
+    "three_pillars": [
+      {
+        "number": 1,
+        "name": "Voxels",
+        "role": "Voxels unlock scaling laws in UGC that can only be accessed through simplicity. 5 mins to create gives the player instant agency."
+      },
+      {
+        "number": 2,
+        "name": "Blueprints",
+        "role": "Every creation becomes the blueprint for the next, compounding from single object to world scale. Player retention increases as they take part in building."
+      },
+      {
+        "number": 3,
+        "name": "Marketplace",
+        "role": "The marketplace integrates knowledge with a motivation to build and connect, supercharging content creation and seeding more creators."
+      }
+    ],
+    "tagline": "Players Monetise as Fast as They Can Build"
+  },
+
+  "key_quotes_for_investor_mode": [
+    {
+      "quote": "The real differentiation isn't 'better tools.' It's runtime creation as a social experience itself. Roblox's creation happens in Studio — a separate, offline, developer-facing environment. The creation and the play are totally separated. That's a fundamental architectural choice Roblox made. It cannot be undone without rebuilding everything.",
+      "source": "Claude Roblox VS Voxl.pdf p1",
+      "relevance": "Why VOXL's architecture is fundamentally different from Roblox"
+    },
+    {
+      "quote": "You're not building Roblox 2.0. You're building the first platform where making things together IS the game. That's a new genre, not an iteration.",
+      "source": "Claude Roblox VS Voxl.pdf p3",
+      "relevance": "The genre-defining insight — creation as gameplay"
+    },
+    {
+      "quote": "Platforms face a fundamental constraint problem. If anything is possible, choice paralysis. Constrain too much = drag-and-drop slop. Successful platforms choose possibility at the cost of complexity. VOXL's voxel constraint solves this: possibility WITHOUT complexity.",
+      "source": "voxl_pitch.pdf p7, Claude Roblox VS Voxl.pdf p2",
+      "relevance": "The voxel constraint as the key architectural insight"
+    },
+    {
+      "quote": "The voxel constraint as a shared medium means every creator on VOXL starts from the same aesthetic foundation, which lowers the trust barrier and allows organic discovery across the long tail.",
+      "source": "Claude Roblox VS Voxl.pdf p2",
+      "relevance": "Why the aesthetic moat enables discovery at scale"
+    },
+    {
+      "quote": "Making a new world is easy when you have the right parts. Boxy (your pet robot cat) is here to accelerate the process, helping you where needed.",
+      "source": "FAQQQ.pdf p5",
+      "relevance": "AI as assistant, not replacement — constrained AI beats amorphous AI"
+    }
+  ],
+
+  "phased_growth": {
+    "source": "pathtovoxl.pdf p3-4",
+    "phases": [
+      {
+        "phase": "Seed",
+        "year": "2026",
+        "description": "Establish brand and seed community. Fire out existing network.",
+        "marketplace": "D2P",
+        "dau": "5K",
+        "tam": "$1M",
+        "burn": "$550K",
+        "headcount": 21,
+        "total_burn": "$550K",
+        "key_deliverables": [
+          "VOXL Mini Online — Q2 2026 release (Web Distribution)",
+          "Boxy Builder Mobile — Q2 2026 release (Android + iOS)",
+          "Backend Development — Sui blockchain infrastructure"
+        ],
+        "partnerships": "Collab with Atari in Q3 2026"
+      },
+      {
+        "phase": "Wedge",
+        "year": "2026-2027",
+        "description": "Standalone VR release and wedge, grow to 40k DAU in 1 year with monthly content updates and hype.",
+        "marketplace": "D2P + P2P (phase in)",
+        "dau": "40K",
+        "tam": "$400M",
+        "burn": "$750K",
+        "headcount": 29,
+        "total_burn": "$2.6M"
+      },
+      {
+        "phase": "Expand",
+        "year": "2027+",
+        "description": "Release Voxl cross-platform alpha at end of 2027. PC + VR + Mobile all linked.",
+        "marketplace": "D2P + P2P",
+        "dau": "100K",
+        "tam": "$10B+",
+        "burn": "$940K",
+        "headcount": 33,
+        "total_burn": "$5.4M"
+      }
+    ]
+  }
+}

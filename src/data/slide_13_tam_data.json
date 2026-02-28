@@ -1,0 +1,718 @@
+{
+  "slide": 13,
+  "title": "TAM / SAM / SOM — Market Sizing with Defensible Logic",
+  "purpose": "Show investors a credible, bottom-up market sizing with clear assumptions. The TAM is massive (global gaming). The SAM is specific (UGC/creator economies). The SOM is defensible (bottom-up from DAU × ARPDAU or Creators × GMV × take rate). Every number is sourced or flagged as [ASSUMPTION]. The investor should think: 'These numbers are real, and the beachhead is achievable.'",
+
+  "hero": {
+    "headline": "$200B Market. $30B Creator Slice. $2.5M Beachhead.",
+    "sub": "Top-down validates the opportunity. Bottom-up validates the plan.",
+    "source": "Newzoo 2025, pathtovoxl.pdf p3"
+  },
+
+  "tam": {
+    "label": "TAM — Total Addressable Market",
+    "headline": "Global Gaming + Consumer Spend",
+    "value": "$197B",
+    "value_year": "2025",
+    "projected_value": "$227B",
+    "projected_year": "2028",
+    "color": "#4A90D9",
+    "description": "The entire global gaming market — every platform, every genre, every geography. This is the broadest possible market VOXL operates within.",
+
+    "breakdown": {
+      "by_platform": [
+        {
+          "segment": "Mobile",
+          "value": "$108B",
+          "share": "55%",
+          "growth": "+7.7% YoY",
+          "source": "Newzoo Global Games Market Report 2025"
+        },
+        {
+          "segment": "Console",
+          "value": "$45B",
+          "share": "23%",
+          "growth": "+4.2% YoY",
+          "source": "Newzoo Global Games Market Report 2025"
+        },
+        {
+          "segment": "PC",
+          "value": "$43B",
+          "share": "22%",
+          "growth": "+10.4% YoY",
+          "source": "Newzoo Global Games Market Report 2025"
+        }
+      ],
+      "player_base": {
+        "total": "3.6B players globally",
+        "mobile": "3.0B",
+        "pc": "936M",
+        "console": "645M",
+        "source": "Newzoo 2025"
+      },
+      "growth_trajectory": [
+        { "year": 2024, "value": "$183B", "source": "Newzoo 2024" },
+        { "year": 2025, "value": "$197B", "source": "Newzoo 2025 (revised)" },
+        { "year": 2026, "value": "$208B", "source": "Newzoo forecast" },
+        { "year": 2028, "value": "$227B", "source": "Newzoo forecast" }
+      ]
+    },
+
+    "key_insight": "Gaming is the largest entertainment market globally — bigger than film + music combined. Growth is accelerating, driven by mobile adoption in APAC and the shift to live-service/UGC models.",
+
+    "sources": [
+      {
+        "label": "Newzoo Global Games Market Report 2025",
+        "url": "https://investgame.net/wp-content/uploads/2025/09/2025_Newzoo_Free_Global_Games_Market_Report.pdf",
+        "date": "September 2025"
+      },
+      {
+        "label": "GAM3S.GG — Gaming Market Hit $197 Billion",
+        "url": "https://gam3s.gg/news/gaming-market-hit-197-billion-in-2025/",
+        "date": "2025"
+      },
+      {
+        "label": "Udonis Gaming Industry Report 2026",
+        "url": "https://www.blog.udonis.co/mobile-marketing/mobile-games/gaming-industry",
+        "date": "2026"
+      }
+    ]
+  },
+
+  "sam": {
+    "label": "SAM — Serviceable Addressable Market",
+    "headline": "UGC / Creator Economies + Virtual Goods in Gaming",
+    "value": "$30B",
+    "value_year": "2025",
+    "projected_value": "$80B+",
+    "projected_year": "2030",
+    "color": "#00D4AA",
+    "description": "The spend specifically within UGC platforms, creator economies, and virtual goods marketplaces. This is where VOXL's product actually competes: platforms where users create, trade, and monetize content.",
+
+    "breakdown": {
+      "segments": [
+        {
+          "segment": "UGC Platform Revenue",
+          "value": "$9.5B",
+          "year": "2025",
+          "projected": "$12B (2026)",
+          "detail": "Revenue from UGC-centric platforms. Roblox alone accounts for $6.8B in bookings (2025). UEFN, Minecraft Marketplace, and others make up the remainder.",
+          "key_players": [
+            {
+              "name": "Roblox",
+              "metric": "$6.8B bookings (FY2025), $4.9B revenue",
+              "source": "Roblox Q4 2025 earnings"
+            },
+            {
+              "name": "Fortnite (UEFN portion)",
+              "metric": "~40% playtime in UGC maps, ~$2-3B attributable",
+              "source": "voxl_pitch.pdf p6, [ESTIMATE]"
+            },
+            {
+              "name": "Minecraft Marketplace",
+              "metric": "~$500M+ annually",
+              "source": "[ESTIMATE based on 170M+ MAU]"
+            }
+          ],
+          "source": "Market Research Intellect, Roblox IR"
+        },
+        {
+          "segment": "Gaming Creator Economy",
+          "value": "$28.6B",
+          "year": "2024",
+          "projected": "$230B (2034)",
+          "growth_cagr": "23.2%",
+          "detail": "Creator-driven revenue models in gaming: UGC, live streaming, creator payouts, modding economies. Gaming creator payouts alone projected at $1.5B in 2025.",
+          "source": "Market.us Creator Economy in Gaming Report"
+        },
+        {
+          "segment": "VR Gaming Market",
+          "value": "$29.2B",
+          "year": "2025",
+          "projected": "$38.4B (2026), $260B (2034)",
+          "growth_cagr": "27%",
+          "detail": "Total VR gaming spend including hardware, software, and in-app purchases. Meta Quest dominates with 77% headset market share.",
+          "source": "Fortune Business Insights, Grand View Research"
+        },
+        {
+          "segment": "In-Game Virtual Goods",
+          "value": "$112B",
+          "year": "2025",
+          "projected": "$133B (2026), $305B (2031)",
+          "growth_cagr": "18.1%",
+          "detail": "All virtual goods: skins, cosmetics, power-ups, currencies. In-game assets account for 44.75% of total virtual goods spend. NOTE: significant overlap with other segments above.",
+          "source": "Mordor Intelligence Virtual Goods Market Report"
+        }
+      ],
+
+      "sam_derivation": {
+        "method": "Bottom-up from platform revenue",
+        "logic": "SAM = UGC platform revenue ($9.5B) + Gaming creator economy direct spend ($5B) + VR cosmetic market ($400M) + Modding economy ($5B+) + Adjacent virtual goods in creation platforms ($10B+). After deduplication, ~$30B is the addressable spend in UGC/creator/virtual goods within gaming.",
+        "note": "Conservative SAM. Excludes general virtual goods outside creation platforms. The creator economy and UGC segments are the fastest-growing in gaming (23-30% CAGR vs 3% for overall gaming).",
+        "source": "Composite — see individual segment sources"
+      }
+    },
+
+    "key_insight": "The SAM is growing 5-10× faster than the TAM. UGC and creator economies are eating traditional gaming from the inside out. Roblox alone went from $924M (2020) to $6.8B bookings (2025). The structural shift toward user-created content is accelerating.",
+
+    "sources": [
+      {
+        "label": "Roblox FY2025 Earnings",
+        "url": "https://respawn.outlookindia.com/gaming/gaming-news/roblox-daily-users-jump-69-to-record-144-million-in-q4-2025",
+        "date": "2025"
+      },
+      {
+        "label": "Market.us Creator Economy in Gaming",
+        "url": "https://scoop.market.us/creator-economy-in-gaming-market-news/",
+        "date": "2025"
+      },
+      {
+        "label": "Fortune Business Insights — VR in Gaming",
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/virtual-reality-gaming-market-100271",
+        "date": "2025"
+      },
+      {
+        "label": "Mordor Intelligence — Virtual Goods Market",
+        "url": "https://www.mordorintelligence.com/industry-reports/virtual-goods-market",
+        "date": "2025"
+      },
+      {
+        "label": "UGC Platforms Market — Market Research Intellect",
+        "url": "https://www.marketresearchintellect.com/product/global-user-generated-content-ugc-platforms-market-size-and-forecast/",
+        "date": "2025"
+      }
+    ]
+  },
+
+  "som": {
+    "label": "SOM — Serviceable Obtainable Market (24–36 Month Beachhead)",
+    "headline": "Bottom-Up from DAU × ARPDAU",
+    "value": "$2.5M",
+    "value_year": "2027 (Wedge end)",
+    "color": "#FFD700",
+    "description": "VOXL's realistic 24-36 month revenue target, computed bottom-up from the phased growth plan. Two calculation paths confirm convergence. This is the Wedge phase target — achievable with $10M seed funding.",
+
+    "option_a": {
+      "label": "Option A: Player-Led (DAU × ARPDAU)",
+      "description": "Start with active players, compute daily revenue per user across all revenue streams, annualize.",
+      "formula": "Annual Revenue = DAU × ARPDAU × 365",
+
+      "inputs": [
+        {
+          "variable": "DAU (Wedge target)",
+          "value": "40,000",
+          "status": "TARGET",
+          "rationale": "Standalone VR release targeting 40K DAU by end of Wedge phase (12 months post-VR launch). Gorilla Tag reached 1M DAU; Animal Combats ~500K; YEEPS ~300-500K. 40K is conservative for a quality VR social game.",
+          "source": "pathtovoxl.pdf p3, p7"
+        },
+        {
+          "variable": "ARPDAU (Wedge)",
+          "value": "$0.10",
+          "status": "TARGET",
+          "rationale": "Blended ARPDAU across D2P (65%, $0.065) and P2P (35%, $0.035). Roblox ARPDAU ~$0.06-0.08. VOXL targets higher via direct premium sales + marketplace fees.",
+          "source": "voxl_pitch.pdf p17"
+        },
+        {
+          "variable": "Revenue Mix",
+          "value": "D2P 65% + P2P 35%",
+          "status": "CONFIRMED",
+          "rationale": "D2P = Direct-to-Player premium assets (official Voxl content, blueprints, cosmetics, rare items). P2P = Player-to-Player marketplace transaction fees (30% take rate on all P2P sales). World Publishing not yet active in Wedge.",
+          "source": "voxl_pitch.pdf p17"
+        }
+      ],
+
+      "calculation": {
+        "step_1": "40,000 DAU × $0.10 ARPDAU = $4,000/day",
+        "step_2": "$4,000/day × 365 = $1,460,000/year",
+        "step_3": "Ramping from ~5K DAU (Seed end) to 40K DAU (Wedge end) → blended annual ~$2.5M at checkpoint",
+        "result": "$1.5M–$2.5M annual revenue (Wedge phase)",
+        "note": "Conservative. Does not include World Publishing revenue (Expand phase). The $2.5M checkpoint assumes 70K DAU with $0.10 ARPDAU as stated in voxl_pitch.pdf p17."
+      },
+
+      "milestones": [
+        {
+          "stage": "Launch",
+          "dau": "2,000",
+          "arpdau": "$0.05",
+          "monthly_rev": "$3,000",
+          "annual_rev": "$36,000",
+          "mix": "D2P 100% ($0.05)",
+          "source": "voxl_pitch.pdf p17"
+        },
+        {
+          "stage": "Checkpoint (Wedge mid)",
+          "dau": "70,000",
+          "arpdau": "$0.10",
+          "monthly_rev": "$210,000",
+          "annual_rev": "$2,500,000",
+          "mix": "D2P 65% ($0.065) + P2P 35% ($0.035)",
+          "source": "voxl_pitch.pdf p17"
+        },
+        {
+          "stage": "Target (Expand)",
+          "dau": "500,000",
+          "arpdau": "$0.20",
+          "monthly_rev": "$3,000,000",
+          "annual_rev": "$36,000,000",
+          "mix": "D2P 35% ($0.08) + P2P 45% ($0.10) + Ecosystem 20% ($0.045)",
+          "source": "voxl_pitch.pdf p17"
+        }
+      ]
+    },
+
+    "option_b": {
+      "label": "Option B: Creator-Led (Creators × GMV × Take Rate)",
+      "description": "Start with active creators, estimate GMV per creator, apply platform take rate. Cross-validates Option A from the supply side.",
+      "formula": "Annual Revenue = Active Creators × Annual GMV/Creator × Platform Take Rate",
+
+      "inputs": [
+        {
+          "variable": "Active Creators (Wedge)",
+          "value": "2,000",
+          "status": "ASSUMPTION",
+          "rationale": "VOXL targets 5% creator density (vs <1% industry average) due to runtime creation loop lowering barrier to 5 minutes. At 40K DAU, 5% = 2,000 active creators. Conservative: even 2% gives 800 creators.",
+          "source": "voxl_pitch.pdf p6, [ASSUMPTION]"
+        },
+        {
+          "variable": "Annual GMV per Creator",
+          "value": "$4,200",
+          "status": "ASSUMPTION",
+          "rationale": "Average $350/month per active creator. Roblox top creators earn $10K+/month but median is near zero. VOXL's lower barrier + royalty cascade should lift the median. $350/month is ~$12/day — selling a few voxel assets per day.",
+          "suggested_range": "$1,200–$8,400/year ($100–$700/month)",
+          "source": "[ASSUMPTION — needs validation]"
+        },
+        {
+          "variable": "Platform Take Rate",
+          "value": "30%",
+          "status": "CONFIRMED",
+          "rationale": "Standard platform take rate. Roblox takes ~75%. VOXL takes 30% on P2P transactions. Competitive advantage: creators keep 70%.",
+          "source": "voxl_pitch.pdf p17"
+        }
+      ],
+
+      "calculation": {
+        "step_1": "2,000 creators × $4,200 GMV/creator = $8,400,000 total GMV",
+        "step_2": "$8,400,000 × 30% take rate = $2,520,000 platform revenue",
+        "step_3": "Plus D2P (direct sales) revenue stream → adds ~$500K-1M",
+        "result": "$2.5M–$3.5M annual revenue (Wedge phase)",
+        "note": "Cross-validates Option A. Creator-led model may overshoot slightly because it doesn't account for ramp-up. The convergence of both models around $2.5M strengthens the estimate."
+      },
+
+      "sensitivity": {
+        "description": "How the result changes with different assumptions",
+        "scenarios": [
+          {
+            "label": "Bear Case",
+            "creators": "800 (2% density)",
+            "gmv_per_creator": "$2,400/year",
+            "take_rate": "30%",
+            "result": "$576K P2P revenue",
+            "note": "Still achievable with D2P backstop"
+          },
+          {
+            "label": "Base Case",
+            "creators": "2,000 (5% density)",
+            "gmv_per_creator": "$4,200/year",
+            "take_rate": "30%",
+            "result": "$2.5M total revenue",
+            "note": "Matches phased growth plan"
+          },
+          {
+            "label": "Bull Case",
+            "creators": "4,000 (10% density)",
+            "gmv_per_creator": "$6,000/year",
+            "take_rate": "30%",
+            "result": "$7.2M P2P revenue",
+            "note": "Requires strong creator-to-player flywheel"
+          }
+        ]
+      }
+    },
+
+    "cross_validation": {
+      "headline": "Both Models Converge at ~$2.5M",
+      "option_a_result": "$1.5M–$2.5M (Player-led)",
+      "option_b_result": "$2.5M–$3.5M (Creator-led)",
+      "convergence": "The models converge around $2.5M annual revenue at the Wedge checkpoint. Option A is slightly conservative (pure ARPDAU), Option B is slightly optimistic (assumes creator density). The convergence strengthens confidence in the estimate.",
+      "note": "This is pre-World Publishing revenue. The Expand phase adds a third revenue stream (Atlas ecosystem fees) which lifts ARPDAU to $0.20 and annual revenue to $36M at 500K DAU."
+    },
+
+    "sources": [
+      {
+        "label": "pathtovoxl.pdf — Phased Growth Overview",
+        "page": "p3",
+        "date": "2026"
+      },
+      {
+        "label": "voxl_pitch.pdf — Revenue Milestones",
+        "page": "p17",
+        "date": "2026"
+      },
+      {
+        "label": "pathtovoxl.pdf — VR Benchmarks",
+        "page": "p7",
+        "date": "2026"
+      }
+    ]
+  },
+
+  "phased_tam_progression": {
+    "headline": "TAM Expands With Each Phase",
+    "description": "VOXL's addressable market grows as the platform expands from VR-only to cross-platform. Each phase unlocks a larger TAM.",
+    "phases": [
+      {
+        "phase": "Seed (2026)",
+        "tam": "$1M",
+        "description": "Initial community. Web + mobile mini experiences to seed brand (100K+ reach). D2P only. Testing Sui blockchain backend.",
+        "marketplace": "D2P",
+        "dau_target": "5,000",
+        "headcount": 21,
+        "total_burn": "$550K",
+        "source": "pathtovoxl.pdf p3-4"
+      },
+      {
+        "phase": "Wedge (2026–2027)",
+        "tam": "$400M",
+        "description": "Standalone VR release. VR cosmetic market (~$400M annually, 80% on Quest). Monthly content drops + IP partnerships (Atari). P2P marketplace phases in.",
+        "marketplace": "D2P + P2P (phase in)",
+        "dau_target": "40,000",
+        "headcount": 29,
+        "total_burn": "$2.6M",
+        "source": "pathtovoxl.pdf p3, p6"
+      },
+      {
+        "phase": "Expand (2027+)",
+        "tam": "$10B+",
+        "description": "Cross-platform (PC + VR + Mobile all linked). Full UGC creator economy. World Publishing (Atlas). 3 revenue streams active.",
+        "marketplace": "D2P + P2P + World Publishing",
+        "dau_target": "100,000",
+        "headcount": 33,
+        "total_burn": "$5.4M",
+        "source": "pathtovoxl.pdf p3"
+      }
+    ],
+    "source": "pathtovoxl.pdf p3"
+  },
+
+  "revenue_streams": {
+    "headline": "Three Revenue Streams",
+    "streams": [
+      {
+        "id": "d2p",
+        "label": "Premium Assets (D2P)",
+        "description": "Direct sales of official VOXL content: Blueprints, cosmetics, rare items, Voxl Logic modules.",
+        "take_rate": "100%",
+        "activation": "Day 1 (Seed)",
+        "arpdau_contribution": {
+          "launch": "$0.05 (100% of ARPDAU)",
+          "checkpoint": "$0.065 (65% of ARPDAU)",
+          "target": "$0.08 (35% of ARPDAU)"
+        },
+        "source": "voxl_pitch.pdf p17"
+      },
+      {
+        "id": "p2p",
+        "label": "Transaction Fees (P2P)",
+        "description": "30% transaction fee on all player-to-player marketplace sales. Roblox model.",
+        "take_rate": "30%",
+        "activation": "Wedge phase",
+        "arpdau_contribution": {
+          "launch": "$0 (not yet active)",
+          "checkpoint": "$0.035 (35% of ARPDAU)",
+          "target": "$0.10 (45% of ARPDAU)"
+        },
+        "source": "voxl_pitch.pdf p17"
+      },
+      {
+        "id": "ecosystem",
+        "label": "World Publishing (Ecosystems)",
+        "description": "Atlas fees for players to host and manage their own persistent worlds. 25 Bytes/week per world.",
+        "take_rate": "Subscription",
+        "activation": "Expand phase",
+        "arpdau_contribution": {
+          "launch": "$0 (not yet active)",
+          "checkpoint": "$0 (not yet active)",
+          "target": "$0.045 (20% of ARPDAU)"
+        },
+        "source": "voxl_pitch.pdf p17"
+      }
+    ]
+  },
+
+  "assumptions_table": {
+    "headline": "Key Assumptions (Investor-Grade)",
+    "description": "Every number in the SOM calculation relies on explicit assumptions. Each is sourced or flagged.",
+    "assumptions": [
+      {
+        "id": 1,
+        "assumption": "40K DAU achievable in 12 months post-VR launch",
+        "status": "TARGET",
+        "confidence": "medium",
+        "rationale": "VR social games regularly hit 100K+ DAU (Gorilla Tag ~1M, Animal Combats ~500K, YEEPS ~300-500K). 40K is conservative for a quality VR-native title with IP partnerships (Atari) and existing community (100K+ reach from Seed).",
+        "downside_scenario": "If 20K DAU (50% miss): revenue halves to ~$1.25M. Still viable with D2P backstop.",
+        "source": "pathtovoxl.pdf p3, p7"
+      },
+      {
+        "id": 2,
+        "assumption": "ARPDAU of $0.10 at Wedge checkpoint",
+        "status": "TARGET",
+        "confidence": "medium-high",
+        "rationale": "Roblox ARPDAU ~$0.06-0.08. VR games trend higher due to higher engagement and willingness to pay. VOXL's D2P + P2P mix targets $0.10. Fortnite ARPDAU ~$0.15-0.20.",
+        "downside_scenario": "If $0.05 ARPDAU (50% miss): revenue halves but D2P alone covers this at launch.",
+        "source": "voxl_pitch.pdf p17"
+      },
+      {
+        "id": 3,
+        "assumption": "5% creator density (vs <1% industry)",
+        "status": "ASSUMPTION",
+        "confidence": "medium",
+        "rationale": "VOXL's runtime creation loop means every player IS a creator from minute one. Blueprint system: 5 minutes to first creation. Structurally different from Roblox's separate Studio tool. 5% is aspirational but architecturally enabled.",
+        "downside_scenario": "If 1% creator density (industry average): 400 creators, $504K P2P revenue. D2P covers the gap.",
+        "source": "voxl_pitch.pdf p6, Claude Roblox VS Voxl.pdf"
+      },
+      {
+        "id": 4,
+        "assumption": "$4,200 annual GMV per active creator",
+        "status": "ASSUMPTION",
+        "confidence": "low-medium",
+        "rationale": "~$350/month. Higher than Roblox median (near $0 — most creators don't monetize) but lower than Roblox top creators ($10K+/month). VOXL's royalty cascade should lift the median by providing passive income from downstream remixes.",
+        "suggested_range": "$1,200–$8,400/year",
+        "source": "[ASSUMPTION — needs validation with early marketplace data]"
+      },
+      {
+        "id": 5,
+        "assumption": "30% platform take rate",
+        "status": "CONFIRMED",
+        "confidence": "high",
+        "rationale": "Standard platform economics. Roblox takes ~75%. Epic takes 12-40%. VOXL's 30% is competitive and confirmed in pitch materials. Creators keep 70%.",
+        "source": "voxl_pitch.pdf p17"
+      },
+      {
+        "id": 6,
+        "assumption": "VR cosmetic market ~$400M (VOXL's Wedge TAM)",
+        "status": "CONFIRMED",
+        "confidence": "high",
+        "rationale": "Well-documented market. 80% on Meta Quest. Growing with Quest install base (25M units, 10M MAU, 20%+ YoY growth). Meta Quest content spend passed $2B cumulative.",
+        "source": "pathtovoxl.pdf p6, Meta GDC 2025"
+      },
+      {
+        "id": 7,
+        "assumption": "Seed burn of $550K funds 21-person team for initial phase",
+        "status": "CONFIRMED",
+        "confidence": "high",
+        "rationale": "Detailed team breakdown in pathtovoxl.pdf p5. Current 10 hires + 10 new hires + lead. Salary ranges specified per role.",
+        "source": "pathtovoxl.pdf p3-5"
+      },
+      {
+        "id": 8,
+        "assumption": "$10M seed round target",
+        "status": "CONFIRMED",
+        "confidence": "high",
+        "rationale": "Explicitly stated. Funds Seed through Wedge phase. Accelerates toward Series A.",
+        "source": "pathtovoxl.pdf p2"
+      }
+    ]
+  },
+
+  "comparables": {
+    "headline": "Market Comparables — How Others Got Here",
+    "description": "Benchmarks showing what similar platforms achieved at comparable stages.",
+    "comps": [
+      {
+        "company": "Roblox",
+        "metric": "FY2025: $4.9B revenue, $6.8B bookings, 144M DAU",
+        "relevance": "The UGC platform benchmark. Shows the scale of the opportunity. Roblox's DAU grew from ~20M (2019) to 144M (2025). VOXL targets a fraction of this in a new medium (VR).",
+        "source": "Roblox IR Q4 2025"
+      },
+      {
+        "company": "Gorilla Tag",
+        "metric": "~1M DAU, VR-native social game",
+        "relevance": "Proved VR-native social games can achieve massive DAU. Started as a solo developer project. No asset economy or creator tools — pure social gameplay. VOXL adds creation + economy layers.",
+        "source": "pathtovoxl.pdf p7"
+      },
+      {
+        "company": "Fortnite / UEFN",
+        "metric": "~40% playtime now UGC, gaming creator payouts ~$1.5B (2025)",
+        "relevance": "Shows the UGC shift is real even in non-UGC-native games. UEFN creators are earning significant revenue. VOXL is UGC-native from day one.",
+        "source": "voxl_pitch.pdf p6, Deloitte"
+      },
+      {
+        "company": "Hypixel → Hytale",
+        "metric": "$3M/month Minecraft server → $30M raised",
+        "relevance": "A modding community became a company. Shows that UGC ecosystems can generate venture-scale outcomes from small beginnings.",
+        "source": "voxl_pitch.pdf p4"
+      },
+      {
+        "company": "TinyGlade",
+        "metric": "1M+ downloads, 'cozy map maker'",
+        "relevance": "Proved that creation-as-gameplay has mass appeal. No combat, no competition — just building. Validates VOXL's thesis that building IS the game.",
+        "source": "voxl_pitch.pdf p3"
+      }
+    ]
+  },
+
+  "market_research_data": {
+    "headline": "Sourced Market Data (Web Research, Feb 2026)",
+    "data_points": [
+      {
+        "metric": "Global Gaming Market (2025)",
+        "value": "$197B",
+        "growth": "+7.5% YoY",
+        "source_name": "Newzoo Global Games Market Report 2025",
+        "source_url": "https://gam3s.gg/news/gaming-market-hit-197-billion-in-2025/",
+        "verified": true
+      },
+      {
+        "metric": "Global Gaming Market (2026 projected)",
+        "value": "$208B",
+        "source_name": "Newzoo forecast",
+        "source_url": "https://www.blog.udonis.co/mobile-marketing/mobile-games/gaming-industry",
+        "verified": true
+      },
+      {
+        "metric": "Global Gaming Market (2028 projected)",
+        "value": "$227B",
+        "source_name": "Newzoo forecast",
+        "source_url": "https://wccftech.com/newzoo-expects-global-video-games-market-reach-197-billion-2025-exceeds-expectations/",
+        "verified": true
+      },
+      {
+        "metric": "Roblox FY2025 Revenue",
+        "value": "$4.9B",
+        "growth": "+36% YoY",
+        "source_name": "Roblox IR Q4 2025",
+        "source_url": "https://respawn.outlookindia.com/gaming/gaming-news/roblox-daily-users-jump-69-to-record-144-million-in-q4-2025",
+        "verified": true
+      },
+      {
+        "metric": "Roblox FY2025 Bookings",
+        "value": "$6.8B",
+        "growth": "+55% YoY",
+        "source_name": "Roblox IR Q4 2025",
+        "source_url": "https://ir.roblox.com/news/news-details/2025/Roblox-Reports-Fourth-Quarter-and-Full-Year-2024-Financial-Results/default.aspx",
+        "verified": true
+      },
+      {
+        "metric": "Roblox 2026 Guidance (Bookings)",
+        "value": "$8.2B–$8.5B",
+        "source_name": "Roblox guidance",
+        "source_url": "https://sherwood.news/markets/roblox-guides-for-stronger-bookings-q4-2025/",
+        "verified": true
+      },
+      {
+        "metric": "Roblox DAU (Q4 2025)",
+        "value": "144M",
+        "growth": "+69% YoY",
+        "source_name": "Roblox IR Q4 2025",
+        "source_url": "https://respawn.outlookindia.com/gaming/gaming-news/roblox-daily-users-jump-69-to-record-144-million-in-q4-2025",
+        "verified": true
+      },
+      {
+        "metric": "UGC Platforms Market (2025)",
+        "value": "$9.5B",
+        "source_name": "Market Research Intellect",
+        "source_url": "https://www.marketresearchintellect.com/product/global-user-generated-content-ugc-platforms-market-size-and-forecast/",
+        "verified": true
+      },
+      {
+        "metric": "UGC Platforms Market (2026 projected)",
+        "value": "$12B",
+        "source_name": "Global Growth Insights",
+        "source_url": "https://www.globalgrowthinsights.com/market-reports/user-generated-content-ugc-platforms-market-121881",
+        "verified": true
+      },
+      {
+        "metric": "Creator Economy in Gaming (2024)",
+        "value": "$28.6B",
+        "projected": "$230.4B by 2034 (23.2% CAGR)",
+        "source_name": "Market.us",
+        "source_url": "https://scoop.market.us/creator-economy-in-gaming-market-news/",
+        "verified": true
+      },
+      {
+        "metric": "Virtual Goods Market (2025)",
+        "value": "$112.3B",
+        "projected": "$305B by 2031 (18.1% CAGR)",
+        "source_name": "Mordor Intelligence",
+        "source_url": "https://www.mordorintelligence.com/industry-reports/virtual-goods-market",
+        "verified": true
+      },
+      {
+        "metric": "VR Gaming Market (2025)",
+        "value": "$29.2B",
+        "projected": "$260B by 2034 (27% CAGR)",
+        "source_name": "Fortune Business Insights",
+        "source_url": "https://www.fortunebusinessinsights.com/industry-reports/virtual-reality-gaming-market-100271",
+        "verified": true
+      },
+      {
+        "metric": "Meta Quest Headset Market Share",
+        "value": "77% (2024), 84% Q4 2024",
+        "source_name": "Various",
+        "source_url": "https://virtual.reality.news/news/vr-headsets-2025-meta-quest-3-dominates-746-market/",
+        "verified": true
+      },
+      {
+        "metric": "Meta Quest Cumulative Content Spend",
+        "value": "$2B+",
+        "source_name": "Meta GDC 2025",
+        "source_url": "https://developers.meta.com/horizon/blog/gdc-2025-past-present-future-developing-vr-mr-meta-audience-insights/",
+        "verified": true
+      },
+      {
+        "metric": "Global Player Base (2025)",
+        "value": "3.6B",
+        "growth": "+4.4% YoY",
+        "source_name": "Newzoo 2025",
+        "source_url": "https://gam3s.gg/news/gaming-market-hit-197-billion-in-2025/",
+        "verified": true
+      }
+    ]
+  },
+
+  "design_tokens": {
+    "bg_primary": "#0D0D0D",
+    "bg_card": "#1A1A2E",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#AAAAAA",
+    "color_tam": "#4A90D9",
+    "color_sam": "#00D4AA",
+    "color_som": "#FFD700",
+    "color_confirmed": "#00C853",
+    "color_target": "#4A90D9",
+    "color_assumption": "#FF6B35",
+    "color_assumption_border": "dashed 1px #FF6B35",
+    "font_mono": "'JetBrains Mono', 'Fira Code', monospace",
+    "border_radius": "8px"
+  },
+
+  "mode_behavior": {
+    "presenter": {
+      "concentric_circles": "Animated draw-in (TAM → SAM → SOM)",
+      "dollar_values": "Headlines only on circles",
+      "calculation_breakdown": "Hidden",
+      "bottom_up_calculator": "Hidden",
+      "assumptions_table": "Hidden",
+      "comparables": "Hidden",
+      "source_citations": "Hidden"
+    },
+    "investor": {
+      "concentric_circles": "Click any circle to expand breakdown",
+      "dollar_values": "Full values with growth rates",
+      "calculation_breakdown": "Visible — Option A and B with toggle",
+      "bottom_up_calculator": "Interactive — inputs adjustable, output auto-computes",
+      "assumptions_table": "Full table with confidence levels and sensitivity",
+      "comparables": "Visible with metrics",
+      "source_citations": "Visible on hover/click"
+    },
+    "builder": {
+      "concentric_circles": "All values editable, circles auto-resize",
+      "dollar_values": "Editable",
+      "calculation_breakdown": "Editable",
+      "bottom_up_calculator": "Fully interactive — all inputs editable",
+      "assumptions_table": "All fields editable + add/remove assumptions",
+      "comparables": "Editable + add/remove",
+      "source_citations": "Editable"
+    }
+  }
+}

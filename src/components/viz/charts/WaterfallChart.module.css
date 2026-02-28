@@ -1,0 +1,5 @@
+.label {
+  font-family: var(--font-micro);
+  font-size: 0.75rem;
+  fill: var(--muted);
+}

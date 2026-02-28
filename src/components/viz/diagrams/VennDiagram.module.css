@@ -1,0 +1,12 @@
+.circleLabel {
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+  pointer-events: none;
+}
+
+.centerLabel {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  fill: var(--color-voxl-blue);
+  font-weight: bold;
+}

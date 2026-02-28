@@ -1,0 +1,282 @@
+.slide {
+  min-height: calc(100vh - var(--nav-height));
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.headline {
+  font-family: var(--font-pixel);
+  font-size: 2.25rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.sub {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Section Title */
+.sectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.25rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.sectionSub {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-lg);
+}
+
+/* Market Chart */
+.marketChartSection {
+  margin-bottom: var(--space-2xl);
+}
+
+/* Anchors */
+.anchorsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-2xl);
+}
+
+.anchorCard {
+  position: relative;
+}
+
+.anchorName {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0 0 var(--space-xs);
+}
+
+.anchorTagline {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin: 0 0 var(--space-md);
+}
+
+.anchorMetrics {
+  display: grid;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.metricRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.metricLabel {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  color: var(--muted);
+}
+
+.metricVal {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.anchorComparison {
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border);
+}
+
+.comparisonText {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Slice Calculator */
+.calculatorSection {
+  margin-bottom: var(--space-2xl);
+}
+
+.calcControls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.calcSliderPanel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.presetButtons {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.presetBtn {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.presetBtn:hover {
+  border-color: var(--color-voxl-blue);
+  color: var(--color-voxl-blue);
+}
+
+.presetBtnActive {
+  border-color: var(--color-voxl-blue);
+  background: rgba(0, 140, 255, 0.08);
+  color: var(--color-voxl-blue);
+}
+
+.calcResultsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.calcResultCard {
+  text-align: center;
+}
+
+.calcResultMarket {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  color: var(--muted);
+  margin: 0 0 var(--space-xs);
+}
+
+.calcResult2025 {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0;
+}
+
+.calcResult2030 {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--color-confirmed);
+  margin: var(--space-xs) 0 0;
+}
+
+/* Compound Mechanics */
+.compoundGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-2xl);
+}
+
+.compoundLabel {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0 0 var(--space-xs);
+}
+
+.compoundDesc {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  margin: 0 0 var(--space-sm);
+}
+
+.compoundMultiplier {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--color-voxl-gold);
+}
+
+/* Conclusion */
+.conclusionBar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+  padding: var(--space-lg);
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  margin-bottom: var(--space-2xl);
+}
+
+.conclusionStat {
+  text-align: center;
+}
+
+.conclusionVal {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--color-voxl-gold);
+  margin: 0;
+}
+
+.conclusionLabel {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  color: var(--muted);
+  margin: var(--space-xs) 0 0;
+}
+
+.conclusionResult {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  color: var(--text-secondary);
+  margin: var(--space-xs) 0 0;
+}
+
+/* Insight callout */
+.insightCallout {
+  padding: var(--space-md) var(--space-lg);
+  background: var(--surface);
+  border-left: 3px solid var(--color-voxl-gold);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-2xl);
+}
+
+.insightText {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .anchorsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .calcControls {
+    grid-template-columns: 1fr;
+  }
+
+  .calcResultsGrid,
+  .compoundGrid,
+  .conclusionBar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,637 @@
+{
+  "slide": 12,
+  "title": "Market Map — Where VOXL Sits",
+  "purpose": "Show investors that VOXL isn't operating in one market — it sits at the intersection of four converging markets, each independently massive and growing. The visual should make investors think: 'This is a land grab at a four-way intersection.' No single competitor sits at the center. VOXL does.",
+
+  "hero": {
+    "headline": "Four Markets Converging. One Platform at the Center.",
+    "sub": "UGC worlds, digital goods, creator monetization, and modding culture are colliding. VOXL is the only platform built for the intersection.",
+    "source": "voxl_pitch.pdf p3-6, pathtovoxl.pdf p6-7"
+  },
+
+  "market_segments": [
+    {
+      "id": "ugc_worlds",
+      "label": "UGC Worlds & Creation Platforms",
+      "short_label": "UGC Worlds",
+      "color": "#FFD700",
+      "icon": "cube",
+      "position": "top-left",
+      "description": "Platforms where users create content inside the game. The fastest-growing segment in gaming — UGC playtime share is overtaking studio-made content.",
+
+      "market_size": {
+        "current": "$6B",
+        "current_year": "2024",
+        "projected": "$44B",
+        "projected_year": "2032",
+        "growth_rate": "~30% YoY",
+        "source": "voxl_pitch.pdf p5 — 'The global UGC market is currently ~$6B and is expected to grow to ~$44B by 2032, with a compound annual growth rate of ~30%'"
+      },
+
+      "key_signals": [
+        {
+          "signal": "UGC is winning",
+          "detail": "Fortnite: ~40% of playtime is now in UGC maps (UEFN). Roblox: 100% user-generated. UGC isn't a feature — it's the business model.",
+          "source": "voxl_pitch.pdf p5"
+        },
+        {
+          "signal": "Creator density is <1%",
+          "detail": "Fortnite CD=0.08% (~80M MAU, ~70K creators). Roblox CD=0.1% (380M MAU, ~24.5K paid DevEx). Massive creator bottleneck.",
+          "source": "voxl_pitch.pdf p6"
+        },
+        {
+          "signal": "Next-gen creation tools emerging",
+          "detail": "TinyGlade (1M+ downloads, 'cozy map maker'), Hytale (2M+ players, Minecraft successor with UGC emphasis). Market is hungry for better creation platforms.",
+          "source": "voxl_pitch.pdf p3"
+        }
+      ],
+
+      "players": [
+        {
+          "name": "Roblox",
+          "logo_color": "#FF4444",
+          "metrics": "380M MAU, $2.9B rev (2023)",
+          "positioning": "Dominant UGC platform. Passive play model — creation and play are separate. Creator density bottleneck.",
+          "source": "voxl_pitch.pdf p3, p6"
+        },
+        {
+          "name": "Fortnite / UEFN",
+          "logo_color": "#FF6B35",
+          "metrics": "~80M MAU, ~40% UGC playtime",
+          "positioning": "Adding UGC via UEFN. Complex tooling — Unreal Engine learning curve. Gaining share fast.",
+          "source": "voxl_pitch.pdf p6"
+        },
+        {
+          "name": "Minecraft",
+          "logo_color": "#7BC67E",
+          "metrics": "170M+ MAU, 300M copies sold",
+          "positioning": "Original creation game. Aging. No built-in economy. Modding community is massive but off-platform.",
+          "source": "voxl_pitch.pdf p3"
+        },
+        {
+          "name": "Hytale",
+          "logo_color": "#5DA8DC",
+          "metrics": "2M+ players (early access)",
+          "positioning": "Spiritual Minecraft successor with in-platform UGC tools. Riot Games backed. Validates the thesis.",
+          "source": "voxl_pitch.pdf p3"
+        },
+        {
+          "name": "TinyGlade",
+          "logo_color": "#D4A574",
+          "metrics": "1M+ downloads",
+          "positioning": "'Cozy map maker' — casual creation. Shows demand for building-as-gameplay outside hardcore dev tools.",
+          "source": "voxl_pitch.pdf p3"
+        }
+      ],
+
+      "voxl_advantage": "VOXL unifies creation and play in a single runtime loop. No separate editor, no dev tools barrier. Building IS the game — the creation loop IS the retention loop.",
+      "source": "Claude Roblox VS Voxl.pdf p1-2"
+    },
+
+    {
+      "id": "digital_goods",
+      "label": "Digital Goods & Virtual Economies",
+      "short_label": "Digital Goods",
+      "color": "#4A90D9",
+      "icon": "gem",
+      "position": "top-right",
+      "description": "In-game items, skins, cosmetics, and virtual currencies. The economics layer of gaming — already massive and growing with VR adoption.",
+
+      "market_size": {
+        "current": "$400M",
+        "current_year": "2024",
+        "projected": "$1B+",
+        "projected_year": "2028",
+        "growth_rate": "~20%+ YoY",
+        "qualifier": "VR cosmetic market specifically. Broader digital goods market is $50B+.",
+        "source": "pathtovoxl.pdf p6 — 'VR cosmetics already a ~$400M annual market, growing, with 80% on Meta Quest'"
+      },
+
+      "key_signals": [
+        {
+          "signal": "Kids want Robux, not money",
+          "detail": "Virtual currencies are the native economy for Gen Alpha. Digital ownership is intuitive to them — the question isn't 'will they buy digital goods?' but 'which platform captures the spend?'",
+          "source": "voxl_pitch.pdf p4"
+        },
+        {
+          "signal": "VR cosmetics are booming",
+          "detail": "~$400M annual VR cosmetic market, 80% on Meta Quest. Quest MAU ~10M, installations growing 20%+ per year. ~25M total Quest units sold.",
+          "source": "pathtovoxl.pdf p6"
+        },
+        {
+          "signal": "Proven at scale in 2D",
+          "detail": "CS:GO skin market ~$1B. Genshin Impact $1.9B peak revenue. Fortnite $5.5B peak. Digital goods are the dominant monetization model.",
+          "source": "voxl_pitch.pdf p4"
+        }
+      ],
+
+      "players": [
+        {
+          "name": "Gorilla Tag",
+          "logo_color": "#2ECC71",
+          "metrics": "~1M DAU, VR-native",
+          "positioning": "Proved VR-native social games work. Added LUAU scripting. Inspired the genre. No asset economy yet.",
+          "source": "voxl_pitch.pdf p3, pathtovoxl.pdf p7"
+        },
+        {
+          "name": "Animal Combats",
+          "logo_color": "#E67E22",
+          "metrics": "~500K DAU",
+          "positioning": "Current-gen VR benchmark. Simple cosmetic economy. Validates VR multiplayer demand.",
+          "source": "pathtovoxl.pdf p7"
+        },
+        {
+          "name": "YEEPS",
+          "logo_color": "#9B59B6",
+          "metrics": "~300–500K DAU",
+          "positioning": "VR social hangout. Shows VR users want social spaces, not just games.",
+          "source": "pathtovoxl.pdf p7"
+        },
+        {
+          "name": "CS:GO / Steam Market",
+          "logo_color": "#999999",
+          "metrics": "~$1B skin market",
+          "positioning": "Proved player-to-player trading works at scale. No creator royalties. No composability.",
+          "source": "voxl_pitch.pdf p4"
+        },
+        {
+          "name": "Genshin Impact",
+          "logo_color": "#66CCFF",
+          "metrics": "$1.9B peak revenue",
+          "positioning": "Gacha economy. Studio-made assets only. Shows the scale of cosmetic spend.",
+          "source": "voxl_pitch.pdf p4"
+        }
+      ],
+
+      "voxl_advantage": "VOXL combines VR-native social gameplay with a true asset economy — on-chain provenance, derivative royalties, and atomic settlement. Every item is tradeable, composable, and earns for its creator chain.",
+      "source": "pathtovoxl.pdf p6, voxl_pitch.pdf p4"
+    },
+
+    {
+      "id": "creator_monetization",
+      "label": "Creator Monetization & Royalties",
+      "short_label": "Creator Econ",
+      "color": "#00D4AA",
+      "icon": "coins",
+      "position": "bottom-left",
+      "description": "How creators earn from their work. Current platforms either don't pay creators, pay them poorly, or require them to monetize off-platform. The royalty enforcement problem is unsolved.",
+
+      "market_size": {
+        "current": "$250B",
+        "current_year": "2024",
+        "projected": "$480B",
+        "projected_year": "2028",
+        "growth_rate": "~15% YoY",
+        "qualifier": "Creator economy total. Gaming creator monetization is a subset — currently underserved. Tutorial corpus and off-platform revenue are proxies for uncaptured in-platform value.",
+        "source": "voxl_pitch.pdf p5-6"
+      },
+
+      "key_signals": [
+        {
+          "signal": "NFTs proved artists want royalty enforcement",
+          "detail": "2020-21 bull run showed: when artists CAN enforce royalties, they flock to the tool. The signal was real even if the implementation (JPEG speculation) was wrong.",
+          "source": "voxl_pitch.pdf p4 — 'NFTs As Signal: bull run showed artists want royalty enforcement'"
+        },
+        {
+          "signal": "Tutorial corpus = uncaptured value",
+          "detail": "Millions of Roblox/Minecraft tutorials on YouTube. That creative energy isn't captured by the platform. The tutorial maker earns from YouTube ads, not from the platform they teach.",
+          "source": "voxl_pitch.pdf p6"
+        },
+        {
+          "signal": "Monetising off-platform is difficult",
+          "detail": "The only creators who earn real money in UGC platforms do it off-platform (YouTube, Patreon, commissions). In-platform creator economics are broken across the industry.",
+          "source": "voxl_pitch.pdf p6"
+        }
+      ],
+
+      "players": [
+        {
+          "name": "Roblox DevEx",
+          "logo_color": "#FF4444",
+          "metrics": "~24.5K paid creators",
+          "positioning": "Only ~24.5K creators paid via DevEx out of 380M MAU. 0.1% creator density. 75% platform take. Creators need 50K+ Robux to cash out.",
+          "source": "voxl_pitch.pdf p6"
+        },
+        {
+          "name": "YouTube / Patreon",
+          "logo_color": "#FF0000",
+          "metrics": "Creator economy leaders",
+          "positioning": "Off-platform monetization. Creators teach Roblox/Minecraft on YouTube because the platforms themselves don't pay them enough.",
+          "source": "voxl_pitch.pdf p6"
+        },
+        {
+          "name": "NFT Marketplaces",
+          "logo_color": "#9B59B6",
+          "metrics": "~$25B peak (2021)",
+          "positioning": "Proved demand for creator royalties. Failed on execution — no utility, no platform, speculation-driven. Signal was real, implementation was wrong.",
+          "source": "voxl_pitch.pdf p4"
+        },
+        {
+          "name": "Unity Asset Store / Sketchfab",
+          "logo_color": "#999999",
+          "metrics": "Asset catalogs",
+          "positioning": "One-time sales. No derivative royalties. No composability. Assets are static files, not living objects.",
+          "source": "slide_10_differentiation_data.json"
+        }
+      ],
+
+      "voxl_advantage": "VOXL's royalty cascade (70% → 10% → 5% → 2.5%) means creators earn not just from direct sales but from every downstream remix. One popular asset can generate 14.7× its base earnings through compound derivatives. On-chain settlement makes royalties automatic and trustless.",
+      "source": "voxl_pitch.pdf p15-16, pathtovoxl.pdf p6"
+    },
+
+    {
+      "id": "modding_servers",
+      "label": "Modding & Server Culture",
+      "short_label": "Modding",
+      "color": "#FF6B35",
+      "icon": "wrench",
+      "position": "bottom-right",
+      "description": "The organic ecosystem of mods, custom servers, and community-run game variants. Already a multi-billion dollar shadow economy — entirely off-platform and unmonetized by the original platform.",
+
+      "market_size": {
+        "current": "$5B+",
+        "current_year": "2024",
+        "projected": "$10B+",
+        "projected_year": "2028",
+        "growth_rate": "~15% YoY",
+        "qualifier": "Estimated. Modding is largely a shadow economy — Hypixel's $3M/month and MinePlex's $1M/month are visible tips of the iceberg. Mod.io, CurseForge, Steam Workshop represent partial capture.",
+        "source": "voxl_pitch.pdf p4"
+      },
+
+      "key_signals": [
+        {
+          "signal": "Ecosystems within platforms spawn companies",
+          "detail": "Hypixel: $3M/month Minecraft server → raised $30M to build Hytale. MinePlex: $1M/month before shutdown. Modding communities are billion-dollar opportunities trapped inside someone else's platform.",
+          "source": "voxl_pitch.pdf p4"
+        },
+        {
+          "signal": "Gorilla Tag added scripting",
+          "detail": "Gorilla Tag added LUAU scripting — signaling that even VR-native games recognize the need for user extensibility. The modding thesis is expanding into VR.",
+          "source": "voxl_pitch.pdf p3"
+        },
+        {
+          "signal": "Platform clock speed matters",
+          "detail": "The platform that can ship new modes fastest wins. Roblox's creator density bottleneck means slow clock speed. VOXL targets 1 mode/month with a small team.",
+          "source": "voxl_pitch.pdf p6"
+        }
+      ],
+
+      "players": [
+        {
+          "name": "Hypixel / Hytale",
+          "logo_color": "#FFB300",
+          "metrics": "$3M/month → $30M raised",
+          "positioning": "Minecraft modding server that became a company. Proves modding communities can become platforms. Now building Hytale as the next Minecraft.",
+          "source": "voxl_pitch.pdf p4"
+        },
+        {
+          "name": "Steam Workshop",
+          "logo_color": "#1B2838",
+          "metrics": "Millions of mods",
+          "positioning": "Largest mod distribution platform. No creator royalties on derivatives. Mods are add-ons, not composable objects.",
+          "source": "general knowledge"
+        },
+        {
+          "name": "Mod.io / CurseForge",
+          "logo_color": "#44BB44",
+          "metrics": "Mod hosting platforms",
+          "positioning": "Cross-platform mod hosting. Distribution layer only — no in-game economy, no royalties, no composability.",
+          "source": "general knowledge"
+        },
+        {
+          "name": "Gorilla Tag",
+          "logo_color": "#2ECC71",
+          "metrics": "~1M DAU, added LUAU",
+          "positioning": "VR-native game adding scripting/modding. Validates that VR creators want extensibility. No asset economy.",
+          "source": "voxl_pitch.pdf p3"
+        }
+      ],
+
+      "voxl_advantage": "VOXL doesn't treat modding as an add-on — the entire platform IS the mod. Every asset is composable, every creation can be remixed, and every remix pays upstream. Modding culture becomes the core gameplay loop.",
+      "source": "Claude Roblox VS Voxl.pdf p1-2"
+    }
+  ],
+
+  "intersection_thesis": {
+    "headline": "VOXL Sits at the Intersection",
+    "description": "No existing platform occupies the center of all four markets. Roblox is UGC but no real creator economics. CS:GO has digital goods but no creation. YouTube has creator monetization but no platform. Hypixel has modding but it's trapped inside Minecraft. VOXL is purpose-built for the convergence.",
+    "key_insight": "These four markets are converging into one new category: platforms where creation, trading, earning, and playing are the same activity. VOXL is the first platform built for this convergence.",
+
+    "convergence_evidence": [
+      {
+        "signal": "Roblox adding economy features",
+        "detail": "Roblox launched Limiteds (tradeable items), proving UGC platforms need digital goods economies. But bolt-on economics can't match built-in.",
+        "source": "voxl_pitch.pdf p3"
+      },
+      {
+        "signal": "Fortnite adding UGC",
+        "detail": "UEFN now drives ~40% of Fortnite playtime. Shooter game becoming a creation platform — convergence is happening whether incumbents planned it or not.",
+        "source": "voxl_pitch.pdf p6"
+      },
+      {
+        "signal": "Gorilla Tag adding scripting",
+        "detail": "VR-native game adding modding tools. The VR category is converging toward creation + play in the same loop.",
+        "source": "voxl_pitch.pdf p3"
+      },
+      {
+        "signal": "NFT market proved royalty demand",
+        "detail": "Artists flocked to NFTs for royalty enforcement. The demand signal is real — it just needs a real platform, not JPEG speculation.",
+        "source": "voxl_pitch.pdf p4"
+      }
+    ],
+
+    "source": "voxl_pitch.pdf p3-6, Claude Roblox VS Voxl.pdf"
+  },
+
+  "market_sizing_summary": {
+    "headline": "Combined Addressable Market",
+    "segments": [
+      {
+        "segment": "UGC Worlds",
+        "tam": "$44B (2032)",
+        "sam": "$6B (current)",
+        "color": "#FFD700"
+      },
+      {
+        "segment": "Digital Goods (VR)",
+        "tam": "$1B+ (2028)",
+        "sam": "$400M (current)",
+        "color": "#4A90D9"
+      },
+      {
+        "segment": "Creator Economy",
+        "tam": "$480B (2028)",
+        "sam": "$250B (current)",
+        "color": "#00D4AA"
+      },
+      {
+        "segment": "Modding Economy",
+        "tam": "$10B+ (2028)",
+        "sam": "$5B+ (current)",
+        "color": "#FF6B35"
+      }
+    ],
+    "voxl_initial_wedge": {
+      "description": "VOXL's initial wedge is the VR cosmetic market (~$400M), targeting Quest users (10M MAU) with voxel-based cosmetics and game modes. Expand from there into cross-platform UGC.",
+      "initial_target": "$400M (VR cosmetics)",
+      "year_1_revenue_target": "$550K (Seed phase)",
+      "year_2_revenue_target": "$2.6M (Wedge phase)",
+      "year_3_revenue_target": "$5.4M (Expand phase)",
+      "source": "pathtovoxl.pdf p3-4, p6-7"
+    },
+    "source": "voxl_pitch.pdf p3-6, pathtovoxl.pdf p6-7"
+  },
+
+  "vr_market_context": {
+    "headline": "VR Is the Beachhead",
+    "description": "VR is where VOXL starts — not where it stays. The VR market is growing steadily, and the social VR segment is proving product-market fit for creation + play loops.",
+    "data_points": [
+      {
+        "metric": "Quest Total Units Sold",
+        "value": "~25M",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "metric": "Quest MAU",
+        "value": "~10M",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "metric": "Quest Installation Growth",
+        "value": "20%+ YoY",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "metric": "Reality Labs Revenue",
+        "value": "$470M (up 74% YoY)",
+        "source": "voxl_pitch.pdf p3"
+      },
+      {
+        "metric": "VR Cosmetic Market",
+        "value": "~$400M annually",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "metric": "Quest Cosmetic Share",
+        "value": "80% of VR cosmetics on Meta Quest",
+        "source": "pathtovoxl.pdf p6"
+      }
+    ],
+    "benchmarks": [
+      {
+        "game": "Gorilla Tag",
+        "dau": "~1M",
+        "note": "Inspired new genre. Added LUAU scripting. Proved VR-native social works.",
+        "source": "pathtovoxl.pdf p7"
+      },
+      {
+        "game": "Animal Combats",
+        "dau": "~500K",
+        "note": "Current-gen VR benchmark. Simple but sticky.",
+        "source": "pathtovoxl.pdf p7"
+      },
+      {
+        "game": "YEEPS",
+        "dau": "~300–500K",
+        "note": "VR social hangout. Validates social space demand.",
+        "source": "pathtovoxl.pdf p7"
+      }
+    ],
+    "source": "pathtovoxl.pdf p6-7"
+  },
+
+  "competitive_landscape_map": {
+    "description": "Player positioning across the 4 segments. Each player occupies 1-2 segments. Only VOXL occupies all 4.",
+    "players": [
+      {
+        "name": "Roblox",
+        "segments": ["ugc_worlds"],
+        "color": "#FF4444",
+        "size": "large",
+        "note": "UGC dominant but no real creator economics or modding culture. Passive play, not creation-as-gameplay."
+      },
+      {
+        "name": "Fortnite / UEFN",
+        "segments": ["ugc_worlds", "digital_goods"],
+        "color": "#FF6B35",
+        "size": "large",
+        "note": "Adding UGC fast. Strong digital goods (shop). But complex creation tools and no creator royalties on derivatives."
+      },
+      {
+        "name": "Minecraft",
+        "segments": ["ugc_worlds", "modding_servers"],
+        "color": "#7BC67E",
+        "size": "large",
+        "note": "Creation + modding. But no economy, aging platform, off-platform monetization."
+      },
+      {
+        "name": "Gorilla Tag",
+        "segments": ["digital_goods", "modding_servers"],
+        "color": "#2ECC71",
+        "size": "medium",
+        "note": "VR-native social. Added scripting. But no asset economy, no creator monetization."
+      },
+      {
+        "name": "Hytale",
+        "segments": ["ugc_worlds", "modding_servers"],
+        "color": "#5DA8DC",
+        "size": "medium",
+        "note": "Minecraft successor with in-platform UGC. Early. Validates the thesis."
+      },
+      {
+        "name": "CS:GO / Steam Market",
+        "segments": ["digital_goods"],
+        "color": "#999999",
+        "size": "medium",
+        "note": "$1B skin market. No creation, no creator royalties."
+      },
+      {
+        "name": "NFT Marketplaces",
+        "segments": ["creator_monetization", "digital_goods"],
+        "color": "#9B59B6",
+        "size": "medium",
+        "note": "Proved royalty demand. No platform, no utility, speculation-driven."
+      },
+      {
+        "name": "Unity Asset Store / Sketchfab",
+        "segments": ["creator_monetization"],
+        "color": "#AAAAAA",
+        "size": "small",
+        "note": "One-time sales. No derivatives. Catalogs, not platforms."
+      },
+      {
+        "name": "Hypixel / Hytale",
+        "segments": ["modding_servers"],
+        "color": "#FFB300",
+        "size": "medium",
+        "note": "Modding server → company. $3M/month. Proves modding can become a platform."
+      },
+      {
+        "name": "VOXL",
+        "segments": ["ugc_worlds", "digital_goods", "creator_monetization", "modding_servers"],
+        "color": "#FFD700",
+        "size": "center",
+        "note": "The only platform at the intersection of all four. Runtime creation + asset economy + derivative royalties + composable modding."
+      }
+    ]
+  },
+
+  "megatrends": {
+    "headline": "Five Megatrends Powering the Convergence",
+    "trends": [
+      {
+        "id": 1,
+        "trend": "UGC Is The Future",
+        "detail": "~$6B → ~$44B by 2032 (30% YoY). User-generated content is overtaking studio-made content. Every major gaming platform is racing to add UGC.",
+        "source": "voxl_pitch.pdf p5"
+      },
+      {
+        "id": 2,
+        "trend": "VR Is Growing Steadily",
+        "detail": "Quest MAU 10M, installations 20%+ YoY, Reality Labs $470M (+74% YoY). The next generation of gamers will start in VR, not on desktop.",
+        "source": "voxl_pitch.pdf p3, pathtovoxl.pdf p6"
+      },
+      {
+        "id": 3,
+        "trend": "Digital Economies Are Nation-States",
+        "detail": "Game economies function like real economies. Kids want Robux, not money. The metaverse isn't a place — it's the economic layer where digital goods have real value.",
+        "source": "voxl_pitch.pdf p4"
+      },
+      {
+        "id": 4,
+        "trend": "Cross-Platform Is The Future",
+        "detail": "The winning play is cross-platform: VR → Mobile → Web → Desktop. Content should flow between devices. Walled gardens are weakening.",
+        "source": "voxl_pitch.pdf p5"
+      },
+      {
+        "id": 5,
+        "trend": "AI Lowers Creation Barriers",
+        "detail": "AI tools (Boxy ML, generative asset creation) will dramatically lower the barrier to making game content. When everyone CAN create, the platform that makes creation fun wins.",
+        "source": "voxl_pitch.pdf p5"
+      }
+    ],
+    "source": "voxl_pitch.pdf p3-6"
+  },
+
+  "investor_notes": [
+    {
+      "id": 1,
+      "note": "The VR cosmetic market ($400M) is VOXL's initial wedge. It's specific, growing, and underserved by current VR games that have minimal economies.",
+      "category": "market_entry",
+      "source": "pathtovoxl.pdf p6"
+    },
+    {
+      "id": 2,
+      "note": "The creator density bottleneck (<1% across all platforms) means there's massive latent supply. If VOXL's runtime creation loop converts even 5% of players into creators, it unlocks a fundamentally different creator economics model.",
+      "category": "thesis",
+      "source": "voxl_pitch.pdf p6"
+    },
+    {
+      "id": 3,
+      "note": "Market convergence is not theoretical — Roblox adding Limiteds, Fortnite adding UEFN, Gorilla Tag adding scripting. Incumbents are converging toward VOXL's thesis from different starting points. But bolt-on convergence is structurally weaker than built-in.",
+      "category": "timing",
+      "source": "voxl_pitch.pdf p3-6"
+    },
+    {
+      "id": 4,
+      "note": "Risk: VR market is still early (~10M MAU). VOXL's cross-platform strategy (VR → Mobile → Web) hedges this, but the seed phase is VR-first. If Quest adoption stalls, the timeline extends.",
+      "category": "risk",
+      "source": "pathtovoxl.pdf p6"
+    },
+    {
+      "id": 5,
+      "note": "The modding economy is a shadow economy worth billions (Hypixel $3M/month, MinePlex $1M/month). VOXL formalizes modding into a first-class economic activity with royalty enforcement. This is a new revenue stream, not a competitive one.",
+      "category": "upside",
+      "source": "voxl_pitch.pdf p4"
+    },
+    {
+      "id": 6,
+      "note": "Tokyo as nexus: Japan is the world's third-largest gaming market, has deep VR culture, and is where voxel aesthetics (Minecraft, Dragon Quest Builders) have strong cultural resonance. VOXL's Japan presence is a distribution advantage.",
+      "category": "distribution",
+      "source": "voxl_pitch.pdf p5"
+    }
+  ],
+
+  "design_tokens": {
+    "bg_primary": "#0D0D0D",
+    "bg_card": "#1A1A2E",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#AAAAAA",
+    "segment_colors": {
+      "ugc_worlds": "#FFD700",
+      "digital_goods": "#4A90D9",
+      "creator_monetization": "#00D4AA",
+      "modding_servers": "#FF6B35"
+    },
+    "voxl_highlight": "#FFD700",
+    "font_mono": "'JetBrains Mono', 'Fira Code', monospace",
+    "border_radius": "8px"
+  },
+
+  "mode_behavior": {
+    "presenter": {
+      "venn_diagram": "Animated — circles draw in sequence, VOXL appears at center last",
+      "player_logos": "Visible in their segments",
+      "market_sizes": "Headline numbers only",
+      "megatrends": "Hidden",
+      "investor_notes": "Hidden",
+      "source_citations": "Hidden"
+    },
+    "investor": {
+      "venn_diagram": "Interactive — click any circle to expand segment detail",
+      "player_logos": "Click for detail card with metrics and positioning",
+      "market_sizes": "Full breakdown with growth rates and sources",
+      "megatrends": "Visible — expandable cards",
+      "investor_notes": "Visible — expandable",
+      "source_citations": "Visible on hover/click"
+    },
+    "builder": {
+      "venn_diagram": "Editable — drag to reposition, add/remove segments",
+      "player_logos": "Editable — add/remove/edit players",
+      "market_sizes": "Editable with input forms",
+      "megatrends": "Editable",
+      "investor_notes": "Editable",
+      "source_citations": "Editable"
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "slide": 4,
+  "title": "Creator Pain Points",
+  "purpose": "Make the investor FEEL the frustration of being a digital creator today. Three gut-punch pain cards + a simulation that makes the economics tangible.",
+
+  "pain_cards": [
+    {
+      "id": "create_once_earn_once",
+      "icon": "broken_coin",
+      "headline": "Create Once, Earn Once",
+      "description": "You spend hours building a 3D asset, a game map, a skin. You sell it once. When someone remixes it into a hit game, you earn exactly $0. Your labor never compounds — it evaporates the moment it leaves your hands.",
+      "proof_points": [
+        {
+          "stat": "Roblox Limiteds (2024): Big success for creators, but no remixing — just direct P2P resales.",
+          "source": "voxl_pitch.pdf p20",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Minecraft Marketplace: No re-sale royalties, no remixing.",
+          "source": "voxl_pitch.pdf p20",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "NFTs tried to solve this but failed — they were a signal that creators want ownership, not the solution itself.",
+          "source": "voxl_pitch.pdf p20",
+          "confidence": "HIGH"
+        }
+      ],
+      "emotional_hook": "Imagine writing a song that gets sampled in 100 hits — and never seeing a cent.",
+      "voxl_fix_preview": "On VOXL, long-tail remix royalties cascade: original creator gets 70%, first remixer 10%, second 5%, third 2.5%. Your asset earns forever."
+    },
+    {
+      "id": "remix_rights_chaos",
+      "icon": "tangled_chain",
+      "headline": "Remix = Zero Attribution, Zero Rights",
+      "description": "When someone remixes your work, there's no attribution chain, no rights tracking, no revenue share. The platform treats every derivative as a new original. Upstream creators are invisible.",
+      "proof_points": [
+        {
+          "stat": "Roblox has 3M+ creators but only ~24.5k earn through DevEx (<1%). The rest create for free.",
+          "source": "voxl_pitch.pdf p6",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Fortnite creator density = 0.08%. Only ~70k active creators out of ~80M MAU.",
+          "source": "voxl_pitch.pdf p6",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Monetising off-platform is difficult for creators, defaulting to YouTube ad-revenue, Patreon-esque shopping sites, and social media marketing (self-funded).",
+          "source": "voxl_pitch.pdf p4",
+          "confidence": "HIGH"
+        }
+      ],
+      "emotional_hook": "You built the most popular sword model on the platform. 10,000 games use it. You can't even prove you made it.",
+      "voxl_fix_preview": "On VOXL, every object is a blueprint with on-chain provenance. Every remix is tracked. Every use triggers a royalty."
+    },
+    {
+      "id": "value_leaks_everywhere",
+      "icon": "leaking_bucket",
+      "headline": "Value Leaks Off Platform",
+      "description": "Creation happens in Blender. Learning happens on YouTube. Selling happens on Gumroad. The platform captures the playtime but exports the creation economy to a dozen disconnected tools and marketplaces.",
+      "proof_points": [
+        {
+          "stat": "67% of Roblox map builders have a computer science background. The other 33% are fighting uphill.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "It takes hours to make anything good to post and play. Quality games are still hard to make; 3D modelling has to interface with programmed game logic.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "The size of the online tutorial corpus for a platform is proportional to the combination of player desire to create + inefficiency of provided creator tools — pointing to a larger, un-captured value.",
+          "source": "voxl_pitch.pdf p4",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Roblox's creation happens in Studio — a separate, offline, developer-facing environment. The creation and the play are totally separated. That's a fundamental architectural choice Roblox made. It cannot be undone without rebuilding everything.",
+          "source": "Claude Roblox VS Voxl.pdf p1",
+          "confidence": "HIGH"
+        }
+      ],
+      "emotional_hook": "The platform gets your players. YouTube gets your tutorials. Gumroad gets your asset sales. You get exhaustion.",
+      "voxl_fix_preview": "On VOXL, creation IS play. Build in-game in 5 minutes. Learn by building blueprints. Sell on the integrated marketplace. Everything stays on-platform."
+    }
+  ],
+
+  "earnings_simulation": {
+    "purpose": "Interactive widget that makes the broken economics visceral. User inputs remix count, sees the difference between today ($0) and VOXL (compounding royalties).",
+    "parameters": {
+      "asset_base_price": {
+        "default": 5.00,
+        "label": "Your asset price ($)",
+        "min": 0.50,
+        "max": 100.00,
+        "step": 0.50
+      },
+      "remix_count": {
+        "default": 50,
+        "label": "Times your asset was remixed",
+        "min": 1,
+        "max": 1000,
+        "step": 1
+      },
+      "avg_remix_sale_price": {
+        "default": 3.00,
+        "label": "Avg price of each remix ($)",
+        "min": 0.50,
+        "max": 50.00,
+        "step": 0.50
+      },
+      "second_gen_remixes_per_remix": {
+        "default": 3,
+        "label": "Avg 2nd-gen remixes per remix",
+        "min": 0,
+        "max": 20,
+        "step": 1
+      }
+    },
+    "calculation_today": {
+      "formula": "You sell your asset once. You earn $asset_base_price × 1 sale = $asset_base_price. Remixes earn you $0.",
+      "display": {
+        "your_earnings": "$asset_base_price (one-time)",
+        "remix_earnings": "$0.00",
+        "total": "$asset_base_price",
+        "label": "Today (Roblox / Fortnite / Minecraft)"
+      }
+    },
+    "calculation_voxl": {
+      "royalty_cascade": {
+        "original_creator_share_of_direct_sale": 0.70,
+        "original_creator_share_of_remix_sale": 0.10,
+        "original_creator_share_of_2nd_gen_remix": 0.05,
+        "original_creator_share_of_3rd_gen_remix": 0.025,
+        "source": "voxl_pitch.pdf p20 — P2P Sales remix royalties: 70% → 10% → 5% → 2.5%"
+      },
+      "formula": "direct_sale = $asset_base_price × 0.70 + (remix_count × avg_remix_sale_price × 0.10) + (remix_count × second_gen_remixes × avg_remix_sale_price × 0.05)",
+      "display": {
+        "direct_sale_earnings": "$asset_base_price × 0.70",
+        "first_gen_remix_royalties": "remix_count × avg_remix_sale_price × 0.10",
+        "second_gen_remix_royalties": "remix_count × second_gen × avg_remix_sale_price × 0.05",
+        "total": "sum of all",
+        "label": "On VOXL (with remix royalties)"
+      }
+    },
+    "example_output": {
+      "scenario": "Asset priced at $5, remixed 50 times, each remix sells for $3, each remix spawns 3 second-gen remixes",
+      "today": {
+        "direct_sale": "$5.00",
+        "remix_royalties": "$0.00",
+        "total": "$5.00"
+      },
+      "voxl": {
+        "direct_sale": "$3.50 (70% of $5)",
+        "first_gen_royalties": "$15.00 (50 remixes × $3 × 10%)",
+        "second_gen_royalties": "$22.50 (150 2nd-gen remixes × $3 × 5%)",
+        "total": "$41.00",
+        "multiplier": "8.2× more than today"
+      }
+    }
+  },
+
+  "leaky_bucket_chart": {
+    "purpose": "Visual showing where creator value goes today vs. on VOXL",
+    "today_flow": {
+      "total_value_created": "100%",
+      "leaks": [
+        {"destination": "Platform take rate", "percentage": 30, "color": "#FF3333"},
+        {"destination": "Payment processing", "percentage": 5, "color": "#FF6644"},
+        {"destination": "Off-platform tools (Blender, etc.)", "percentage": 15, "color": "#FF8855"},
+        {"destination": "Off-platform learning (YouTube)", "percentage": 10, "color": "#FFAA66"},
+        {"destination": "Off-platform selling (Gumroad, etc.)", "percentage": 10, "color": "#FFCC77"},
+        {"destination": "Unattributed remixes ($0 to creator)", "percentage": 25, "color": "#FFDD88"}
+      ],
+      "creator_keeps": {"percentage": 5, "color": "#444444", "note": "ASSUMPTION — illustrative, not a cited figure. The point is 'almost nothing.' Roblox DevEx gives ~25% to the <1% who qualify."}
+    },
+    "voxl_flow": {
+      "total_value_created": "100%",
+      "retained": [
+        {"destination": "Direct sale to creator", "percentage": 70, "color": "#00CC66"},
+        {"destination": "Remix royalties (1st gen)", "percentage": 10, "color": "#00AA55"},
+        {"destination": "Remix royalties (2nd gen)", "percentage": 5, "color": "#008844"},
+        {"destination": "Remix royalties (3rd gen)", "percentage": 2.5, "color": "#006633"}
+      ],
+      "platform_take": {"percentage": 12.5, "color": "#333333", "note": "Remaining goes to platform (30% of P2P transaction, net of creator royalties)"}
+    }
+  },
+
+  "market_context_for_investor_mode": {
+    "skins_economy_comps": [
+      {"platform": "Genshin Impact", "revenue": "Peak $1.9B per year", "source": "voxl_pitch.pdf p20"},
+      {"platform": "Counter-Strike", "revenue": "~$1B per year", "source": "voxl_pitch.pdf p20"},
+      {"platform": "VRChat", "revenue": "Huge skins market (no figure cited)", "source": "voxl_pitch.pdf p20"},
+      {"platform": "Roblox Limiteds", "revenue": "Big success for creators, no remixing just direct P2P resales", "source": "voxl_pitch.pdf p20"},
+      {"platform": "Minecraft (Hypixel server)", "revenue": "+$3M per month", "source": "voxl_pitch.pdf p20"},
+      {"platform": "Minecraft (MinePlex server)", "revenue": "+$1M per month (shut down)", "source": "voxl_pitch.pdf p20"},
+      {"platform": "ManaCube", "revenue": "Referenced in '+ more...' alongside Hypixel/MinePlex", "note": "Additional Minecraft server ecosystem; logo visible on p20 in the trends comparables section", "source": "voxl_pitch.pdf p20"}
+    ],
+    "key_insight": "From simple Gacha mechanics, platforms can make a killing. In social settings like VR chat, cosmetics are king. These ecosystems within a single platform can be profitable enough to spawn entire companies and games.",
+    "industry_trend": "Industry UGC giants like Minecraft and Roblox are experimenting with revenue-share with royalties, but it will take new tech for this to become norm. NFTs failed — we think they were a signal.",
+    "source": "voxl_pitch.pdf p20"
+  },
+
+  "voxl_revenue_model_context": {
+    "source": "voxl_pitch.pdf p17, p20",
+    "in_game_currency": "Bytes",
+    "three_revenue_streams": [
+      {
+        "stream": "Simple D2P (Premium Assets)",
+        "description": "Direct sales of official Voxl logic, Blueprints, cosmetics, and rare items",
+        "custom_items": "PFP Effects, Victory Emotes, Screen Animations, Faction Tags, Spawn Particles, Ringtones..."
+      },
+      {
+        "stream": "P2P Sales (Transaction Fees)",
+        "description": "30% transaction fee on all P2P sales. Long-tail remix royalties inspire players to create remixable kits collaboratively to increase chance of kickback.",
+        "royalty_cascade": "70% → 10% → 5% → 2.5%",
+        "key_insight": "Profit could lie 3+ remixes down the road, so creators focus on creating quality content that makes the platform stronger."
+      },
+      {
+        "stream": "World Publishing (Ecosystems)",
+        "description": "Atlas fees for players to host and manage their own persistent worlds. 25 Bytes/week.",
+        "examples": "E-tournaments and season events can all be wrapped up by a single faction with token gating."
+      }
+    ],
+    "revenue_milestones": [
+      {"stage": "Launch", "dau": "2K", "arpdau": "$0.05", "monthly_revenue": "$3K", "annual_revenue": "$36K", "mix": "100% D2P"},
+      {"stage": "Checkpoint", "dau": "70K", "arpdau": "$0.10", "monthly_revenue": "$210K", "annual_revenue": "$2.5M", "mix": "65% D2P + 35% P2P"},
+      {"stage": "Target", "dau": "500K", "arpdau": "$0.20", "monthly_revenue": "$3M", "annual_revenue": "$36M", "mix": "35% D2P + 45% P2P + 20% Ecosystem"}
+    ]
+  }
+}

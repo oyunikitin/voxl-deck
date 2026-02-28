@@ -1,0 +1,205 @@
+{
+  "slide": 3,
+  "title": "The Hook — Problem in One Sentence",
+  "purpose": "Emotional anchor of the entire deck. Must be visceral and simple. One sentence that makes the audience feel the problem before any solution is offered.",
+
+  "hook_candidates": {
+    "primary_hook": "Creators build the value. Platforms keep the revenue. Remixers get nothing.",
+    "alt_hook_from_deck": "It takes hours to make anything good to post and play.",
+    "alt_hook_thesis": "Creation Must Be Built In, Not Bolted On.",
+    "alt_hook_structural": "On every major platform, creation and play are completely separated — and that separation is the root of every problem.",
+    "alt_hook_emotional": "The door is open for a new solution.",
+    "recommended": "primary_hook",
+    "reasoning": "The primary hook distills the broken revenue chain into a visceral 3-beat sentence. It works for all 3 audiences: creators feel the injustice, investors see the market gap, builders see the opportunity."
+  },
+
+  "the_problem_today": {
+    "source_slide": "voxl_pitch.pdf slide 7 — 'The Bottleneck: UGC Game Makers'",
+    "headline": "The Bottleneck: UGC Game Makers",
+    "sub_headline": "game makers set ceiling <1%",
+    "closer": "it takes hours to make anything good to post and play. the door is open for a new solution",
+
+    "broken_chain_nodes": [
+      {
+        "node": "Creator",
+        "icon": "person_with_paintbrush",
+        "description": "An artist/builder creates an original voxel asset or 3D model",
+        "pain": "67% of Roblox map builders have a CS background. High barrier for everyone else.",
+        "source": "voxl_pitch.pdf p7"
+      },
+      {
+        "node": "Separate Tools",
+        "icon": "external_apps",
+        "description": "Creation happens in Roblox Studio, Blender, Fortnite Creative — all separate from the game",
+        "pain": "Creation is separate from play. Separate programs, heavy use of pre-fabs.",
+        "source": "voxl_pitch.pdf p7 + Claude Roblox VS Voxl.pdf p1"
+      },
+      {
+        "node": "Remixer",
+        "icon": "person_with_remix_arrows",
+        "description": "Another player uses/remixes the asset in their own game or world",
+        "pain": "The remixer gets all the downstream value. The original creator gets nothing from the remix.",
+        "source": "voxl_pitch.pdf p14-15 (implied)"
+      },
+      {
+        "node": "Platform & Game",
+        "icon": "money_bag",
+        "description": "The platform (Roblox/Fortnite) captures the engagement and revenue",
+        "pain": "Value leaks off platform to Art Station, Gumroad, Patreon + others. Platform keeps the economics.",
+        "source": "voxl_pitch.pdf p7"
+      },
+      {
+        "node": "Original Creator",
+        "icon": "person_with_red_x",
+        "description": "The upstream creator who started the chain",
+        "pain": "Gets $0 from remixes. No attribution. No royalty. No compounding value.",
+        "source": "voxl_pitch.pdf p7, p15 (Value Flows Upward is the FIX, implying today it flows DOWN/OUT)"
+      }
+    ],
+
+    "five_pain_points": [
+      {
+        "label": "Creation is separate from play",
+        "detail": "Separate programs, heavy use of pre-fabs",
+        "icon": "split_screen",
+        "source": "voxl_pitch.pdf p7"
+      },
+      {
+        "label": "Value leaks off platform",
+        "detail": "Art Station, Gumroad, Patreon + others",
+        "icon": "leak_bucket",
+        "source": "voxl_pitch.pdf p7"
+      },
+      {
+        "label": "Learning happens off platform",
+        "detail": "YouTube tutorial corpus/creator programs",
+        "icon": "youtube_icon",
+        "source": "voxl_pitch.pdf p7"
+      },
+      {
+        "label": "High barrier to entry",
+        "detail": "Brick wall for young players",
+        "icon": "brick_wall",
+        "source": "voxl_pitch.pdf p7"
+      },
+      {
+        "label": "AI agents skip the fun",
+        "detail": "Missing the joy in building",
+        "icon": "robot_vs_lego",
+        "source": "voxl_pitch.pdf p7"
+      }
+    ]
+  },
+
+  "the_fix_after_voxl": {
+    "source_slides": "voxl_pitch.pdf slides 8-9, 14-16",
+    "headline": "Creation Must Be Built In, Not Bolted On",
+    "solution_headline": "Digital Lego for Making Games in Real Time",
+
+    "fixed_chain_nodes": [
+      {
+        "node": "Creator",
+        "icon": "person_building",
+        "description": "Any player creates a voxel asset in-game in ~5 minutes using blueprints",
+        "gain": "Player → creator in minutes. No separate tools needed. Blueprints are stem cells for creativity.",
+        "source": "voxl_pitch.pdf p14"
+      },
+      {
+        "node": "Blueprint System",
+        "icon": "blueprint_doc",
+        "description": "Every creation becomes a blueprint — ownable, tradeable, remixable",
+        "gain": "Build Once, Quick Build Forever. Every object starts as a blueprint.",
+        "source": "voxl_pitch.pdf p13"
+      },
+      {
+        "node": "Remixer",
+        "icon": "person_with_remix_arrows_green",
+        "description": "Another player remixes the blueprint in their own way",
+        "gain": "Content compounds across the network. Remixing can occur at any stage, with any part, in any configuration.",
+        "source": "voxl_pitch.pdf p14"
+      },
+      {
+        "node": "Marketplace",
+        "icon": "store_with_money",
+        "description": "Social marketplace for sharing and discovery. Listing feels like posting on a feed.",
+        "gain": "The marketplace integrates knowledge with motivation to build and connect, supercharging content creation.",
+        "source": "voxl_pitch.pdf p15-16"
+      },
+      {
+        "node": "Original Creator",
+        "icon": "person_with_green_check_and_money",
+        "description": "Upstream creators earn royalties every time their asset is reused or remixed",
+        "gain": "Value Flows Upward. From individual parts → multi-world games. Players Monetise as Fast as They Can Build.",
+        "source": "voxl_pitch.pdf p15-16"
+      }
+    ],
+
+    "formula": "simple objects + simple rules + social marketplace = infinite games",
+    "source": "voxl_pitch.pdf p10"
+  },
+
+  "competitive_analysis_backing": {
+    "source": "Claude Roblox VS Voxl.pdf (3-page critical analysis)",
+    "key_insights": [
+      {
+        "insight": "The 'better tools for creators' argument is weak. YouTube wasn't better tools — it was elimination of a gatekeeping bottleneck.",
+        "source": "p1"
+      },
+      {
+        "insight": "Roblox's creation happens in Studio — a separate, offline, developer-facing environment. You build a game, publish it, then people play it. The creation and the play are totally separated. That's a fundamental architectural choice Roblox made. It cannot be undone without rebuilding everything.",
+        "source": "p1"
+      },
+      {
+        "insight": "The real differentiation isn't 'better tools.' It's runtime creation as a social experience itself. Building IS playing. The creation loop IS the retention loop.",
+        "source": "p1-2"
+      },
+      {
+        "insight": "The demand isn't for more games, it's for creative social play — a behavior that doesn't exist at scale anywhere today. Roblox can't serve it. Minecraft doesn't have the platform layer. Dreams failed (Sony killed it, too complex).",
+        "source": "p2-3"
+      },
+      {
+        "insight": "Roblox's aesthetic is incoherent — ultra-polished games next to MS Paint nightmares. This is a trust problem. Creates winner-take-all dynamics where small creators can never break through because discovery is broken. The voxel constraint means every creator starts from the same aesthetic foundation, lowering the trust barrier.",
+        "source": "p2"
+      },
+      {
+        "insight": "That's a new genre, not an iteration. Say it that way.",
+        "source": "p3"
+      }
+    ],
+    "roblox_revenue_data": {
+      "note": "ASSUMPTION — The competitive PDF does not cite specific Roblox revenue share numbers. The following are publicly known figures used as context.",
+      "roblox_creator_payout_rate": "~25% of revenue reaches creators via DevEx (source: Roblox public disclosures, not in PDF)",
+      "roblox_paid_devex_creators": "~24.5k out of 3M+ total creators (from voxl_pitch.pdf p6)",
+      "roblox_remix_royalties": "$0 — Roblox has no mechanism for upstream creators to earn from downstream remixes (ASSUMPTION — inferred from pitch positioning, not explicitly cited)",
+      "fortnite_uefn_creator_share": "~40% of Fortnite's net revenue shared with UEFN creators based on engagement (source: Epic public statements, not in PDF)",
+      "assumption_label": "These figures are industry-known but NOT directly cited in the VOXL documents. Label as 'Industry data' not 'From pitch deck.'"
+    }
+  },
+
+  "diagram_spec": {
+    "before_voxl": {
+      "title": "Today: The Broken Chain",
+      "flow": "Creator → [creates asset in external tool] → Remixer → [builds game] → Platform captures $$ → Original Creator gets $0",
+      "visual_cues": [
+        "First 3 nodes connected by solid arrows",
+        "Arrow from Platform back to Creator is BROKEN (red dashed line, red X)",
+        "Dollar signs flow TO platform node, away FROM creator",
+        "Creator node fades/dims at end",
+        "Red glow on the broken link"
+      ],
+      "annotation": "67% need CS background. Hours to make anything. Value leaks off-platform."
+    },
+    "after_voxl": {
+      "title": "VOXL: Value Flows Upward",
+      "flow": "Creator → [builds in-game, 5 min] → Blueprint → [remixed by anyone] → Marketplace → Revenue flows BACK to ALL upstream creators",
+      "visual_cues": [
+        "All nodes connected by solid green arrows",
+        "Revenue arrow flows BACKWARD through the chain (green, pulsing)",
+        "Every node glows green when revenue passes through",
+        "Creator node grows/brightens at end",
+        "Green check marks on every link"
+      ],
+      "annotation": "5 min to create. Blueprints compound. Every remix pays the original creator."
+    }
+  }
+}

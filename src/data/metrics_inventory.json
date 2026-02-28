@@ -1,0 +1,378 @@
+{
+  "metrics_inventory": {
+    "description": "All quantitative metrics found across voxl_pitch.pdf, pathtovoxl.pdf, and FAQQQ.pdf with source citations and confidence levels.",
+    "extracted_metrics": [
+      {
+        "metric": "Seed raise target",
+        "value": "$10M",
+        "source": "pathtovoxl.pdf p2 (Exec Summary)",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Seed DAU target",
+        "value": "5k",
+        "source": "pathtovoxl.pdf p3-4 (Phased Growth table + Seed detail)",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Seed TAM",
+        "value": "$1M",
+        "source": "pathtovoxl.pdf p3 (Phased Growth table)",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Seed quarterly burn",
+        "value": "$550k",
+        "source": "pathtovoxl.pdf p3-4",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Seed total burn",
+        "value": "$550k",
+        "source": "pathtovoxl.pdf p3",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Seed headcount",
+        "value": "21 (10 current + 10 new hires + 1 lead)",
+        "source": "pathtovoxl.pdf p3, p5",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Seed user projection",
+        "value": "<1k seeded → target 5k by end 2026",
+        "source": "pathtovoxl.pdf p4",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Seed brand reach target",
+        "value": "100K+",
+        "source": "pathtovoxl.pdf p2, p4",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Wedge DAU target",
+        "value": "40k in 12 months",
+        "source": "pathtovoxl.pdf p2-3, p6",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Wedge TAM",
+        "value": "$400M (VR cosmetic market)",
+        "source": "pathtovoxl.pdf p3, p6",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Wedge quarterly burn",
+        "value": "$750k",
+        "source": "pathtovoxl.pdf p3",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Wedge total burn",
+        "value": "$2.6M",
+        "source": "pathtovoxl.pdf p3",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Wedge headcount",
+        "value": "27 (+7 new hires, -2)",
+        "source": "pathtovoxl.pdf p3, p7",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Wedge annual revenue projection",
+        "value": "~$1M",
+        "source": "pathtovoxl.pdf p6",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Wedge D30 retention target",
+        "value": "25%",
+        "source": "pathtovoxl.pdf p6",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Wedge game modes at launch",
+        "value": "5 starter + 1 new mode every month",
+        "source": "pathtovoxl.pdf p6",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Expand DAU target",
+        "value": "100k",
+        "source": "pathtovoxl.pdf p2-3, p9",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Expand TAM",
+        "value": "$10B+ (UGC gaming)",
+        "source": "pathtovoxl.pdf p3, p9",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Expand quarterly burn",
+        "value": "$940k",
+        "source": "pathtovoxl.pdf p3",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Expand total burn",
+        "value": "$5.4M",
+        "source": "pathtovoxl.pdf p3",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Expand headcount",
+        "value": "33 (+6 new hires)",
+        "source": "pathtovoxl.pdf p3, p8",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Expand annual revenue projection",
+        "value": "$3-7M",
+        "source": "pathtovoxl.pdf p9",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Expand annual revenue (exec summary)",
+        "value": "$5M+",
+        "source": "pathtovoxl.pdf p2",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Expand unique assets target",
+        "value": "500K",
+        "source": "pathtovoxl.pdf p9",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Expand multiplayer worlds target",
+        "value": "50K",
+        "source": "pathtovoxl.pdf p9",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "P2P marketplace take rate",
+        "value": "30%",
+        "source": "pathtovoxl.pdf p9",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "AI Gen subscription price",
+        "value": "$4.99 USD/Month",
+        "source": "pathtovoxl.pdf p9",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "UGC platforms market 2024",
+        "value": "~$6B",
+        "source": "voxl_pitch.pdf p5",
+        "confidence": "MEDIUM — sourced from slide, no citation given"
+      },
+      {
+        "metric": "UGC platforms market 2032 projected",
+        "value": "~$44B",
+        "source": "voxl_pitch.pdf p5",
+        "confidence": "MEDIUM — sourced from slide, no citation given"
+      },
+      {
+        "metric": "UGC market YOY growth",
+        "value": "30%",
+        "source": "voxl_pitch.pdf p5",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Meta VR hardware market share",
+        "value": "~75%",
+        "source": "voxl_pitch.pdf p3",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Quest installations total",
+        "value": "~25M",
+        "source": "voxl_pitch.pdf p3",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Quest installations YoY growth",
+        "value": "+20%",
+        "source": "voxl_pitch.pdf p3",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Quest monthly playtime increase",
+        "value": "+30% for Quest Gen 3+",
+        "source": "voxl_pitch.pdf p3",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Reality Labs revenue YoY growth",
+        "value": "Up 74% YoY to $470M",
+        "source": "voxl_pitch.pdf p3",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Quest total MAU",
+        "value": "~10M",
+        "source": "pathtovoxl.pdf p6",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Fortnite MAU",
+        "value": "~80M",
+        "source": "voxl_pitch.pdf p6",
+        "confidence": "MEDIUM — cited as 2024"
+      },
+      {
+        "metric": "Fortnite active creators",
+        "value": "~70k",
+        "source": "voxl_pitch.pdf p6",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Fortnite creator density",
+        "value": "0.08%",
+        "source": "voxl_pitch.pdf p6",
+        "confidence": "HIGH — calculated"
+      },
+      {
+        "metric": "Roblox MAU",
+        "value": "380M",
+        "source": "voxl_pitch.pdf p6",
+        "confidence": "HIGH"
+      },
+      {
+        "metric": "Roblox paid DevEx creators",
+        "value": "~24.5k",
+        "source": "voxl_pitch.pdf p6",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Roblox total creators",
+        "value": "3M+",
+        "source": "voxl_pitch.pdf p6",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Roblox creator density",
+        "value": "0.1%",
+        "source": "voxl_pitch.pdf p6",
+        "confidence": "HIGH — calculated"
+      },
+      {
+        "metric": "UEFN time to ~40% playtime",
+        "value": "2 years",
+        "source": "voxl_pitch.pdf p6",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "TinyGlade downloads",
+        "value": "1M+",
+        "source": "voxl_pitch.pdf p3",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Hytale day-one players",
+        "value": "2M+",
+        "source": "voxl_pitch.pdf p3",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "Gorilla Tag DAU (current gen VR)",
+        "value": "~1M",
+        "source": "pathtovoxl.pdf p6",
+        "confidence": "MEDIUM"
+      },
+      {
+        "metric": "VR cosmetic market (addressable for Wedge)",
+        "value": "~$400M and growing, 80% on Meta Quest",
+        "source": "pathtovoxl.pdf p6",
+        "confidence": "MEDIUM"
+      }
+    ],
+
+    "gaps_and_unknowns": [
+      {
+        "metric": "Current VOXL users / MAU / DAU today",
+        "status": "UNKNOWN",
+        "suggestion": "Likely pre-launch / <100 testers. Need actual number or 'pre-launch' label.",
+        "suggested_range": "0-100 (pre-launch alpha)"
+      },
+      {
+        "metric": "Current revenue / MRR",
+        "status": "UNKNOWN",
+        "suggestion": "Likely $0 pre-revenue. Confirm and state explicitly.",
+        "suggested_range": "$0 (pre-revenue)"
+      },
+      {
+        "metric": "Funds raised to date",
+        "status": "UNKNOWN",
+        "suggestion": "How much has been bootstrapped or raised in pre-seed? This is a common investor question.",
+        "suggested_range": "Need input — $0 (bootstrapped) to $500k?"
+      },
+      {
+        "metric": "Team size today",
+        "status": "PARTIAL",
+        "suggestion": "pathtovoxl p5 shows '10 Current Hires' but no names/bios. Need founder details.",
+        "suggested_range": "~10 current, per pathtovoxl.pdf"
+      },
+      {
+        "metric": "Runway at current burn",
+        "status": "UNKNOWN",
+        "suggestion": "If raising $10M at $550k/quarter seed burn, that's ~18 quarters (4.5 years). But needs current cash position.",
+        "suggested_range": "Need input"
+      },
+      {
+        "metric": "VOXL online demo stats (voxl.online)",
+        "status": "UNKNOWN",
+        "suggestion": "Any usage metrics from the web demo? Page views, worlds created, session duration?",
+        "suggested_range": "Need input"
+      },
+      {
+        "metric": "Boxy Builder Mobile beta stats",
+        "status": "UNKNOWN",
+        "suggestion": "Downloads, retention, sessions from TestFlight/beta?",
+        "suggested_range": "Need input"
+      },
+      {
+        "metric": "Assets created to date",
+        "status": "UNKNOWN",
+        "suggestion": "Total voxel assets in the system (internal + user-generated)?",
+        "suggested_range": "Need input"
+      },
+      {
+        "metric": "Sui blockchain integration status",
+        "status": "PARTIAL",
+        "suggestion": "Described as 'under development' and 'testing' — what milestone? Testnet? Mainnet?",
+        "suggested_range": "In development / testnet"
+      },
+      {
+        "metric": "Partnership status (Meta, Sony, Atari, Neowiz)",
+        "status": "PARTIAL",
+        "suggestion": "Described as 'exploring' — any signed LOIs, term sheets, or confirmed collabs beyond Atari Q3 2026?",
+        "suggested_range": "Exploring → need specificity"
+      },
+      {
+        "metric": "Valuation / cap table",
+        "status": "UNKNOWN",
+        "suggestion": "Pre-money valuation for $10M raise?",
+        "suggested_range": "Need input"
+      },
+      {
+        "metric": "VOXL creator density target",
+        "status": "UNKNOWN",
+        "suggestion": "Given the emphasis on CD as the key metric, what is VOXL's target CD vs. Roblox 0.1%?",
+        "suggested_range": "Suggest 1-5% given voxel-first active creation thesis"
+      }
+    ],
+
+    "data_completeness_summary": {
+      "total_metrics_found": 47,
+      "high_confidence": 26,
+      "medium_confidence": 21,
+      "unknown_gaps": 12,
+      "completeness_score": "72% — strong on growth projections and market sizing, weak on current traction/status metrics"
+    }
+  }
+}

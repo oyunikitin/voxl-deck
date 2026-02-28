@@ -1,0 +1,138 @@
+@import './fonts.css';
+@import './tokens.css';
+@import './animations.css';
+
+/* ---- Reset ---- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- Typography base ---- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-pixel);
+  font-weight: normal;
+  line-height: 1.3;
+  letter-spacing: 0.03em;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.2rem; }
+
+p {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+small, .micro {
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+}
+
+/* ---- Links ---- */
+a {
+  color: var(--color-voxl-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---- Pixel rendering ---- */
+img[data-pixel],
+.pix-icon {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.pix-icon {
+  transition: transform var(--transition-fast);
+}
+
+.pix-icon:hover {
+  transform: scale(1.08);
+}
+
+.pix-icon:active {
+  transform: scale(0.92);
+}
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+/* ---- Selection ---- */
+::selection {
+  background: var(--color-voxl-blue);
+  color: white;
+}
+
+/* ---- Focus ---- */
+:focus-visible {
+  outline: 2px solid var(--color-voxl-blue);
+  outline-offset: 2px;
+}
+
+/* ---- Button reset ---- */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+/* ---- Utility ---- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

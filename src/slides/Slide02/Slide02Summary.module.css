@@ -1,0 +1,253 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+/* ---- Timer section ---- */
+.timerSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+}
+
+.timerRing {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+}
+
+.timerRingSvg {
+  width: 80px;
+  height: 80px;
+  transform: rotate(-90deg);
+}
+
+.timerTrack {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 4;
+}
+
+.timerProgress {
+  fill: none;
+  stroke: var(--color-voxl-blue);
+  stroke-width: 4;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.3s linear;
+}
+
+.timerLabel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  color: var(--text);
+}
+
+.timerLabelLarge {
+  composes: timerLabel;
+  font-size: 2.5rem;
+}
+
+.timerPrompt {
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.startBtn {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  padding: var(--space-xs) var(--space-md);
+  background: var(--color-voxl-blue);
+  color: #fff;
+  border-radius: var(--radius);
+  transition: background var(--transition-fast);
+}
+
+.startBtn:hover {
+  background: #006acc;
+}
+
+/* ---- Quadrant grid ---- */
+.quadrants {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: var(--space-lg);
+  flex: 1;
+}
+
+.quadrant {
+  transition: opacity var(--transition-base), box-shadow var(--transition-base);
+}
+
+.quadrantDimmed {
+  opacity: 0.65;
+}
+
+.quadrantActive {
+  box-shadow: 0 0 32px var(--color-voxl-blue);
+  border-color: var(--color-voxl-blue);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.quadrantHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.quadrantIcon {
+  font-size: 1.3rem;
+}
+
+.quadrantLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.quadrantOneLiner {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: var(--space-sm);
+}
+
+.bulletList {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.bulletItem {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  padding-left: var(--space-md);
+  position: relative;
+}
+
+.bulletItem::before {
+  content: '>';
+  position: absolute;
+  left: 0;
+  font-family: var(--font-pixel);
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+/* ---- Phase cards in STATUS quadrant ---- */
+.phases {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.phaseRow {
+  display: grid;
+  grid-template-columns: 80px repeat(5, 1fr);
+  gap: var(--space-sm);
+  align-items: center;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--surface-2);
+  border-radius: var(--radius);
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+}
+
+.phaseLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+}
+
+.phaseMetric {
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.phaseMetricHeader {
+  composes: phaseMetric;
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+/* ---- Raise badge ---- */
+.raiseBadge {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  background: var(--color-voxl-blue);
+  color: #fff;
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius);
+  margin-top: var(--space-sm);
+}
+
+/* ---- Floating background assets ---- */
+.floatingAssets {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.floatingAsset {
+  position: absolute;
+  opacity: 0.12;
+  animation: drift 12s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(15px, -10px); }
+}
+
+/* ---- Next button ---- */
+.nextBtn {
+  align-self: flex-end;
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--color-voxl-blue);
+  color: #fff;
+  border-radius: var(--radius);
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.nextBtn:hover {
+  background: #006acc;
+  transform: translateY(-1px);
+}
+
+.nextBtnPulse {
+  composes: nextBtn;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .quadrants {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .phaseRow {
+    grid-template-columns: 60px repeat(3, 1fr);
+  }
+}

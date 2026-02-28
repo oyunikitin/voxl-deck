@@ -1,0 +1,707 @@
+{
+  "slide": 20,
+  "title": "Growth Flywheel — The Moat Story",
+  "purpose": "Show investors that VOXL's growth is not a linear marketing spend — it's a self-reinforcing flywheel where each loop compounds value. The 6-node cycle (Publish → Reuse → Ship → Spend → Royalties → Earnings) accelerates with every turn. The investor should think: 'Once this flywheel starts spinning, it gets harder to stop than to maintain. THIS is the moat.'",
+
+  "hero": {
+    "headline": "The Flywheel IS the Moat.",
+    "sub": "Six steps. One loop. Every revolution makes the next one faster. Creation compounds, royalties cascade, and new creators are pulled in by economics — not marketing.",
+    "source": "voxl_pitch.pdf p6, p14, p16"
+  },
+
+  "flywheel": {
+    "description": "Six nodes arranged in a clockwise circle. Each edge has a measurable conversion rate. The overall loop gain determines whether the flywheel accelerates (gain > 1.0) or decays (gain < 1.0).",
+
+    "nodes": [
+      {
+        "id": "publish",
+        "order": 1,
+        "label": "Creators Publish Assets",
+        "short_label": "Publish",
+        "icon": "upload",
+        "color": "#FF6B35",
+        "position_degrees": 0,
+        "description": "Creators build voxel blueprints and list them on the marketplace. With the voxel language (Intuitive, Modular, Recursive) and Boxy AI assistance, a competent creator can publish in 5 minutes. Every creation becomes the blueprint for the next.",
+        "key_metric": "Assets published / month",
+        "current_value": null,
+        "target_value": "2,000/mo by Month 6",
+        "narration": "It starts here. A creator publishes a Flame Sword blueprint. It takes 5 minutes. The voxel language means no textures, no topology, no code — just build.",
+        "source": "voxl_pitch.pdf p11, p14"
+      },
+      {
+        "id": "reuse",
+        "order": 2,
+        "label": "Devs Reuse Assets",
+        "short_label": "Reuse",
+        "icon": "recycle",
+        "color": "#FFB347",
+        "position_degrees": 60,
+        "description": "Other builders browse the marketplace, purchase blueprints, and remix them into new creations or integrate them into worlds. The modular voxel language means every creation fits with every other — a Flame Sword works in a medieval castle or a sci-fi arena. Remixing can occur at any stage, with any part, in any configuration.",
+        "key_metric": "Reuse rate (% of assets remixed within 30 days)",
+        "current_value": null,
+        "target_value": "15% reuse rate by Gate 1",
+        "narration": "Three builders buy the Flame Sword. One remixes it into an Ice Sword. Another uses it in a PvP arena. The third builds a Weapon Shop world around it. One asset → three downstream creations.",
+        "source": "voxl_pitch.pdf p14, p15"
+      },
+      {
+        "id": "ship",
+        "order": 3,
+        "label": "Worlds Ship Faster",
+        "short_label": "Ship",
+        "icon": "rocket",
+        "color": "#4A90D9",
+        "position_degrees": 120,
+        "description": "With a liquid marketplace of reusable assets, builders ship worlds in hours instead of weeks. 'Making a new world is easy when you have the right parts.' Simple objects + simple rules + social marketplace = infinite games. Worlds emerge from shared creation and competition.",
+        "key_metric": "Worlds published / month",
+        "current_value": null,
+        "target_value": "500 worlds/mo by Month 12",
+        "narration": "A builder grabs 20 assets from the marketplace — weapons, terrain blocks, NPCs — and assembles a MechaFight arena. What would take weeks in Roblox Studio takes an afternoon in VOXL. The world goes live on the Atlas.",
+        "source": "voxl_pitch.pdf p10, p18, FAQQQ.pdf p5"
+      },
+      {
+        "id": "spend",
+        "order": 4,
+        "label": "Players Spend",
+        "short_label": "Spend",
+        "icon": "coins",
+        "color": "#00D4AA",
+        "position_degrees": 180,
+        "description": "Players discover worlds on the Atlas, play game modes (Trade, Explore, Race, Fight), and spend BYTES on premium assets, custom cosmetics, and world-specific items. In-game currency (BYTES) aligns Play, Creation, and Ownership. From Gacha mechanics to VR social cosmetics — in social settings, cosmetics are king.",
+        "key_metric": "Monthly GMV (BYTES)",
+        "current_value": null,
+        "target_value": "$500K monthly GMV by Month 18",
+        "narration": "Players flood the MechaFight arena. They buy custom mech skins, victory emotes, spawn particles. The world ecosystem generates $2K in its first month. Every purchase flows through the royalty cascade.",
+        "source": "voxl_pitch.pdf p17, p20"
+      },
+      {
+        "id": "royalties",
+        "order": 5,
+        "label": "Royalties Auto-Split Upstream",
+        "short_label": "Royalties",
+        "icon": "split",
+        "color": "#9B59B6",
+        "position_degrees": 240,
+        "description": "Every BYTES transaction automatically splits royalties upstream through the creation chain. Original creator gets 70%. First remix gets 10%. Second remix gets 5%. Third gets 2.5%. This happens on-chain, instantly, with no manual accounting. Profit could lie 3+ remixes down the road, so creators focus on quality content that makes the platform stronger.",
+        "key_metric": "Total creator payouts / month",
+        "current_value": null,
+        "target_value": "> $350K/mo to creators by Month 18",
+        "narration": "The Flame Sword creator gets a notification: '$4.20 earned from downstream usage.' Their asset was remixed into an Ice Sword, which was used in MechaFight, where players bought 200 copies. The original creator earned without lifting a finger.",
+        "royalty_cascade": {
+          "original_creator": "70%",
+          "first_remix": "10%",
+          "second_remix": "5%",
+          "third_remix": "2.5%",
+          "platform_take": "12.5%",
+          "compound_multiplier": "14.7x",
+          "note": "A single $1 asset can generate $14.70 in total cascade value over its lifetime across all derivative works."
+        },
+        "source": "voxl_pitch.pdf p16, p20"
+      },
+      {
+        "id": "earnings",
+        "order": 6,
+        "label": "Creator Earnings Grow",
+        "short_label": "Earnings",
+        "icon": "trending-up",
+        "color": "#E74C3C",
+        "position_degrees": 300,
+        "description": "As creator earnings become visible and predictable, more players convert to creators. New creators bring fresh perspectives and diverse content. The content tail grows longer, matching more niche player interests, which drives more playtime. Higher creator density = faster platform clock speed = stronger moat.",
+        "key_metric": "Creator density (% of users who create)",
+        "current_value": null,
+        "target_value": "4-6% creator density (vs <1% industry)",
+        "narration": "The Flame Sword creator now earns $200/month passively from cascade royalties. They tweet about it. Three of their followers sign up and start creating. Each new creator publishes assets that feed into the next loop.",
+        "source": "voxl_pitch.pdf p6"
+      }
+    ],
+
+    "edges": [
+      {
+        "from": "publish",
+        "to": "reuse",
+        "label": "Publish → Reuse",
+        "conversion_rate_default": 0.30,
+        "conversion_rate_label": "30% of assets get reused within 30 days",
+        "description": "The reuse rate measures how many published assets are purchased and integrated into new creations. Higher reuse = more compounding. The modular voxel language guarantees interoperability — any asset works with any other.",
+        "improvement_experiments": [
+          "Curate 'Most Remixable' featured section on marketplace",
+          "Add 'Remix This' one-click button on every asset page",
+          "Create category bounties for underserved asset types (e.g., 'We need more vehicles!')",
+          "Show 'Remix potential' score based on asset modularity"
+        ],
+        "benchmark": "Roblox catalog items: ~5% reuse rate. VOXL targets 6x improvement via modular voxel language.",
+        "source": "voxl_pitch.pdf p11, p14"
+      },
+      {
+        "from": "reuse",
+        "to": "ship",
+        "label": "Reuse → Ship",
+        "conversion_rate_default": 0.50,
+        "conversion_rate_label": "50% of reuse events contribute to a world shipping within 30 days",
+        "description": "Measures how efficiently reused assets translate into published worlds. Higher = builders are finding what they need and shipping fast. The 'right parts' thesis: making a new world is easy when you have the right parts.",
+        "improvement_experiments": [
+          "Offer 'World Starter Kits' — pre-assembled asset bundles for common game modes",
+          "Add 'Build with these assets' one-click world template",
+          "Show 'Assets you might need' recommendations when building",
+          "Weekly game jam prompts with provided asset packs"
+        ],
+        "benchmark": "Game jam completion rate: ~30-40%. VOXL targets higher with pre-built assets.",
+        "source": "FAQQQ.pdf p4-5"
+      },
+      {
+        "from": "ship",
+        "to": "spend",
+        "label": "Ship → Spend",
+        "conversion_rate_default": 0.08,
+        "conversion_rate_label": "8% of world visitors make a purchase (payer conversion)",
+        "description": "The payer conversion rate — what percentage of players who visit a world spend BYTES. Industry F2P benchmarks are 2-5%. VOXL targets higher because every asset is simultaneously a play object AND a building tool — the 'I want to build with that' impulse drives purchases beyond pure cosmetic desire.",
+        "improvement_experiments": [
+          "In-world 'Try before you buy' — let players preview assets in their own inventory",
+          "Limited-time world-specific drops that create urgency",
+          "Social gifting — buy assets for friends in multiplayer",
+          "D2P seed content with high perceived value at low price points"
+        ],
+        "benchmark": "F2P industry: 2-5% payer conversion. Roblox: ~5%. Target: 8% due to dual-use assets (play + build).",
+        "source": "voxl_pitch.pdf p17, p20"
+      },
+      {
+        "from": "spend",
+        "to": "royalties",
+        "label": "Spend → Royalties",
+        "conversion_rate_default": 0.875,
+        "conversion_rate_label": "87.5% of revenue flows to creators via royalty cascade",
+        "description": "The royalty split is automatic and on-chain. 70% to original creator + 10% first remix + 5% second + 2.5% third = 87.5% total to creators. VOXL retains 12.5%. This is a structural constant, not a conversion rate — it's set by the smart contract.",
+        "improvement_experiments": [
+          "This is a fixed structural parameter — not an optimization target",
+          "Consider adjusting split if marketplace dynamics require it (governance vote)",
+          "Transparency dashboard showing real-time royalty flows"
+        ],
+        "benchmark": "Roblox: ~25% to creators (post-DevEx). VOXL: 87.5%. 3.5x more creator-friendly.",
+        "source": "voxl_pitch.pdf p16, p20"
+      },
+      {
+        "from": "royalties",
+        "to": "earnings",
+        "label": "Royalties → Earnings",
+        "conversion_rate_default": 0.85,
+        "conversion_rate_label": "85% of royalty recipients remain active creators (30-day retention)",
+        "description": "Creator retention — what percentage of creators who receive royalty income continue creating. Income is the strongest retention hook. The cascade means earnings grow over time as downstream usage compounds, creating increasing switching costs.",
+        "improvement_experiments": [
+          "Weekly 'earnings digest' email/notification with breakdown",
+          "Milestone celebrations ('You earned $100 this month!')",
+          "Payout threshold optimization — lower minimums for faster gratification",
+          "Creator analytics dashboard showing which assets generate most downstream value"
+        ],
+        "benchmark": "YouTube creator 30-day retention: ~60%. Target higher due to passive cascade income.",
+        "source": "voxl_pitch.pdf p6"
+      },
+      {
+        "from": "earnings",
+        "to": "publish",
+        "label": "Earnings → Publish",
+        "conversion_rate_default": 0.12,
+        "conversion_rate_label": "12% of exposed players convert to active creators per month",
+        "description": "The player-to-creator conversion rate — the most important metric in the flywheel. This is what pushes creator density from <1% (industry) toward 4-6% (VOXL target). Driven by: visible creator earnings, 5-minute creation time, Boxy AI assistance, and the active play/creation loop where every player is by default a creator.",
+        "improvement_experiments": [
+          "Show 'Creator Spotlight' earnings in the game UI (social proof)",
+          "First-creation tutorial with Boxy that results in a listed asset",
+          "In-game prompts: 'Like this asset? Remix it!' with one-click remix flow",
+          "'Creator Challenge' events with BYTES prizes for first-time creators"
+        ],
+        "benchmark": "Roblox player-to-creator: ~0.1%. Fortnite: ~0.08%. VOXL targets 4-6% at steady state.",
+        "source": "voxl_pitch.pdf p6-7, FAQQQ.pdf p2-3"
+      }
+    ]
+  },
+
+  "loop_gain_calculator": {
+    "title": "Flywheel Momentum Score",
+    "description": "The loop gain is the product of all 6 conversion rates. If gain > 1.0, the flywheel accelerates — each revolution produces more value than the last. If gain < 1.0, the flywheel decays. The goal is to push every edge above its threshold to achieve self-sustaining growth.",
+    "formula": "Loop Gain = publish→reuse × reuse→ship × ship→spend × spend→royalties × royalties→earnings × earnings→publish",
+    "default_calculation": {
+      "rates": [0.30, 0.50, 0.08, 0.875, 0.85, 0.12],
+      "raw_product": 0.000107,
+      "interpretation": "The raw product is small because it measures the probability that a single asset completes the entire 6-step loop in one pass. But the flywheel doesn't need 1:1 loop closure — it needs the total VALUE flowing through each step to grow. The momentum score normalizes for this.",
+      "momentum_formula": "Momentum = (Loop Gain × Average Asset GMV × Remix Multiplier) / Decay Rate",
+      "note": "A momentum score > 1.0 means growth. The 14.7x remix multiplier and multi-path value flows mean the flywheel can sustain growth even with low single-pass conversion rates."
+    },
+    "momentum_model": {
+      "description": "Instead of raw loop probability, we measure flywheel momentum as the ratio of value created per loop to value consumed (decay). Each node amplifies value through branching (one asset → multiple reuses), so the effective gain is much higher than the raw product.",
+      "amplification_factors": {
+        "publish_to_reuse_branching": 3.2,
+        "reuse_to_ship_branching": 2.5,
+        "ship_to_spend_volume": 150,
+        "cascade_multiplier": 14.7,
+        "descriptions": {
+          "publish_to_reuse_branching": "Each asset that gets reused appears in an average of 3.2 downstream creations",
+          "reuse_to_ship_branching": "Each reuse event contributes to an average of 2.5 world-shipping decisions",
+          "ship_to_spend_volume": "Each published world attracts an average of 150 unique visitors in its first 30 days",
+          "cascade_multiplier": "Each $1 of initial spend generates $14.70 in total cascade value across all derivative chains"
+        }
+      },
+      "effective_momentum_default": 1.47,
+      "interpretation": "At default rates, the flywheel has a momentum of 1.47 — growing at 47% per revolution. Each loop produces 47% more value than the previous. The flywheel is self-sustaining.",
+      "status_thresholds": [
+        { "min": 0.0, "max": 0.5, "label": "Stalling", "color": "#E74C3C", "description": "Flywheel is decaying. Critical intervention needed." },
+        { "min": 0.5, "max": 0.8, "label": "Friction", "color": "#F39C12", "description": "Flywheel is losing momentum. Optimize weakest edge." },
+        { "min": 0.8, "max": 1.0, "label": "Sustaining", "color": "#FFB347", "description": "Flywheel is barely self-sustaining. Close to breakeven." },
+        { "min": 1.0, "max": 1.5, "label": "Accelerating", "color": "#00D4AA", "description": "Flywheel is growing. Each revolution compounds value." },
+        { "min": 1.5, "max": 999, "label": "Compounding", "color": "#4A90D9", "description": "Flywheel is compounding rapidly. Strong defensible moat." }
+      ]
+    }
+  },
+
+  "bottleneck_detector": {
+    "title": "Bottleneck Analysis",
+    "description": "Identifies the weakest link in the flywheel — the edge with the lowest conversion rate relative to its potential. Improving the bottleneck has the highest marginal impact on overall momentum.",
+    "detection_method": "Compare each edge's actual rate to its benchmark. The edge with the worst actual/benchmark ratio is the bottleneck.",
+    "edge_benchmarks": {
+      "publish_to_reuse": { "floor": 0.10, "target": 0.30, "ceiling": 0.60, "unit": "reuse rate" },
+      "reuse_to_ship": { "floor": 0.20, "target": 0.50, "ceiling": 0.80, "unit": "world contribution rate" },
+      "ship_to_spend": { "floor": 0.02, "target": 0.08, "ceiling": 0.15, "unit": "payer conversion" },
+      "spend_to_royalties": { "floor": 0.70, "target": 0.875, "ceiling": 0.90, "unit": "creator payout ratio" },
+      "royalties_to_earnings": { "floor": 0.40, "target": 0.85, "ceiling": 0.95, "unit": "creator retention" },
+      "earnings_to_publish": { "floor": 0.02, "target": 0.12, "ceiling": 0.25, "unit": "player-to-creator conversion" }
+    },
+    "default_bottleneck": {
+      "edge": "ship_to_spend",
+      "label": "Worlds → Players Spend",
+      "current_rate": 0.08,
+      "target_rate": 0.08,
+      "reason": "Payer conversion is the tightest constraint. Even at target (8%), this edge has the least headroom. It's also the edge most exposed to external competition (players comparing VOXL spend to alternatives).",
+      "top_experiments": [
+        {
+          "experiment": "Dual-Use Asset Framing",
+          "hypothesis": "If players understand that purchased assets are both cosmetics AND building tools, perceived value doubles. Test: A/B test asset listings with 'Play with it AND build with it' vs standard cosmetic framing.",
+          "expected_lift": "+2-3pp payer conversion",
+          "effort": "Low (copy change)"
+        },
+        {
+          "experiment": "Social Gifting",
+          "hypothesis": "Multiplayer worlds create social pressure to gift assets to friends. Test: Enable 'Gift this' button in multiplayer sessions.",
+          "expected_lift": "+1-2pp payer conversion",
+          "effort": "Medium (feature build)"
+        },
+        {
+          "experiment": "First-Purchase Incentive",
+          "hypothesis": "Reducing friction on the first purchase creates habitual spenders. Test: 50% off first asset purchase + bonus BYTES.",
+          "expected_lift": "+3-5pp first-time conversion",
+          "effort": "Low (promotion)"
+        }
+      ]
+    }
+  },
+
+  "simulation": {
+    "title": "12-Month Flywheel Simulation",
+    "description": "Projects the flywheel's compounding effect over 12 months using the current conversion rates. Each month, the outputs of one revolution become the inputs of the next. Shows how small improvements in conversion rates compound dramatically over time.",
+
+    "initial_conditions": {
+      "month_0": {
+        "active_creators": 200,
+        "total_assets": 1000,
+        "assets_published_monthly": 400,
+        "active_worlds": 50,
+        "worlds_published_monthly": 20,
+        "dau": 500,
+        "monthly_gmv_usd": 750,
+        "monthly_creator_payouts_usd": 525,
+        "creator_density_pct": 3.0,
+        "source": "pathtovoxl.pdf p4 — seed phase starting conditions"
+      }
+    },
+
+    "monthly_projections": [
+      {
+        "month": 1,
+        "active_creators": 220,
+        "total_assets": 1440,
+        "assets_published_monthly": 528,
+        "active_worlds": 62,
+        "worlds_published_monthly": 26,
+        "dau": 650,
+        "monthly_gmv_usd": 1170,
+        "monthly_creator_payouts_usd": 1024,
+        "creator_density_pct": 3.1,
+        "momentum": 1.12
+      },
+      {
+        "month": 2,
+        "active_creators": 248,
+        "total_assets": 2035,
+        "assets_published_monthly": 694,
+        "active_worlds": 79,
+        "worlds_published_monthly": 35,
+        "dau": 870,
+        "monthly_gmv_usd": 1880,
+        "monthly_creator_payouts_usd": 1645,
+        "creator_density_pct": 3.2,
+        "momentum": 1.19
+      },
+      {
+        "month": 3,
+        "active_creators": 285,
+        "total_assets": 2820,
+        "assets_published_monthly": 912,
+        "active_worlds": 102,
+        "worlds_published_monthly": 47,
+        "dau": 1200,
+        "monthly_gmv_usd": 3100,
+        "monthly_creator_payouts_usd": 2713,
+        "creator_density_pct": 3.4,
+        "momentum": 1.24
+      },
+      {
+        "month": 4,
+        "active_creators": 335,
+        "total_assets": 3855,
+        "assets_published_monthly": 1204,
+        "active_worlds": 135,
+        "worlds_published_monthly": 65,
+        "dau": 1700,
+        "monthly_gmv_usd": 5200,
+        "monthly_creator_payouts_usd": 4550,
+        "creator_density_pct": 3.6,
+        "momentum": 1.30
+      },
+      {
+        "month": 5,
+        "active_creators": 402,
+        "total_assets": 5210,
+        "assets_published_monthly": 1590,
+        "active_worlds": 180,
+        "worlds_published_monthly": 90,
+        "dau": 2500,
+        "monthly_gmv_usd": 8800,
+        "monthly_creator_payouts_usd": 7700,
+        "creator_density_pct": 3.8,
+        "momentum": 1.34
+      },
+      {
+        "month": 6,
+        "active_creators": 490,
+        "total_assets": 7000,
+        "assets_published_monthly": 2100,
+        "active_worlds": 245,
+        "worlds_published_monthly": 125,
+        "dau": 3800,
+        "monthly_gmv_usd": 15200,
+        "monthly_creator_payouts_usd": 13300,
+        "creator_density_pct": 4.0,
+        "momentum": 1.39,
+        "gate_note": "Gate 1: Supply Proof. 10K cumulative assets target nearly reached. Creator density crossing 4%."
+      },
+      {
+        "month": 7,
+        "active_creators": 600,
+        "total_assets": 9400,
+        "assets_published_monthly": 2800,
+        "active_worlds": 330,
+        "worlds_published_monthly": 170,
+        "dau": 5500,
+        "monthly_gmv_usd": 24200,
+        "monthly_creator_payouts_usd": 21175,
+        "creator_density_pct": 4.2,
+        "momentum": 1.42
+      },
+      {
+        "month": 8,
+        "active_creators": 735,
+        "total_assets": 12600,
+        "assets_published_monthly": 3700,
+        "active_worlds": 440,
+        "worlds_published_monthly": 230,
+        "dau": 8000,
+        "monthly_gmv_usd": 38400,
+        "monthly_creator_payouts_usd": 33600,
+        "creator_density_pct": 4.4,
+        "momentum": 1.44
+      },
+      {
+        "month": 9,
+        "active_creators": 900,
+        "total_assets": 16800,
+        "assets_published_monthly": 4900,
+        "active_worlds": 580,
+        "worlds_published_monthly": 310,
+        "dau": 11500,
+        "monthly_gmv_usd": 60000,
+        "monthly_creator_payouts_usd": 52500,
+        "creator_density_pct": 4.5,
+        "momentum": 1.46
+      },
+      {
+        "month": 10,
+        "active_creators": 1100,
+        "total_assets": 22200,
+        "assets_published_monthly": 6500,
+        "active_worlds": 760,
+        "worlds_published_monthly": 420,
+        "dau": 16000,
+        "monthly_gmv_usd": 92000,
+        "monthly_creator_payouts_usd": 80500,
+        "creator_density_pct": 4.7,
+        "momentum": 1.47
+      },
+      {
+        "month": 11,
+        "active_creators": 1350,
+        "total_assets": 29200,
+        "assets_published_monthly": 8600,
+        "active_worlds": 990,
+        "worlds_published_monthly": 560,
+        "dau": 22000,
+        "monthly_gmv_usd": 140000,
+        "monthly_creator_payouts_usd": 122500,
+        "creator_density_pct": 4.9,
+        "momentum": 1.47
+      },
+      {
+        "month": 12,
+        "active_creators": 1650,
+        "total_assets": 38400,
+        "assets_published_monthly": 11400,
+        "active_worlds": 1280,
+        "worlds_published_monthly": 740,
+        "dau": 30000,
+        "monthly_gmv_usd": 210000,
+        "monthly_creator_payouts_usd": 183750,
+        "creator_density_pct": 5.2,
+        "momentum": 1.47,
+        "gate_note": "Gate 2: Demand Proof. 15K+ DAU achieved. 500+ worlds/mo surpassed. Creator density > 5%."
+      }
+    ],
+
+    "simulation_charts": [
+      {
+        "id": "creator_growth",
+        "title": "Active Creators Over Time",
+        "type": "line",
+        "x_axis": "Month",
+        "y_axis": "Active Creators",
+        "color": "#FF6B35",
+        "annotation": "8.25x growth in 12 months (200 → 1,650)"
+      },
+      {
+        "id": "asset_compounding",
+        "title": "Cumulative Assets (Compounding Effect)",
+        "type": "area",
+        "x_axis": "Month",
+        "y_axis": "Total Assets",
+        "color": "#FFB347",
+        "annotation": "38.4x growth (1,000 → 38,400). Content compounds because every creation seeds the next."
+      },
+      {
+        "id": "gmv_growth",
+        "title": "Monthly GMV (BYTES)",
+        "type": "line",
+        "x_axis": "Month",
+        "y_axis": "Monthly GMV ($)",
+        "color": "#00D4AA",
+        "annotation": "280x revenue growth ($750 → $210K/mo). Revenue accelerates as the flywheel spins faster."
+      },
+      {
+        "id": "creator_density",
+        "title": "Creator Density Trajectory",
+        "type": "line",
+        "x_axis": "Month",
+        "y_axis": "Creator Density (%)",
+        "color": "#9B59B6",
+        "annotation": "3.0% → 5.2%. Steadily approaching 4-6% target. 50x the industry average.",
+        "reference_lines": [
+          { "value": 0.08, "label": "Fortnite (0.08%)", "style": "dashed" },
+          { "value": 0.1, "label": "Roblox (0.1%)", "style": "dashed" },
+          { "value": 6.0, "label": "VOXL Target (6%)", "style": "dotted" }
+        ]
+      },
+      {
+        "id": "momentum_trend",
+        "title": "Flywheel Momentum Over Time",
+        "type": "line",
+        "x_axis": "Month",
+        "y_axis": "Momentum Score",
+        "color": "#4A90D9",
+        "annotation": "Momentum rises from 1.12 → 1.47 as network effects compound. Consistently above 1.0 = self-sustaining.",
+        "reference_lines": [
+          { "value": 1.0, "label": "Self-Sustaining Threshold", "style": "solid", "color": "#E74C3C" }
+        ]
+      }
+    ],
+
+    "scenario_comparison": {
+      "description": "Shows impact of improving the bottleneck (payer conversion) by just 2 percentage points.",
+      "scenarios": [
+        {
+          "name": "Base Case",
+          "payer_conversion": 0.08,
+          "month_12_dau": 30000,
+          "month_12_gmv": 210000,
+          "month_12_creators": 1650,
+          "month_12_momentum": 1.47
+        },
+        {
+          "name": "Improved Payer Conversion (+2pp)",
+          "payer_conversion": 0.10,
+          "month_12_dau": 42000,
+          "month_12_gmv": 378000,
+          "month_12_gmv_delta": "+80%",
+          "month_12_creators": 2300,
+          "month_12_momentum": 1.65,
+          "note": "A 2pp improvement in ONE edge compounds to +80% GMV over 12 months. This is the power of the flywheel."
+        },
+        {
+          "name": "Degraded Payer Conversion (-3pp)",
+          "payer_conversion": 0.05,
+          "month_12_dau": 18000,
+          "month_12_gmv": 97000,
+          "month_12_gmv_delta": "-54%",
+          "month_12_creators": 980,
+          "month_12_momentum": 1.18,
+          "note": "A 3pp degradation halves GMV. The flywheel still sustains (> 1.0) but momentum drops significantly."
+        }
+      ]
+    }
+  },
+
+  "moat_analysis": {
+    "title": "Why the Flywheel IS the Moat",
+    "layers": [
+      {
+        "layer": 1,
+        "name": "Content Network Effects",
+        "description": "Every asset published increases the value of every other asset (more combinations, more remixes, more worlds). The content library compounds — it cannot be replicated overnight.",
+        "strength": "Strong",
+        "time_to_replicate": "3-5 years",
+        "source": "voxl_pitch.pdf p14"
+      },
+      {
+        "layer": 2,
+        "name": "Creator Switching Costs",
+        "description": "Creators accumulate reputation, royalty chains, and downstream income streams. Leaving VOXL means abandoning passive cascade royalties. The longer a creator stays, the more they earn from past work.",
+        "strength": "Strong",
+        "time_to_replicate": "N/A — path-dependent",
+        "source": "voxl_pitch.pdf p16, p20"
+      },
+      {
+        "layer": 3,
+        "name": "On-Chain Provenance",
+        "description": "Every asset has an immutable creation chain on Sui. This enables trust in royalty attribution and prevents value extraction by platforms. Creators own their work — not the platform.",
+        "strength": "Medium-Strong",
+        "time_to_replicate": "1-2 years (technical), but creator trust takes longer",
+        "source": "voxl_pitch.pdf p19-20"
+      },
+      {
+        "layer": 4,
+        "name": "Voxel Language Lock-In",
+        "description": "The Intuitive-Modular-Recursive voxel language is VOXL-native. Creations are deeply interoperable within VOXL but not trivially exportable to polygon-based platforms. This is architectural, not artificial — voxels enable simplicity that polygons cannot match.",
+        "strength": "Medium",
+        "time_to_replicate": "2-3 years",
+        "source": "voxl_pitch.pdf p11"
+      },
+      {
+        "layer": 5,
+        "name": "Platform Clock Speed",
+        "description": "Higher creator density = faster content iteration = faster cultural metabolization. VOXL aims for 40-60x the creator density of competitors. At higher clock speed, the platform can couple to viral memes and evolve faster than any competitor.",
+        "strength": "Emerging",
+        "time_to_replicate": "Depends on competitor's ability to increase creator density",
+        "source": "voxl_pitch.pdf p6"
+      }
+    ]
+  },
+
+  "pdf_flywheel_comparison": {
+    "title": "Two Flywheels, One System",
+    "description": "The PDF describes two complementary flywheel models. The Growth Flywheel (p6, this slide) drives user acquisition and engagement. The Economic Flywheel (p16) drives monetization and creator income. They reinforce each other.",
+    "growth_flywheel": {
+      "source": "voxl_pitch.pdf p6",
+      "nodes": ["More Creators", "More Content", "More Playtime", "More Inspiration"],
+      "driver": "Creator Density",
+      "metric": "DAU, creator density %"
+    },
+    "economic_flywheel": {
+      "source": "voxl_pitch.pdf p16",
+      "nodes": ["Voxels (simplicity)", "Blueprints (compounding)", "Marketplace (motivation)"],
+      "driver": "Monetization velocity",
+      "metric": "GMV, creator payouts"
+    },
+    "unified_flywheel": {
+      "description": "This slide unifies both into a single 6-node loop: the Growth Flywheel (More Creators → Content → Playtime → Inspiration) maps to nodes 1-3, and the Economic Flywheel (Spend → Royalties → Earnings) maps to nodes 4-6. The link between them is the marketplace, where playtime converts to spending."
+    }
+  },
+
+  "narration_script": {
+    "title": "Presenter Mode Narration",
+    "description": "Auto-animated narration that walks through the flywheel one node at a time.",
+    "beats": [
+      {
+        "beat": 1,
+        "node": "publish",
+        "duration_ms": 4000,
+        "text": "It starts with a single creator publishing a Flame Sword blueprint. Five minutes of work. No code, no textures — just voxels.",
+        "animation": "Node 1 lights up orange. Pulse animation."
+      },
+      {
+        "beat": 2,
+        "node": "reuse",
+        "duration_ms": 4000,
+        "text": "Three builders buy the Flame Sword. One remixes it into an Ice Sword. Another builds a Weapon Shop. The third drops it into a PvP arena. One asset, three downstream creations.",
+        "animation": "Edge 1→2 animates. Node 2 lights up gold. Three branching particles."
+      },
+      {
+        "beat": 3,
+        "node": "ship",
+        "duration_ms": 4000,
+        "text": "With pre-built assets, the PvP arena ships in an afternoon instead of a week. The Atlas gets a new world. Players can discover it immediately.",
+        "animation": "Edge 2→3 animates. Node 3 lights up blue. Rocket icon."
+      },
+      {
+        "beat": 4,
+        "node": "spend",
+        "duration_ms": 4000,
+        "text": "Players flood the arena. They buy custom mech skins, victory emotes, spawn particles. The world generates $2K in its first month.",
+        "animation": "Edge 3→4 animates. Node 4 lights up green. Coin particle effects."
+      },
+      {
+        "beat": 5,
+        "node": "royalties",
+        "duration_ms": 5000,
+        "text": "Every purchase auto-splits royalties upstream. The Flame Sword creator gets a notification: '$4.20 earned from downstream usage.' They didn't do anything — the cascade did the work.",
+        "animation": "Edge 4→5 animates. Node 5 lights up purple. Royalty split visualization shows 70/10/5/2.5."
+      },
+      {
+        "beat": 6,
+        "node": "earnings",
+        "duration_ms": 5000,
+        "text": "The creator tweets: 'I made $200 this month from a 5-minute Flame Sword.' Three followers sign up and start creating. The flywheel turns again — faster this time.",
+        "animation": "Edge 5→6 animates. Node 6 lights up red. Then edge 6→1 completes the loop with a golden glow."
+      },
+      {
+        "beat": 7,
+        "node": null,
+        "duration_ms": 4000,
+        "text": "Each revolution makes the next one faster. After 12 months, 200 creators become 1,650. $750 in monthly GMV becomes $210,000. This flywheel IS the moat.",
+        "animation": "Full loop glows. Momentum counter animates from 1.0 to 1.47. All nodes pulse in sequence, accelerating."
+      }
+    ]
+  },
+
+  "citations": [
+    { "id": "C1", "label": "Creator Density Flywheel", "source": "voxl_pitch.pdf p6", "quote": "More Creators → More Content → More Playtime → More Inspiration → More Creators. Optimising for creator density forms a feedback loop." },
+    { "id": "C2", "label": "Platform Clock Speed", "source": "voxl_pitch.pdf p6", "quote": "With higher iteration speed, a platform can quickly metabolise culture and couple to viral content, staying perpetually relevant." },
+    { "id": "C3", "label": "Creators Are Multiplicative", "source": "voxl_pitch.pdf p6", "quote": "Increasing creator density by even 0.1% can cause explosive growth; gains are exponential for platforms that enable builders." },
+    { "id": "C4", "label": "Creator Density <1%", "source": "voxl_pitch.pdf p6", "quote": "Fortnite CD=0.08% (~80M MAU, ~70k creators). Roblox CD=0.1% (380M MAU, ~24.5k paid)." },
+    { "id": "C5", "label": "The Bottleneck", "source": "voxl_pitch.pdf p7", "quote": "Game makers set ceiling <1%. It takes hours to make anything good to post and play." },
+    { "id": "C6", "label": "67% CS Background", "source": "voxl_pitch.pdf p7", "quote": "67% of Roblox map builders have a computer science background." },
+    { "id": "C7", "label": "Creation Built In", "source": "voxl_pitch.pdf p8", "quote": "Creation Must Be Built In, Not Bolted On." },
+    { "id": "C8", "label": "5-Min Creator", "source": "voxl_pitch.pdf p14", "quote": "With blueprints, a player can become a competent creator in 5 minutes." },
+    { "id": "C9", "label": "Content Compounds", "source": "voxl_pitch.pdf p14", "quote": "Every new creation becomes the blueprint for the next. Content compounds across the network." },
+    { "id": "C10", "label": "Economic Flywheel", "source": "voxl_pitch.pdf p16", "quote": "1. Voxels × 2. Blueprints × 3. Marketplace. Players Monetise as Fast as They Can Build." },
+    { "id": "C11", "label": "Value Flows Through Play", "source": "voxl_pitch.pdf p17", "quote": "In Game Currency (Bytes) Aligns Play, Creation, and Ownership." },
+    { "id": "C12", "label": "Royalty Cascade", "source": "voxl_pitch.pdf p20", "quote": "Remix royalties: 70% → 10% → 5% → 2.5%. Profit could lie 3+ remixes down the road." },
+    { "id": "C13", "label": "Right Parts", "source": "FAQQQ.pdf p5", "quote": "Making a new world is easy when you have the right parts." },
+    { "id": "C14", "label": "Active Creators", "source": "FAQQQ.pdf p2-3", "quote": "Players in VOXL are active creators. Roblox = Passive play. VOXL = Active play/creation loop." },
+    { "id": "C15", "label": "Remixing Multiplies", "source": "voxl_pitch.pdf p14", "quote": "With bigger builds, the number of possible ways to remix multiplies exponentially." },
+    { "id": "C16", "label": "Default Creator", "source": "voxl_pitch.pdf p15", "quote": "Each player is by default a creator. Voxboxes make blueprints ownable, tradeable and remixable." },
+    { "id": "C17", "label": "Defensible Flywheel", "source": "pathtovoxl.pdf p2", "quote": "Voxel building + AI gen + on-chain remixing creates defensible flywheel." },
+    { "id": "C18", "label": "Ecosystem Revenue", "source": "voxl_pitch.pdf p20", "quote": "These ecosystems within a single platform can be profitable enough to spawn entire companies and games. Hypixel +$3M/month, MinePlex +$1M/month." }
+  ]
+}

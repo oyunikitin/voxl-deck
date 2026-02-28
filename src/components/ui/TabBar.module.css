@@ -1,0 +1,28 @@
+.bar {
+  display: flex;
+  gap: 2px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 3px;
+}
+
+.tab {
+  flex: 1;
+  font-family: var(--font-pixel);
+  font-size: 0.95rem;
+  padding: 10px 20px;
+  border-radius: calc(var(--radius) - 2px);
+  color: var(--muted);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+.tab:hover {
+  color: var(--text);
+}
+
+.active {
+  background: var(--bg);
+  color: var(--color-voxl-blue);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}

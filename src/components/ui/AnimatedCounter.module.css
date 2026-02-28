@@ -1,0 +1,20 @@
+.counter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.value {
+  font-family: var(--font-pixel);
+  font-size: 2.5rem;
+  color: var(--color-voxl-blue);
+  line-height: 1;
+}
+
+.label {
+  font-family: var(--font-micro);
+  font-size: 0.9rem;
+  color: var(--muted);
+  text-transform: uppercase;
+}

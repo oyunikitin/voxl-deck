@@ -1,0 +1,318 @@
+.slide {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: var(--space-xl) 0;
+}
+
+.headline {
+  font-family: var(--font-pixel);
+  font-size: 2.2rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.sub {
+  font-family: var(--font-body);
+  color: var(--muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Flywheel Center Section */
+.flywheelSection {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xl);
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.flywheelWrapper {
+  flex: 0 0 auto;
+}
+
+.nodeDetail {
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+}
+
+.nodeDetailCard {
+  padding: var(--space-lg);
+}
+
+.nodeDetailTitle {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.nodeDetailDesc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-md);
+  line-height: 1.6;
+}
+
+.nodeMetricRow {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border);
+}
+
+.nodeMetricItem {
+  text-align: center;
+}
+
+.nodeMetricLabel {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  display: block;
+  text-transform: uppercase;
+}
+
+.nodeMetricValue {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+  display: block;
+}
+
+/* Conversion Rate Sliders */
+.sectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.slidersGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .slidersGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sliderRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.bottleneckBadge {
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: white;
+  background: var(--color-risk-high);
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* Momentum + Bottleneck Row */
+.momentumRow {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--space-xl);
+  align-items: flex-start;
+}
+
+@media (max-width: 768px) {
+  .momentumRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.momentumCard {
+  text-align: center;
+  padding: var(--space-lg);
+}
+
+.momentumScore {
+  font-family: var(--font-pixel);
+  font-size: 2.5rem;
+  color: var(--text);
+  margin: var(--space-sm) 0;
+}
+
+.momentumStatus {
+  font-family: var(--font-micro);
+  font-size: 1.1rem;
+  padding: 4px 12px;
+  border-radius: 4px;
+  display: inline-block;
+  color: white;
+  margin-bottom: var(--space-md);
+}
+
+.amplificationList {
+  text-align: left;
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border);
+}
+
+.amplificationItem {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin: var(--space-xs) 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.amplificationValue {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--color-voxl-blue);
+}
+
+/* Bottleneck Detector */
+.bottleneckCard {
+  padding: var(--space-lg);
+}
+
+.bottleneckTitle {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--color-risk-high);
+  margin: 0 0 var(--space-sm);
+}
+
+.bottleneckEdge {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.bottleneckReason {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-lg);
+  line-height: 1.5;
+}
+
+.experimentsTitle {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.experimentList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.experimentItem {
+  padding: var(--space-sm);
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+.experimentName {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.experimentDetail {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.experimentMeta {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: 4px;
+}
+
+.experimentLift {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--color-confirmed);
+}
+
+.experimentEffort {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--color-assumption);
+}
+
+/* Moat Analysis */
+.moatSection {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-xl);
+}
+
+.moatLayers {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.moatLayer {
+  padding: var(--space-md);
+  border-radius: var(--radius);
+  border-left: 4px solid;
+  background: var(--surface);
+}
+
+.moatLayerHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xs);
+}
+
+.moatLayerName {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.moatStrength {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.moatReplicate {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+.moatDesc {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}

@@ -1,0 +1,23 @@
+.toggle {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.btn {
+  font-family: var(--font-pixel);
+  font-size: 0.9rem;
+  padding: 8px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--muted);
+  transition: all var(--transition-fast);
+}
+
+.btn:hover {
+  background: var(--surface);
+}
+
+.active {
+  background: var(--surface);
+  font-weight: bold;
+}

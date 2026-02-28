@@ -1,0 +1,282 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.sectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--text);
+  text-align: center;
+}
+
+/* ---- Pain cards row ---- */
+.painCards {
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.painCard {
+  flex: 1;
+  min-width: 0;
+}
+
+.painCardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--space-md);
+}
+
+.painCardIconSvg {
+  width: 40px;
+  height: 40px;
+}
+
+.painCardHeadline {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: var(--space-sm);
+}
+
+.painCardBody {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: var(--space-sm) 0;
+}
+
+.proofPoint {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-xs);
+}
+
+.emotionalKicker {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--muted);
+  margin-top: var(--space-md);
+  line-height: 1.5;
+}
+
+/* ---- Simulator ---- */
+.simulator {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+}
+
+.simulatorTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.sliderGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md) var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.outputPanels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+.outputPanel {
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+  border-left: 4px solid;
+}
+
+.panelToday {
+  composes: outputPanel;
+  background: rgba(255, 51, 51, 0.04);
+  border-left-color: var(--color-break);
+}
+
+.panelVoxl {
+  composes: outputPanel;
+  background: rgba(0, 204, 102, 0.04);
+  border-left-color: var(--color-heal);
+}
+
+.panelLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: var(--space-md);
+}
+
+.panelRow {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  padding: var(--space-xs) 0;
+}
+
+.panelRowValue {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.panelDivider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: var(--space-sm) 0;
+}
+
+.panelTotal {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+  padding-top: var(--space-sm);
+}
+
+.panelTotalRed {
+  composes: panelTotal;
+  color: var(--color-break);
+}
+
+.panelTotalGreen {
+  composes: panelTotal;
+  color: var(--color-heal);
+}
+
+.multiplierBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--color-heal);
+  background: rgba(0, 204, 102, 0.1);
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius);
+  margin-top: var(--space-sm);
+}
+
+.investorNote {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  text-align: center;
+  margin-top: var(--space-md);
+  line-height: 1.5;
+}
+
+/* ---- Leaky bucket chart ---- */
+.leakyBucket {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.barSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.barLabel {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.bar {
+  display: flex;
+  height: 36px;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.barSegment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 var(--space-xs);
+  transition: flex-basis 0.8s ease;
+  position: relative;
+  min-width: 0;
+}
+
+.barSegment:hover {
+  filter: brightness(1.15);
+}
+
+.barSegment:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 1.05rem;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.youArrow {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--color-break);
+  text-align: right;
+  margin-top: 2px;
+}
+
+.footnote {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .painCards {
+    flex-direction: column;
+  }
+
+  .sliderGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .outputPanels {
+    grid-template-columns: 1fr;
+  }
+}

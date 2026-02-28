@@ -1,0 +1,80 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.2s ease;
+}
+
+.grid {
+  background: var(--bg);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  max-width: 900px;
+  max-height: 80vh;
+  overflow-y: auto;
+  width: 90%;
+}
+
+.title {
+  font-family: var(--font-pixel);
+  font-size: 1.25rem;
+  margin-bottom: var(--space-xs);
+}
+
+.hint {
+  font-family: var(--font-micro);
+  color: var(--muted);
+  font-size: 0.75rem;
+  margin-bottom: var(--space-lg);
+}
+
+.slides {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: var(--space-sm);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-md) var(--space-sm);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all var(--transition-fast);
+  text-align: center;
+}
+
+.card:hover {
+  border-color: var(--color-voxl-blue);
+  background: var(--surface);
+}
+
+.active {
+  border-color: var(--color-voxl-blue);
+  background: rgba(0, 140, 255, 0.08);
+}
+
+.number {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--color-voxl-blue);
+}
+
+.label {
+  font-family: var(--font-micro);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  line-height: 1.3;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

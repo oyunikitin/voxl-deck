@@ -1,0 +1,848 @@
+{
+  "slide": 18,
+  "title": "18-Month Roadmap — 3 Phases, KPI Gates, Milestone Tracker",
+  "purpose": "Show investors a clear, phase-gated 18-month execution plan. Each phase has specific deliverables, KPI gates that must be passed before progressing, and risk factors with mitigations. The 'You Are Here' marker and progress indicators show what's already built. The investor should think: 'This team has a disciplined, gated roadmap — they know what to build, when to ship, and what metrics prove success.'",
+
+  "hero": {
+    "headline": "18 Months. 3 Phases. Every Gate Earned.",
+    "sub": "Creator Beta → Builder Beta → Public Launch. Progress is metered by KPI gates, not calendar dates.",
+    "source": "pathtovoxl.pdf p2-9, voxl_pitch.pdf p17"
+  },
+
+  "timeline_config": {
+    "start_date": "2026-04-01",
+    "end_date": "2027-09-30",
+    "total_months": 18,
+    "current_date": "2026-02-28",
+    "current_position_label": "You Are Here — Pre-Seed / Building",
+    "current_position_month": -1,
+    "current_position_note": "Products built and ready to ship. Raising seed round. Timeline begins at seed close.",
+    "phases": 3,
+    "gate_markers": [
+      { "month": 6, "label": "Gate 1: Supply Proof", "color": "#4A90D9" },
+      { "month": 12, "label": "Gate 2: Demand Proof", "color": "#00D4AA" },
+      { "month": 18, "label": "Gate 3: Market Proof", "color": "#9B59B6" }
+    ]
+  },
+
+  "already_built": {
+    "title": "Built Today (Pre-Roadmap)",
+    "description": "These products and infrastructure exist before the roadmap begins. They represent the team's execution to date and provide the foundation for Phase 1.",
+    "items": [
+      {
+        "id": "boxy_builder_mobile",
+        "label": "Boxy Builder Mobile",
+        "status": "READY_TO_SHIP",
+        "description": "Tamagotchi-style voxel creation app for iOS and Android. Daily game loops provide quick monetisation and early brand engagement.",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "id": "voxl_online",
+        "label": "voxl.online",
+        "status": "READY_TO_SHIP",
+        "description": "Web-based voxel editing and world upload platform. Immediate touchpoint to engage with VOXL brand.",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "id": "demo_apk",
+        "label": "VOXL VR Demo .apk",
+        "status": "BUILT",
+        "description": "Tech MVP that proves full-scale world building on standalone Quest hardware (VR) is possible. The core technical risk is retired.",
+        "source": "pathtovoxl.pdf p3"
+      },
+      {
+        "id": "sui_backend",
+        "label": "Sui Blockchain Backend (dev)",
+        "status": "IN_DEVELOPMENT",
+        "description": "Cross-platform backend infrastructure with Sui. Ready to engineer blockchain infrastructure and promote partnership.",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "id": "voxl_api",
+        "label": "VOXL API",
+        "status": "IN_DEVELOPMENT",
+        "description": "Backend that allows instant upload of voxel worlds through browser into VR headset.",
+        "source": "pathtovoxl.pdf p3"
+      },
+      {
+        "id": "game_mode_tests",
+        "label": "Game Mode Prototypes",
+        "status": "BUILT",
+        "description": "Multiple game-mode tests built: Boxy Racer, Sheep Shaker, and more. Proven game mechanics (Tag, Racing, Obstacle, PvP).",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "id": "partnerships_exploring",
+        "label": "Partnership Pipeline",
+        "status": "IN_PROGRESS",
+        "description": "Exploring distribution partnerships with Meta, Sony, Atari, Neowiz.",
+        "source": "pathtovoxl.pdf p2"
+      }
+    ]
+  },
+
+  "phases": [
+    {
+      "id": "phase_1",
+      "number": 1,
+      "label": "Creator Beta",
+      "subtitle": "Supply Side — Seed the Content",
+      "color": "#4A90D9",
+      "color_light": "rgba(74, 144, 217, 0.15)",
+      "month_start": 0,
+      "month_end": 6,
+      "date_start": "2026-04",
+      "date_end": "2026-09",
+      "maps_to_phase": "Seed",
+      "source": "pathtovoxl.pdf p4",
+
+      "thesis": "Before there are players, there must be content. Phase 1 seeds the supply side: founding creators build the first 10,000 assets, test the D2P marketplace, and prove the blueprint reuse loop works. This is the 'cold start' solution.",
+
+      "primary_objectives": [
+        "Ship VOXL Mini Online (web) and Boxy Builder Mobile (iOS + Android)",
+        "Establish VOXL brand with seed community (100K+ reach)",
+        "Recruit and onboard founding creator cohort (100-200 creators)",
+        "Test Sui blockchain backend in production with real transactions",
+        "Launch D2P storefront with first paid assets",
+        "Prove the blueprint reuse mechanic works (assets are remixed, not just created)"
+      ],
+
+      "deliverables": [
+        {
+          "id": "d1_1",
+          "label": "VOXL Mini Online",
+          "month": 1,
+          "date": "Q2 2026",
+          "description": "Web-based voxel creation and browsing platform. First public touchpoint.",
+          "status": "READY_TO_SHIP",
+          "source": "pathtovoxl.pdf p4"
+        },
+        {
+          "id": "d1_2",
+          "label": "Boxy Builder Mobile Launch",
+          "month": 1,
+          "date": "Q2 2026",
+          "description": "iOS + Android release. Daily game loops, early brand engagement, quick monetisation.",
+          "status": "READY_TO_SHIP",
+          "source": "pathtovoxl.pdf p4"
+        },
+        {
+          "id": "d1_3",
+          "label": "D2P Storefront (Web + Mobile)",
+          "month": 2,
+          "date": "Q2 2026",
+          "description": "First paid assets on sale. Official VOXL blueprints, cosmetics. Tests payment flow end-to-end.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "d1_4",
+          "label": "Founding Creator Program",
+          "month": 2,
+          "date": "Q2 2026",
+          "description": "Invite-only creator cohort. 100-200 creators with early access, priority support, and revenue share.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "d1_5",
+          "label": "Atari Collab Content Drop",
+          "month": 4,
+          "date": "Q3 2026",
+          "description": "IP partnership with Atari. Branded content drop brings attention and validates IP collaboration model.",
+          "status": "CONFIRMED",
+          "source": "pathtovoxl.pdf p4 (collab with Atari in Q3 2026)"
+        },
+        {
+          "id": "d1_6",
+          "label": "Sui Backend Integration (testnet)",
+          "month": 4,
+          "date": "Q3 2026",
+          "description": "Blockchain backend live on testnet. Assets minted as on-chain objects. Ownership transferable.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "d1_7",
+          "label": "Blueprint Reuse System",
+          "month": 5,
+          "date": "Q3 2026",
+          "description": "Core mechanic: any created asset becomes a blueprint others can remix. Tracking reuse rate and time-to-first-reuse.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "d1_8",
+          "label": "First Creator Payouts",
+          "month": 6,
+          "date": "Q3 2026",
+          "description": "First D2P revenue paid to creators. Proves the monetisation loop works end-to-end.",
+          "status": "PLANNED"
+        }
+      ],
+
+      "kpi_gate": {
+        "gate_name": "Gate 1: Supply Proof",
+        "gate_month": 6,
+        "gate_date": "2026-09",
+        "description": "Prove the supply side works: creators make content, content gets reused, and payments flow. Pass this gate to unlock VR release investment.",
+        "metrics": [
+          {
+            "id": "g1_assets",
+            "label": "Total Assets Created",
+            "target": 10000,
+            "unit": "assets",
+            "stretch": 25000,
+            "minimum": 5000,
+            "rationale": "Need critical mass of content before VR launch. 10K assets = ~50 per founding creator.",
+            "status": "TARGET"
+          },
+          {
+            "id": "g1_creators",
+            "label": "Founding Creators (active)",
+            "target": 200,
+            "unit": "creators",
+            "stretch": 500,
+            "minimum": 100,
+            "rationale": "Core group who will seed VR world with content. Quality > quantity at this stage.",
+            "status": "TARGET"
+          },
+          {
+            "id": "g1_reuse_rate",
+            "label": "Blueprint Reuse Rate",
+            "target": 0.15,
+            "unit": "ratio (remixes / total assets)",
+            "stretch": 0.25,
+            "minimum": 0.08,
+            "rationale": "Proves the compound content thesis. If 15% of assets spawn remixes, the flywheel has ignition.",
+            "status": "ASSUMPTION"
+          },
+          {
+            "id": "g1_time_to_first_reuse",
+            "label": "Time to First Reuse",
+            "target": 48,
+            "unit": "hours (median)",
+            "stretch": 24,
+            "minimum": 168,
+            "rationale": "How quickly does a new asset get remixed? <48 hours = healthy discovery and remix loop.",
+            "status": "ASSUMPTION"
+          },
+          {
+            "id": "g1_first_payouts",
+            "label": "Creator Payouts Initiated",
+            "target": true,
+            "unit": "boolean (D2P revenue paid to ≥10 creators)",
+            "stretch": "≥50 creators paid",
+            "minimum": "≥1 creator paid",
+            "rationale": "Validates end-to-end payment flow. Even small amounts prove the economic loop.",
+            "status": "TARGET"
+          },
+          {
+            "id": "g1_community_reach",
+            "label": "Community Reach",
+            "target": 100000,
+            "unit": "users (across web + mobile + social)",
+            "stretch": 250000,
+            "minimum": 30000,
+            "rationale": "Funnel top for VR launch. Need awareness to drive downloads.",
+            "source": "pathtovoxl.pdf p4 (100K+ Reach)",
+            "status": "TARGET"
+          }
+        ],
+        "pass_criteria": "Pass ≥ 4 of 6 metrics at target level. All metrics at minimum level.",
+        "fail_action": "Extend Phase 1 by 2 months. Re-evaluate creator onboarding and content tools.",
+        "unlock": "Phase 2 (VR Release) green-lighted. Begin Wedge hiring (+7 FTEs)."
+      },
+
+      "risks": [
+        {
+          "risk": "Cold start: no creators want to build for an empty platform",
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "mitigation": "Founding Creator Program with guaranteed payouts. Atari collab drives initial attention. Team creates seed content."
+        },
+        {
+          "risk": "App store approval delays (iOS/Android)",
+          "likelihood": "MEDIUM",
+          "impact": "MEDIUM",
+          "mitigation": "Web version (voxl.online) is fallback distribution. No app store dependency for core experience."
+        },
+        {
+          "risk": "Sui blockchain integration issues",
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "mitigation": "Phase 1 can operate with custodial backend. On-chain is additive, not blocking for D2P."
+        }
+      ],
+
+      "team": {
+        "size": 21,
+        "new_hires": 10,
+        "existing": 11,
+        "key_roles": "Lead, Multiplayer/Networking, Gameplay (×2), Technical Artist, Game Designer, UI/UX, Social Media, Pixel Artist, Content Creator (×2), React Native Dev (×2), Fullstack Dev (×2), Backend Dev, Music/Audio, Blender Animator",
+        "quarterly_burn": "$137.5K",
+        "total_burn": "$550K",
+        "source": "pathtovoxl.pdf p4-5"
+      }
+    },
+
+    {
+      "id": "phase_2",
+      "number": 2,
+      "label": "Builder Beta",
+      "subtitle": "Demand Side — VR Release, Worlds, Retention",
+      "color": "#00D4AA",
+      "color_light": "rgba(0, 212, 170, 0.15)",
+      "month_start": 6,
+      "month_end": 12,
+      "date_start": "2026-10",
+      "date_end": "2027-03",
+      "maps_to_phase": "Wedge",
+      "source": "pathtovoxl.pdf p6-8",
+
+      "thesis": "With a content library seeded by Phase 1 creators, Phase 2 introduces the VR experience — the platform's core differentiator. The focus shifts from supply to demand: can players find content, build worlds, and retain? The VR standalone release on Quest is the wedge into a market with weak competition.",
+
+      "primary_objectives": [
+        "Polish tech demo .apk into VOXL VR and ship on Meta Quest",
+        "Target 40K DAU within the first 12 months of VR release",
+        "Achieve 25% D30 retention rate",
+        "Launch 5 starter game-modes + release 1 new mode every month",
+        "Activate home world editing integrated with marketplace",
+        "Deploy multiplayer Atlas for world browsing and server discovery",
+        "Phase in P2P marketplace (D2P + P2P)"
+      ],
+
+      "deliverables": [
+        {
+          "id": "d2_1",
+          "label": "VOXL VR Launch (Meta Quest)",
+          "month": 7,
+          "date": "Q4 2026",
+          "description": "Standalone VR release on Quest. Full-scale world building, home world, avatar customization.",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p6"
+        },
+        {
+          "id": "d2_2",
+          "label": "Home World System",
+          "month": 7,
+          "date": "Q4 2026",
+          "description": "Fully editable player home worlds with voxel assets from marketplace. Day 1 → Month 3 progression from noob to pro.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "d2_3",
+          "label": "Multiplayer Atlas",
+          "month": 8,
+          "date": "Q4 2026",
+          "description": "World browser and server discovery. Players can browse worlds, join servers, and explore community content.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "d2_4",
+          "label": "5 Starter Game Modes",
+          "month": 7,
+          "date": "Q4 2026",
+          "description": "Tag, Racing, Obstacle, PvP, and exploration modes. Proven mechanics with quick iteration.",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p6"
+        },
+        {
+          "id": "d2_5",
+          "label": "Monthly Content Drops (×6)",
+          "month_range": [7, 12],
+          "date": "Q4 2026 – Q1 2027",
+          "description": "One new game mode every month. Simple remixing — change map layout and design. Maintains engagement and freshness.",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p6"
+        },
+        {
+          "id": "d2_6",
+          "label": "Marketplace Mini (VR)",
+          "month": 8,
+          "date": "Q4 2026",
+          "description": "In-VR marketplace for buying/selling voxel assets. Earn BYTES in mini games, spend BYTES on marketplace.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "d2_7",
+          "label": "P2P Marketplace Phase-In",
+          "month": 10,
+          "date": "Q1 2027",
+          "description": "Player-to-player trading enabled. 30% platform take rate. Royalty cascade begins on remix sales.",
+          "status": "PLANNED"
+        },
+        {
+          "id": "d2_8",
+          "label": "Simple Game Mode Remixing",
+          "month": 11,
+          "date": "Q1 2027",
+          "description": "Players can remix game-mode maps: change layout, design, assets. Not full logic editing yet (that's Phase 3).",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p6"
+        },
+        {
+          "id": "d2_9",
+          "label": "IP Partnership Content (Meta/Sony/Neowiz)",
+          "month": 10,
+          "date": "Q1 2027",
+          "description": "Distribution partnerships for Quest store visibility. Co-marketing for VR launch.",
+          "status": "EXPLORING",
+          "source": "pathtovoxl.pdf p2"
+        }
+      ],
+
+      "kpi_gate": {
+        "gate_name": "Gate 2: Demand Proof",
+        "gate_month": 12,
+        "gate_date": "2027-03",
+        "description": "Prove the demand side works: players find worlds, build in them, and come back. Pass this gate to unlock cross-platform expansion and Series A preparation.",
+        "metrics": [
+          {
+            "id": "g2_dau",
+            "label": "DAU (Daily Active Users)",
+            "target": 15000,
+            "unit": "users",
+            "stretch": 40000,
+            "minimum": 5000,
+            "rationale": "12-month target is 40K DAU (Wedge end). At Gate 2 (6 months into VR), 15K DAU shows healthy trajectory.",
+            "source": "pathtovoxl.pdf p6 (40K DAU in 12 months)",
+            "status": "TARGET"
+          },
+          {
+            "id": "g2_worlds_per_month",
+            "label": "New Worlds Published / Month",
+            "target": 500,
+            "unit": "worlds/month",
+            "stretch": 2000,
+            "minimum": 100,
+            "rationale": "Indicator of builder engagement. 500 worlds/month = ~33 per day = healthy UGC activity.",
+            "status": "ASSUMPTION"
+          },
+          {
+            "id": "g2_time_to_first_publish",
+            "label": "Time to First Publish",
+            "target": 30,
+            "unit": "minutes (median from first login to first world save)",
+            "stretch": 15,
+            "minimum": 60,
+            "rationale": "The blueprint system should make first creation near-instant. <30 min proves the 'player to creator in minutes' thesis.",
+            "source": "voxl_pitch.pdf p14 (Player to Creator in Minutes)",
+            "status": "TARGET"
+          },
+          {
+            "id": "g2_d30_retention",
+            "label": "D30 Retention",
+            "target": 0.25,
+            "unit": "ratio",
+            "stretch": 0.35,
+            "minimum": 0.15,
+            "rationale": "Core Wedge milestone. 25% D30 retention = sticky product. Best VR games achieve 30-40%.",
+            "source": "pathtovoxl.pdf p6 (Target 25% D30 retention)",
+            "status": "TARGET"
+          },
+          {
+            "id": "g2_creator_retention",
+            "label": "Creator Retention (D30)",
+            "target": 0.40,
+            "unit": "ratio (creators who published in month 1 still active at month 6)",
+            "stretch": 0.55,
+            "minimum": 0.25,
+            "rationale": "Creators are higher-value than players. If they stay, the content flywheel sustains.",
+            "status": "ASSUMPTION"
+          },
+          {
+            "id": "g2_bytes_velocity",
+            "label": "BYTES Velocity (earned/spent ratio)",
+            "target": 0.70,
+            "unit": "ratio (BYTES spent / BYTES earned per user per month)",
+            "stretch": 0.85,
+            "minimum": 0.40,
+            "rationale": "Healthy economy: users spend most of what they earn. <0.4 means hoarding (bad). >0.9 means inflation pressure.",
+            "status": "ASSUMPTION"
+          }
+        ],
+        "pass_criteria": "Pass ≥ 4 of 6 metrics at target level. D30 Retention MUST hit minimum (0.15) — this is a hard gate.",
+        "fail_action": "Delay cross-platform expansion. Focus on retention optimization. May pivot game-mode mix.",
+        "unlock": "Phase 3 (Cross-Platform + P2P + AI Gen). Begin Expand hiring (+4 FTEs + 6 2nd round). Series A preparation."
+      },
+
+      "risks": [
+        {
+          "risk": "Quest store rejection or poor discoverability",
+          "likelihood": "MEDIUM",
+          "impact": "HIGH",
+          "mitigation": "Meta partnership discussions active. SideQuest as fallback. App Lab as interim distribution."
+        },
+        {
+          "risk": "D30 retention below 15%",
+          "likelihood": "MEDIUM",
+          "impact": "CRITICAL",
+          "mitigation": "Monthly content drops maintain freshness. Home world progression creates investment. Social features (co-op building) increase stickiness."
+        },
+        {
+          "risk": "VR adoption slower than expected (Quest hardware cycle)",
+          "likelihood": "LOW",
+          "impact": "MEDIUM",
+          "mitigation": "Phase 3 adds PC and mobile. VR is the wedge, not the ceiling. UE5 codebase ports natively."
+        },
+        {
+          "risk": "P2P marketplace liquidity too thin at low DAU",
+          "likelihood": "MEDIUM",
+          "impact": "MEDIUM",
+          "mitigation": "D2P continues as primary revenue. P2P phased in gradually. Team-created assets seed marketplace inventory."
+        }
+      ],
+
+      "team": {
+        "size": 29,
+        "new_hires_round_1": 7,
+        "departed": 2,
+        "new_hires_round_2": 6,
+        "key_additions": "Rendering Engineer, Game Designer, UI/UX, Generative ML Engineer (×2), Lead ML/Representation Engineer, React Native Dev (×2), Tools/Systems, Animation/Character, Engine, Audio, DevOps, Gameplay",
+        "quarterly_burn": "$750K",
+        "total_burn": "$2.6M",
+        "source": "pathtovoxl.pdf p6-8"
+      }
+    },
+
+    {
+      "id": "phase_3",
+      "number": 3,
+      "label": "Public Launch",
+      "subtitle": "Player Side — Cross-Platform, Economy, Scale",
+      "color": "#9B59B6",
+      "color_light": "rgba(155, 89, 182, 0.15)",
+      "month_start": 12,
+      "month_end": 18,
+      "date_start": "2027-04",
+      "date_end": "2027-09",
+      "maps_to_phase": "Early Expand",
+      "source": "pathtovoxl.pdf p9",
+
+      "thesis": "With VR retention proven and P2P marketplace active, Phase 3 breaks out of VR-only. Cross-platform launch (PC + VR + Mobile all linked) unlocks the mass market. The on-chain marketplace goes mainnet. AI creation tools (Boxy AI) lower the barrier further. This is where VOXL goes from a game to a true UGC platform. Creating games becomes the game.",
+
+      "primary_objectives": [
+        "Ship cross-platform alpha: PCVR + Standalone VR + Mobile all linked",
+        "Launch on-chain P2P marketplace on Sui mainnet",
+        "Deploy Boxy AI creation and search tools",
+        "Enable game logic primitives remixable by players at runtime",
+        "Launch AI Gen subscription tier ($4.99/month)",
+        "Target trajectory toward 100K DAU",
+        "Achieve $3-7M annual revenue run rate",
+        "Prepare for Series A raise"
+      ],
+
+      "deliverables": [
+        {
+          "id": "d3_1",
+          "label": "Cross-Platform Alpha (PC + Mobile)",
+          "month": 13,
+          "date": "Q2 2027",
+          "description": "PC and mobile clients sharing the same codebase, backend, and economy as VR. UE5 enables native cross-platform.",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p3, p9"
+        },
+        {
+          "id": "d3_2",
+          "label": "Sui Mainnet Marketplace",
+          "month": 13,
+          "date": "Q2 2027",
+          "description": "On-chain P2P marketplace powered by Sui. Every object is a primitive that can be remixed. True asset ownership.",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p3, p9"
+        },
+        {
+          "id": "d3_3",
+          "label": "Boxy AI Creation Tools",
+          "month": 14,
+          "date": "Q2 2027",
+          "description": "Voxel-specific AI that trains on marketplace content, user behaviour, and multimodal context. Can sort through aesthetics and help players find, generate, and build objects.",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p3"
+        },
+        {
+          "id": "d3_4",
+          "label": "AI Gen Subscription Tier",
+          "month": 14,
+          "date": "Q2 2027",
+          "description": "$4.99/month subscription for AI-powered creation tools. New revenue stream.",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p9"
+        },
+        {
+          "id": "d3_5",
+          "label": "Game Logic Primitives (Runtime Remix)",
+          "month": 15,
+          "date": "Q3 2027",
+          "description": "Players can remix game logic at runtime — not just maps but mechanics. This is the 'creating games becomes the game' milestone.",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p9"
+        },
+        {
+          "id": "d3_6",
+          "label": "Server Hosting (Player Worlds)",
+          "month": 15,
+          "date": "Q3 2027",
+          "description": "Persistent multiplayer worlds hosted for creators. Atlas scaling to support 50K worlds target.",
+          "status": "PLANNED",
+          "source": "pathtovoxl.pdf p9"
+        },
+        {
+          "id": "d3_7",
+          "label": "Ecosystem Revenue Activation",
+          "month": 16,
+          "date": "Q3 2027",
+          "description": "World Publishing fees (25 Bytes/week on Atlas), ecosystem-specific cosmetics, e-tournaments with token gating.",
+          "status": "PLANNED",
+          "source": "voxl_pitch.pdf p17, p20"
+        },
+        {
+          "id": "d3_8",
+          "label": "Series A Preparation",
+          "month": 17,
+          "date": "Q3 2027",
+          "description": "Metrics package for Series A. Revenue run rate, DAU trajectory, retention data, marketplace GMV, creator payouts.",
+          "status": "PLANNED"
+        }
+      ],
+
+      "kpi_gate": {
+        "gate_name": "Gate 3: Market Proof",
+        "gate_month": 18,
+        "gate_date": "2027-09",
+        "description": "Prove product-market fit at scale: sustainable MAU, healthy retention, real revenue, and marketplace GMV. Pass this gate to raise Series A and scale.",
+        "metrics": [
+          {
+            "id": "g3_mau",
+            "label": "MAU (Monthly Active Users)",
+            "target": 200000,
+            "unit": "users",
+            "stretch": 400000,
+            "minimum": 80000,
+            "rationale": "Cross-platform unlock should accelerate MAU significantly. At 30% DAU/MAU ratio, 200K MAU = ~60K DAU.",
+            "status": "TARGET"
+          },
+          {
+            "id": "g3_d7",
+            "label": "D7 Retention",
+            "target": 0.40,
+            "unit": "ratio",
+            "stretch": 0.50,
+            "minimum": 0.30,
+            "rationale": "Cross-platform should improve retention (play anywhere). Best-in-class social games: 40-50% D7.",
+            "status": "ASSUMPTION"
+          },
+          {
+            "id": "g3_d30",
+            "label": "D30 Retention",
+            "target": 0.25,
+            "unit": "ratio",
+            "stretch": 0.35,
+            "minimum": 0.18,
+            "rationale": "Maintaining Wedge-phase retention despite larger, less engaged user base. Quality threshold for UGC platforms.",
+            "source": "pathtovoxl.pdf p6",
+            "status": "TARGET"
+          },
+          {
+            "id": "g3_payer_pct",
+            "label": "Payer Percentage",
+            "target": 0.05,
+            "unit": "ratio (% of MAU who spend)",
+            "stretch": 0.08,
+            "minimum": 0.03,
+            "rationale": "Roblox ~5-8%. VR users spend more but mobile widens the funnel. 5% is a healthy blended rate.",
+            "status": "ASSUMPTION"
+          },
+          {
+            "id": "g3_gmv_monthly",
+            "label": "Monthly GMV",
+            "target": 500000,
+            "unit": "USD/month",
+            "stretch": 1000000,
+            "minimum": 150000,
+            "rationale": "Annualized: $6M GMV → ~$2M net revenue (at blended take rate). Supports $3-7M annual revenue target.",
+            "status": "TARGET"
+          },
+          {
+            "id": "g3_gross_profit_trend",
+            "label": "Gross Profit Trend (3-month)",
+            "target": "positive_slope",
+            "unit": "3-month moving average increasing",
+            "stretch": "Gross margin > 75%",
+            "minimum": "Gross profit > $0 in most recent month",
+            "rationale": "Not looking for profitability yet — looking for improving trajectory. Shows the model scales.",
+            "status": "TARGET"
+          }
+        ],
+        "pass_criteria": "Pass ≥ 4 of 6 metrics at target level. GMV and Gross Profit Trend MUST hit minimum — these are hard gates for Series A.",
+        "fail_action": "Extend runway. May raise bridge round. Re-evaluate cross-platform mix (double down on strongest platform).",
+        "unlock": "Series A raise ($10M target). Scale phase: 100K+ DAU, $5M+ annual revenue, Expand hiring to 33+."
+      },
+
+      "risks": [
+        {
+          "risk": "Cross-platform introduces bugs / fragmented experience",
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "mitigation": "UE5 codebase is natively cross-platform. VR → PC port is lowest risk (same input paradigm). Mobile needs UI/UX reskin only."
+        },
+        {
+          "risk": "On-chain marketplace scares away casual players",
+          "likelihood": "MEDIUM",
+          "impact": "MEDIUM",
+          "mitigation": "2-layer economy: Public Mainnet (Bytes, kid-friendly, fiat interface) hides blockchain. Upper Layer ($BYTE, age-verified) is opt-in."
+        },
+        {
+          "risk": "AI Gen tools underperform (low adoption)",
+          "likelihood": "MEDIUM",
+          "impact": "LOW",
+          "mitigation": "AI Gen is additive revenue, not core. $4.99/mo subscription is tested as experiment. Core creation loop works without AI."
+        },
+        {
+          "risk": "Series A market conditions unfavorable",
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "mitigation": "Revenue trajectory toward $3-7M provides optionality: can extend runway with revenue. Bridge round as fallback."
+        }
+      ],
+
+      "team": {
+        "size": 33,
+        "additional_hires": 4,
+        "key_additions": "Dedicated to cross-platform porting, AI/ML scaling, and marketplace operations",
+        "quarterly_burn": "$940K",
+        "total_burn": "$5.4M (cumulative across Expand phase)",
+        "source": "pathtovoxl.pdf p9"
+      }
+    }
+  ],
+
+  "milestone_timeline": {
+    "description": "Linear timeline of key milestones across all 3 phases, suitable for a Gantt-like horizontal display.",
+    "milestones": [
+      { "month": -2, "label": "Seed Round Close", "phase": 0, "icon": "💰", "status": "IN_PROGRESS" },
+      { "month": 0, "label": "Roadmap Begins", "phase": 1, "icon": "🚀", "status": "PLANNED" },
+      { "month": 1, "label": "VOXL Mini Online + Boxy Mobile Launch", "phase": 1, "icon": "📱", "status": "READY" },
+      { "month": 2, "label": "D2P Storefront Live", "phase": 1, "icon": "🏪", "status": "PLANNED" },
+      { "month": 2, "label": "Founding Creator Program Opens", "phase": 1, "icon": "🎨", "status": "PLANNED" },
+      { "month": 4, "label": "Atari Collab Drop", "phase": 1, "icon": "🕹️", "status": "CONFIRMED" },
+      { "month": 4, "label": "Sui Testnet Integration", "phase": 1, "icon": "⛓️", "status": "PLANNED" },
+      { "month": 5, "label": "Blueprint Reuse System Live", "phase": 1, "icon": "🧱", "status": "PLANNED" },
+      { "month": 6, "label": "GATE 1: Supply Proof", "phase": 1, "icon": "🚦", "status": "GATE", "gate": true },
+      { "month": 7, "label": "VOXL VR Launch (Quest)", "phase": 2, "icon": "🥽", "status": "PLANNED" },
+      { "month": 7, "label": "Home Worlds + 5 Game Modes", "phase": 2, "icon": "🏠", "status": "PLANNED" },
+      { "month": 8, "label": "Multiplayer Atlas + Marketplace Mini", "phase": 2, "icon": "🗺️", "status": "PLANNED" },
+      { "month": 10, "label": "P2P Marketplace Phase-In", "phase": 2, "icon": "🤝", "status": "PLANNED" },
+      { "month": 10, "label": "IP Partnership Content Live", "phase": 2, "icon": "🤝", "status": "EXPLORING" },
+      { "month": 11, "label": "Game Mode Remixing Enabled", "phase": 2, "icon": "🔄", "status": "PLANNED" },
+      { "month": 12, "label": "GATE 2: Demand Proof", "phase": 2, "icon": "🚦", "status": "GATE", "gate": true },
+      { "month": 13, "label": "Cross-Platform Alpha (PC + Mobile)", "phase": 3, "icon": "💻", "status": "PLANNED" },
+      { "month": 13, "label": "Sui Mainnet Marketplace", "phase": 3, "icon": "⛓️", "status": "PLANNED" },
+      { "month": 14, "label": "Boxy AI Tools + AI Gen Subscription", "phase": 3, "icon": "🤖", "status": "PLANNED" },
+      { "month": 15, "label": "Runtime Game Logic Remix", "phase": 3, "icon": "⚙️", "status": "PLANNED" },
+      { "month": 15, "label": "Server Hosting for Player Worlds", "phase": 3, "icon": "🖥️", "status": "PLANNED" },
+      { "month": 16, "label": "Ecosystem Revenue Activation", "phase": 3, "icon": "💎", "status": "PLANNED" },
+      { "month": 17, "label": "Series A Preparation", "phase": 3, "icon": "📊", "status": "PLANNED" },
+      { "month": 18, "label": "GATE 3: Market Proof", "phase": 3, "icon": "🚦", "status": "GATE", "gate": true }
+    ]
+  },
+
+  "summary_metrics_by_gate": {
+    "description": "High-level metrics progression across the three gates.",
+    "table": [
+      {
+        "metric": "DAU",
+        "gate_1": "~1K (seeding)",
+        "gate_2": "15K (target), 40K (stretch)",
+        "gate_3": "60K (target), 100K (stretch)",
+        "final_target": "100K (Expand end)"
+      },
+      {
+        "metric": "Active Creators",
+        "gate_1": "200",
+        "gate_2": "2,000",
+        "gate_3": "6,000",
+        "final_target": "6,000+"
+      },
+      {
+        "metric": "Assets Created",
+        "gate_1": "10,000",
+        "gate_2": "80,000",
+        "gate_3": "500,000",
+        "final_target": "500K"
+      },
+      {
+        "metric": "Revenue (annual run rate)",
+        "gate_1": "$36K",
+        "gate_2": "$1M",
+        "gate_3": "$3-7M",
+        "final_target": "$5M+"
+      },
+      {
+        "metric": "Revenue Mix",
+        "gate_1": "100% D2P",
+        "gate_2": "65% D2P / 35% P2P",
+        "gate_3": "45% D2P / 40% P2P / 15% Eco",
+        "final_target": "35% / 45% / 20%"
+      },
+      {
+        "metric": "Team Size",
+        "gate_1": "21",
+        "gate_2": "29",
+        "gate_3": "33",
+        "final_target": "33+"
+      },
+      {
+        "metric": "Quarterly Burn",
+        "gate_1": "$137.5K",
+        "gate_2": "$750K",
+        "gate_3": "$940K",
+        "final_target": "$940K"
+      },
+      {
+        "metric": "Platforms",
+        "gate_1": "Web + Mobile",
+        "gate_2": "Web + Mobile + VR",
+        "gate_3": "Web + Mobile + VR + PC",
+        "final_target": "All"
+      }
+    ]
+  },
+
+  "investor_takeaways": [
+    "Phase-gated execution: each phase must earn its KPIs before the next unlocks — no premature scaling",
+    "Core technical risk is already retired: VR tech demo built, web and mobile ready to ship",
+    "Cold start solved by Founding Creator Program + Atari IP collab in Phase 1",
+    "VR-first wedge strategy exploits weak competition, then expands cross-platform in Phase 3",
+    "Gate 2 has a hard retention gate (D30 ≥ 15%) — the team won't scale without product-market fit",
+    "Series A preparation begins at Month 17, backed by 12+ months of retention and revenue data",
+    "Total 18-month burn: ~$8.6M ($550K + $2.6M + $5.4M) — capital efficient for a gaming platform"
+  ],
+
+  "design_notes": {
+    "color_palette": {
+      "primary": "#1a1a2e",
+      "phase_1": "#4A90D9",
+      "phase_2": "#00D4AA",
+      "phase_3": "#9B59B6",
+      "gate_marker": "#FFD700",
+      "already_built": "#00D4AA",
+      "risk_high": "#FF6B6B",
+      "risk_medium": "#FFB347",
+      "risk_low": "#87CEEB",
+      "text": "#FFFFFF",
+      "text_secondary": "#B0B0B0",
+      "card_bg": "#16213e"
+    },
+    "fonts": {
+      "heading": "Space Grotesk",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "animations": {
+      "timeline_draw": "Horizontal line draws left to right over 1500ms",
+      "phase_bars": "Fade and slide in from left, staggered 200ms",
+      "milestones": "Pop in with subtle scale animation as timeline draws past them",
+      "gate_markers": "Pulse animation at gate positions",
+      "you_are_here": "Breathing pulse animation on current position marker",
+      "already_built": "Checkmark appear animations (already completed items)"
+    }
+  }
+}

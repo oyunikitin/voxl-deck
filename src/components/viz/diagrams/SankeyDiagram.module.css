@@ -1,0 +1,5 @@
+.nodeLabel {
+  font-family: var(--font-pixel);
+  font-size: 0.8rem;
+  fill: var(--text-secondary);
+}

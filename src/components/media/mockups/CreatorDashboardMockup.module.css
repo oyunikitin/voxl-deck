@@ -1,0 +1,315 @@
+.wrapper {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  min-height: 420px;
+  max-width: 100%;
+  background: var(--bg);
+  font-family: var(--font-body);
+  color: var(--text);
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.creatorAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-voxl-blue);
+}
+
+.creatorName {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.earningsBadge {
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: #00CC66;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* ── Stats row ── */
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  padding: 18px 20px;
+}
+
+.statCard {
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statLabel {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.statValue {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.statGreen {
+  color: #00CC66;
+}
+
+.statBlue {
+  color: var(--color-voxl-blue);
+}
+
+.statGold {
+  color: #D4A800;
+}
+
+/* ── Chart area ── */
+.chartSection {
+  padding: 0 20px 18px;
+}
+
+.chartHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.chartTitle {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.timeRangeButtons {
+  display: flex;
+  gap: 4px;
+}
+
+.timeBtn {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--muted);
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.timeBtn:hover {
+  border-color: var(--color-voxl-blue);
+  color: var(--text);
+}
+
+.timeBtnActive {
+  background: var(--color-voxl-blue);
+  color: #fff;
+  border-color: var(--color-voxl-blue);
+}
+
+.chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  height: 120px;
+  padding: 0 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.barGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+  justify-content: flex-end;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.barGroupHovered .bar {
+  filter: brightness(1.15);
+  box-shadow: 0 0 8px rgba(0, 204, 102, 0.3);
+}
+
+.bar {
+  width: 100%;
+  max-width: 48px;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(180deg, #00CC66 0%, #00994D 100%);
+  min-height: 4px;
+  transition: filter 0.15s, box-shadow 0.15s;
+}
+
+.barValue {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #00CC66;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.barValueVisible {
+  opacity: 1;
+}
+
+.chartLabels {
+  display: flex;
+  gap: 12px;
+  padding: 0 4px;
+}
+
+.barLabel {
+  flex: 1;
+  text-align: center;
+  font-size: 0.72rem;
+  color: var(--muted);
+  padding-top: 6px;
+  transition: color 0.15s, font-weight 0.15s;
+}
+
+.barLabelActive {
+  color: var(--text);
+  font-weight: 700;
+}
+
+/* ── Table section ── */
+.tableSection {
+  padding: 0 20px 18px;
+}
+
+.tableHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.tableTitle {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.sortButtons {
+  display: flex;
+  gap: 4px;
+}
+
+.sortBtn {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--muted);
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.sortBtn:hover {
+  border-color: var(--color-voxl-blue);
+  color: var(--text);
+}
+
+.sortBtnActive {
+  background: var(--color-voxl-blue);
+  color: #fff;
+  border-color: var(--color-voxl-blue);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.table th {
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  padding: 8px 10px;
+  border-bottom: 2px solid var(--border);
+}
+
+.table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.table tr {
+  transition: background 0.15s;
+}
+
+.rowHovered {
+  background: rgba(0, 140, 255, 0.04);
+}
+
+.statusLive {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 10px;
+  background: rgba(0, 204, 102, 0.12);
+  color: #00CC66;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.statusDraft {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 10px;
+  background: rgba(136, 136, 136, 0.12);
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.earningsCell {
+  color: #00CC66;
+  font-weight: 700;
+}

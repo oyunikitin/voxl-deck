@@ -1,0 +1,10 @@
+.tooltip {
+  background: var(--text);
+  color: var(--text-on-dark);
+  padding: 6px 10px;
+  border-radius: var(--radius);
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+  white-space: nowrap;
+  pointer-events: none;
+}

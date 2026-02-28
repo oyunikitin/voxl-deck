@@ -1,0 +1,29 @@
+.badge {
+  font-family: var(--font-micro);
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 99px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: inline-block;
+}
+
+.confirmed {
+  background: rgba(0, 200, 83, 0.12);
+  color: var(--color-confirmed);
+}
+
+.target {
+  background: rgba(0, 140, 255, 0.12);
+  color: var(--color-target);
+}
+
+.assumption {
+  background: rgba(255, 107, 53, 0.12);
+  color: var(--color-assumption);
+}
+
+.derived {
+  background: rgba(155, 89, 182, 0.12);
+  color: var(--color-derived);
+}

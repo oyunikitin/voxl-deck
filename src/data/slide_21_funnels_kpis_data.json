@@ -1,0 +1,738 @@
+{
+  "slide": 21,
+  "title": "Funnels + KPI Dashboard — Measuring the Machine",
+  "purpose": "Show investors that VOXL has a rigorous measurement framework for all 3 user types (Creators, Builders, Players). The 3-column funnel visualization shows where users drop off and what conversion rates drive the business. The KPI dashboard below provides the operational metrics that prove (or disprove) the flywheel thesis. The investor should think: 'This team knows exactly what to measure, what good looks like, and what to do when numbers go red.'",
+
+  "hero": {
+    "headline": "Three Funnels. Six KPIs. Zero Guesswork.",
+    "sub": "Every user type has a measurable path from signup to value creation. The dashboard below tracks the 6 metrics that determine whether the flywheel is accelerating or stalling.",
+    "source": "voxl_pitch.pdf p6, p14, p17; pathtovoxl.pdf p3-6"
+  },
+
+  "funnels": {
+    "description": "Three parallel funnels — one per persona. Each funnel has 5-6 stages with conversion rates between them. Top-of-funnel inputs are editable; all downstream numbers recompute automatically.",
+
+    "creator_funnel": {
+      "id": "creators",
+      "label": "Creators",
+      "color": "#FF6B35",
+      "icon": "paintbrush",
+      "description": "The supply-side funnel. Creators are the fuel for the flywheel. This funnel measures how efficiently we convert signups into repeat-publishing, earning creators.",
+      "top_of_funnel_default": 1000,
+      "top_of_funnel_label": "Monthly Signups (Creator Intent)",
+
+      "stages": [
+        {
+          "id": "c_signup",
+          "order": 1,
+          "label": "Signup",
+          "description": "User registers with 'I want to create' intent — via Founding Creator Program invite, Discord link, or marketplace browse-to-create CTA.",
+          "absolute_default": 1000,
+          "conversion_from_previous": null,
+          "conversion_label": null
+        },
+        {
+          "id": "c_first_build",
+          "order": 2,
+          "label": "First Build (< 5 min)",
+          "description": "User completes their first voxel creation using a blueprint template or Boxy AI assistance. The 5-minute threshold is critical — if first build takes longer, activation drops sharply.",
+          "absolute_default": 650,
+          "conversion_from_previous": 0.65,
+          "conversion_label": "65% start building within first session",
+          "benchmark": "Canva first-design completion: ~60%. Target higher due to blueprint simplicity.",
+          "improvement_levers": [
+            "Onboarding tutorial with Boxy (guided first build)",
+            "Pre-loaded template gallery on first login",
+            "Reduce friction: skip account setup, build first, register after"
+          ],
+          "source": "voxl_pitch.pdf p14 (Player to Creator in 5 Minutes)"
+        },
+        {
+          "id": "c_publish",
+          "order": 3,
+          "label": "Publish to Marketplace",
+          "description": "User lists their creation on the marketplace. This is the critical activation event — a published asset is supply. Listing should feel like 'posting on a feed', not a complex upload process.",
+          "absolute_default": 325,
+          "conversion_from_previous": 0.50,
+          "conversion_label": "50% publish their first creation",
+          "benchmark": "Etsy first-listing rate: ~30%. Target higher via one-click publish.",
+          "improvement_levers": [
+            "One-click 'Publish to Marketplace' button at end of build flow",
+            "Show estimated earnings before publish ('Assets like this earn $X/month')",
+            "Social proof: 'Join 200 creators who published this week'",
+            "Auto-generate thumbnail and description with Boxy"
+          ],
+          "source": "voxl_pitch.pdf p15 (listing feels like posting on a feed)"
+        },
+        {
+          "id": "c_first_reuse",
+          "order": 4,
+          "label": "First Reuse / Remix",
+          "description": "Someone else purchases or remixes the creator's asset. This is the first signal that their work has value in the ecosystem. Target: < 48 hours from publish to first reuse.",
+          "absolute_default": 98,
+          "conversion_from_previous": 0.30,
+          "conversion_label": "30% of published assets get reused within 30 days",
+          "benchmark": "Roblox asset reuse: ~5%. Target 6× improvement via modular voxel language.",
+          "improvement_levers": [
+            "Feature 'Newest Assets' section prominently on marketplace",
+            "'Remix This' button on every asset page",
+            "Category bounties: 'We need more vehicles!' with BYTES incentive",
+            "Notify builders when new assets match their recent search queries"
+          ],
+          "source": "slide_18_roadmap_data.json — Gate 1: 15% reuse rate target"
+        },
+        {
+          "id": "c_first_earnings",
+          "order": 5,
+          "label": "First Earnings",
+          "description": "Creator receives their first BYTES payout from a sale or cascade royalty. This is the 'magic moment' — the point where creation becomes economically rewarding. Even small amounts ($0.50) create strong retention.",
+          "absolute_default": 78,
+          "conversion_from_previous": 0.80,
+          "conversion_label": "80% of reused assets generate earnings (D2P or cascade)",
+          "benchmark": "YouTube first-monetization: ~10% of uploaders ever earn. VOXL's auto-royalty cascade dramatically increases this.",
+          "improvement_levers": [
+            "Celebratory notification: 'You just earned your first BYTES!'",
+            "Show earnings dashboard prominently in creator profile",
+            "Lower payout threshold — instant gratification over accumulated payouts"
+          ],
+          "source": "voxl_pitch.pdf p16 (Players Monetise as Fast as They Can Build)"
+        },
+        {
+          "id": "c_repeat_publish",
+          "order": 6,
+          "label": "Repeat Publish (Retained Creator)",
+          "description": "Creator publishes a second asset within 30 days. This indicates they're retained and will compound the flywheel. Repeat creators produce 5-10× more content than one-time publishers.",
+          "absolute_default": 55,
+          "conversion_from_previous": 0.70,
+          "conversion_label": "70% of earning creators publish again within 30 days",
+          "benchmark": "Etsy repeat-listing (30d): ~45%. Higher expected due to cascade income visibility.",
+          "improvement_levers": [
+            "Weekly 'earnings digest' with top-performing assets and suggestions",
+            "Remix notifications: 'Your Flame Sword was used in 5 new creations'",
+            "Creator challenges: weekly themed build competitions with prizes",
+            "Boxy AI suggests trending categories and asset gaps"
+          ]
+        }
+      ],
+
+      "funnel_summary": {
+        "overall_conversion": "5.5% (signup → retained creator)",
+        "key_insight": "The biggest drop is Publish → First Reuse (50% → 30%). Improving marketplace discovery directly improves creator retention downstream.",
+        "phase_alignment": "Phase 1 (Creator Beta) focuses entirely on this funnel. Gate 1 requires 200 retained creators."
+      }
+    },
+
+    "builder_funnel": {
+      "id": "builders",
+      "label": "Builders",
+      "color": "#4A90D9",
+      "icon": "hammer",
+      "description": "The demand-side funnel. Builders consume assets and produce worlds. This funnel measures how efficiently we convert signups into world-publishing, revenue-generating builders.",
+      "top_of_funnel_default": 500,
+      "top_of_funnel_label": "Monthly Signups (Builder Intent)",
+
+      "stages": [
+        {
+          "id": "b_signup",
+          "order": 1,
+          "label": "Signup",
+          "description": "User registers with 'I want to build a world' intent — via game jam, VR store, or Atlas browse-to-build CTA.",
+          "absolute_default": 500,
+          "conversion_from_previous": null,
+          "conversion_label": null
+        },
+        {
+          "id": "b_fork_template",
+          "order": 2,
+          "label": "Fork Template / Browse Assets",
+          "description": "User selects a world template or browses marketplace to acquire building materials. Templates reduce blank-canvas anxiety. The 'right parts' thesis: making a new world is easy when you have the right parts.",
+          "absolute_default": 350,
+          "conversion_from_previous": 0.70,
+          "conversion_label": "70% browse marketplace or fork a template",
+          "benchmark": "GitHub fork rate from explore page: ~15%. Much higher here due to curated templates.",
+          "improvement_levers": [
+            "Curated 'World Starter Kits' on the home screen",
+            "One-click 'Fork and customize' on every world template",
+            "'Build a world like this' button on Atlas world pages",
+            "Boxy suggests template based on user's interests"
+          ],
+          "source": "FAQQQ.pdf p4-5 (right parts thesis)"
+        },
+        {
+          "id": "b_publish_world",
+          "order": 3,
+          "label": "Publish World",
+          "description": "User completes and publishes their first world to the Atlas. Target: < 30 minutes from first session to first world publish. The blueprint system and game-mode templates make this achievable.",
+          "absolute_default": 140,
+          "conversion_from_previous": 0.40,
+          "conversion_label": "40% complete and publish a world",
+          "benchmark": "Roblox Studio first-publish: ~10%. Dramatically higher with pre-built assets and templates.",
+          "improvement_levers": [
+            "Auto-save and 'Publish Draft' option (reduce completion anxiety)",
+            "Minimum viable world: just 1 game mode + a few assets = publishable",
+            "Preview tool: see your world from a player's perspective before publishing",
+            "Co-op building: invite friends to help finish your world"
+          ],
+          "source": "slide_18_roadmap_data.json — Gate 2: <30 min time-to-first-publish"
+        },
+        {
+          "id": "b_100_dau",
+          "order": 4,
+          "label": "World Reaches 100 DAU",
+          "description": "The builder's world attracts its first 100 daily active players. This proves the world has enough quality/interest to sustain a community. Worlds below this threshold are typically abandoned.",
+          "absolute_default": 42,
+          "conversion_from_previous": 0.30,
+          "conversion_label": "30% of published worlds reach 100 DAU within 60 days",
+          "benchmark": "Roblox: ~5% of published experiences reach 100 concurrent. Higher for VOXL due to Atlas discovery system.",
+          "improvement_levers": [
+            "Atlas discovery algorithm boosts new worlds in first 7 days",
+            "'Featured' section for recently published worlds",
+            "Social sharing: easy link/QR to invite friends to your world",
+            "Cross-promotion: recommend related worlds at session end"
+          ]
+        },
+        {
+          "id": "b_first_revenue",
+          "order": 5,
+          "label": "First World Revenue",
+          "description": "The builder earns their first income from their world — via asset sales within the world, entry fees, or ecosystem monetization. The economic connection between building and earning is the retention hook.",
+          "absolute_default": 25,
+          "conversion_from_previous": 0.60,
+          "conversion_label": "60% of worlds with 100+ DAU generate revenue within 30 days",
+          "benchmark": "Roblox: ~20% of 100+ CCU experiences monetize. Higher for VOXL due to in-world marketplace integration.",
+          "improvement_levers": [
+            "Auto-enable marketplace in every world by default",
+            "In-world asset showcase: players see 'Buy this' tags on world objects",
+            "Builder analytics: show which assets players interact with most",
+            "Ecosystem-specific cosmetics (world badges, ranks)"
+          ],
+          "source": "voxl_pitch.pdf p20 (Ecosystem revenue)"
+        },
+        {
+          "id": "b_iterate",
+          "order": 6,
+          "label": "Iterate & Scale (Retained Builder)",
+          "description": "Builder updates their world (new content, game modes) or publishes a second world within 60 days. Retained builders are the backbone of platform content diversity.",
+          "absolute_default": 18,
+          "conversion_from_previous": 0.70,
+          "conversion_label": "70% of revenue-generating builders continue iterating",
+          "benchmark": "Roblox active developer retention (6-month): ~40%. Higher expected due to direct world revenue.",
+          "improvement_levers": [
+            "Monthly game mode drops provide new templates to integrate",
+            "Builder leaderboard: compete on world popularity metrics",
+            "Revenue milestone notifications ('Your world earned $100 this month!')",
+            "Community feedback tools: player ratings and suggestions in builder dashboard"
+          ]
+        }
+      ],
+
+      "funnel_summary": {
+        "overall_conversion": "3.6% (signup → retained builder)",
+        "key_insight": "The biggest drop is Fork Template → Publish World (70% → 40%). Reducing complexity of first world publish is the highest-leverage improvement.",
+        "phase_alignment": "Phase 2 (Builder Beta) focuses on this funnel. Gate 2 requires 500 worlds/month and <30 min time-to-first-publish."
+      }
+    },
+
+    "player_funnel": {
+      "id": "players",
+      "label": "Players",
+      "color": "#00D4AA",
+      "icon": "gamepad",
+      "description": "The demand/engagement funnel. Players consume content, drive spending, and — critically — some convert to creators, closing the flywheel loop. This funnel measures acquisition, retention, virality, and monetization.",
+      "top_of_funnel_default": 10000,
+      "top_of_funnel_label": "Monthly New Players (All Channels)",
+
+      "stages": [
+        {
+          "id": "p_join",
+          "order": 1,
+          "label": "Join / First Open",
+          "description": "User downloads and opens VOXL for the first time. Sources: Quest Store, web link, social invite, streamer referral.",
+          "absolute_default": 10000,
+          "conversion_from_previous": null,
+          "conversion_label": null
+        },
+        {
+          "id": "p_first_session",
+          "order": 2,
+          "label": "Complete First Session (> 5 min)",
+          "description": "User plays for at least 5 minutes — enough to try a game mode, explore the Atlas, or build something. Users who leave before 5 minutes rarely return.",
+          "absolute_default": 6500,
+          "conversion_from_previous": 0.65,
+          "conversion_label": "65% complete a meaningful first session",
+          "benchmark": "Mobile gaming first-session completion: ~50-60%. VR is higher due to novelty and immersion.",
+          "improvement_levers": [
+            "Instant game mode (skip menus, drop into Tag or Race immediately)",
+            "Boxy welcome tour: guided 2-minute walkthrough of core features",
+            "Performance optimization: maintain 72fps on Quest to prevent VR sickness",
+            "Social landing: join a friend's session as first action"
+          ]
+        },
+        {
+          "id": "p_d1",
+          "order": 3,
+          "label": "D1 Return",
+          "description": "User returns the day after first session. D1 retention is the strongest early predictor of long-term engagement. For VR games, 40-50% D1 is excellent.",
+          "absolute_default": 2925,
+          "conversion_from_previous": 0.45,
+          "conversion_label": "45% return on Day 1",
+          "benchmark": "Top VR games D1: 40-50% (Gorilla Tag: ~52%). Casual mobile: 25-35%.",
+          "improvement_levers": [
+            "Daily login reward (BYTES bonus)",
+            "Push notification: 'Your world was visited by 3 players!' (if they built something)",
+            "Unfinished creation reminder: 'Your castle is 60% done — come back and finish!'",
+            "Social: friend activity feed showing new worlds and creations"
+          ]
+        },
+        {
+          "id": "p_d7",
+          "order": 4,
+          "label": "D7 Return",
+          "description": "User returns 7 days after first session. D7 retention is the industry standard for product-market fit signal. >20% D7 in gaming = good. >30% = excellent.",
+          "absolute_default": 1463,
+          "conversion_from_previous": 0.50,
+          "conversion_label": "50% of D1 returners come back on D7 (22.5% overall D7)",
+          "benchmark": "Top VR games D7: 25-35%. Gorilla Tag ~30%. Casual mobile: 10-15%.",
+          "improvement_levers": [
+            "Weekly content drops (new game mode every month, events every week)",
+            "Home world progression: investment creates stickiness",
+            "Social connections: friend lists, guilds, co-op building",
+            "Marketplace browse: new assets to discover and collect"
+          ],
+          "source": "pathtovoxl.pdf p6 (Target 25% D30)"
+        },
+        {
+          "id": "p_social_invite",
+          "order": 5,
+          "label": "Social Invite Sent",
+          "description": "User invites at least one friend to VOXL. Viral loop coefficient: if > 1.0 invites per user convert, growth is self-sustaining. Target: 0.3 viral coefficient (every 3 users invite 1 new user who joins).",
+          "absolute_default": 438,
+          "conversion_from_previous": 0.30,
+          "conversion_label": "30% of D7 users send at least one invite",
+          "benchmark": "Social gaming invite rate: 15-25%. Higher for VR due to 'you have to try this' factor.",
+          "improvement_levers": [
+            "One-click social invite: share world link to WhatsApp/Discord/Twitter",
+            "Referral reward: both inviter and invitee get BYTES bonus",
+            "Co-op onboarding: 'Build together' first experience",
+            "Shareable creation clips: auto-generated short video of your build"
+          ]
+        },
+        {
+          "id": "p_spend",
+          "order": 6,
+          "label": "First Spend (BYTES Purchase)",
+          "description": "User makes their first real-money purchase of BYTES (or first D2P asset purchase with starter BYTES). This is the monetization activation event.",
+          "absolute_default": 585,
+          "conversion_from_previous": 0.40,
+          "conversion_label": "40% of D7 users spend within 30 days (8% of all D7 users)",
+          "benchmark": "F2P payer conversion: 2-5%. Higher here because assets are both cosmetics AND building tools.",
+          "improvement_levers": [
+            "Starter pack: $0.99 for 100 BYTES + 1 premium blueprint",
+            "In-context purchase prompts: 'Want to use this in your world? Buy it!'",
+            "Social gifting in multiplayer: buy gifts for co-players",
+            "First-purchase discount: 50% off first asset"
+          ],
+          "source": "voxl_pitch.pdf p17 (Revenue milestones)"
+        }
+      ],
+
+      "funnel_summary": {
+        "overall_conversion": "5.85% (join → first spend)",
+        "key_insight": "The biggest absolute drop is Join → D1 Return (65% × 45% = 29% survive). Improving first-session quality is the single highest-leverage intervention for the player funnel.",
+        "phase_alignment": "Phase 3 (Public Launch) scales this funnel to 100K+ DAU. D7 and D30 retention are the hard gates."
+      }
+    },
+
+    "cross_funnel_bridge": {
+      "title": "Player → Creator Conversion (The Flywheel Close)",
+      "description": "The most important metric across all funnels: what percentage of D7 players convert to creators (publish at least one asset or remix)? This is what drives creator density from <1% (industry) to 4-6% (VOXL target).",
+      "conversion_rate_default": 0.06,
+      "conversion_label": "6% of D7 players become creators within 30 days",
+      "target_range": "4-6%",
+      "industry_benchmark": {
+        "fortnite": "0.08%",
+        "roblox": "0.1%",
+        "voxl_target": "4-6% (40-60× improvement)"
+      },
+      "why_higher": "VOXL's active play/creation loop means every player already interacts with building blocks (Vox Boxes). The step from 'playing with blocks' to 'publishing a creation' is much smaller than the step from 'playing Roblox' to 'opening Roblox Studio'.",
+      "source": "voxl_pitch.pdf p6, FAQQQ.pdf p2-3"
+    }
+  },
+
+  "kpi_dashboard": {
+    "title": "Operational KPI Dashboard",
+    "description": "Six metric widgets tracking the operational health of the flywheel. Each widget shows current value, sparkline trend, target, and red/yellow/green status. These are the metrics the team reviews weekly.",
+
+    "metrics": [
+      {
+        "id": "kpi_reuse_rate",
+        "label": "Reuse Rate",
+        "description": "Percentage of published assets that are purchased and remixed into new creations within 30 days. This is the flywheel's ignition metric — if assets aren't reused, content doesn't compound.",
+        "unit": "%",
+        "icon": "recycle",
+        "color": "#FF6B35",
+
+        "current_value": null,
+        "current_label": "Pre-launch",
+        "sparkline_data": [null, null, null, null, null, null],
+        "sparkline_note": "No data yet — populates after marketplace launch",
+
+        "targets": {
+          "red": { "max": 0.08, "label": "< 8%", "description": "Critical: flywheel not igniting. Assets are being created but not reused." },
+          "yellow": { "min": 0.08, "max": 0.15, "label": "8-15%", "description": "Below target. Discovery or modularity issues. Run marketplace experiments." },
+          "green": { "min": 0.15, "max": 1.0, "label": "> 15%", "description": "On target. Content is compounding. Flywheel has ignition." }
+        },
+
+        "target_by_phase": {
+          "phase_1": { "target": 0.15, "gate": "Gate 1 — Supply Proof" },
+          "phase_2": { "target": 0.25, "gate": "Gate 2 — Demand Proof" },
+          "phase_3": { "target": 0.35, "gate": "Gate 3 — Market Proof" }
+        },
+
+        "instrumentation": {
+          "events_required": [
+            { "event": "asset_published", "payload": "asset_id, creator_id, category, timestamp", "trigger": "Creator clicks 'Publish'" },
+            { "event": "asset_purchased", "payload": "asset_id, buyer_id, seller_id, price_bytes, timestamp", "trigger": "Buyer completes purchase" },
+            { "event": "asset_remixed", "payload": "source_asset_id, remix_asset_id, remixer_id, timestamp", "trigger": "Remixer publishes a derivative work" },
+            { "event": "asset_placed_in_world", "payload": "asset_id, world_id, builder_id, timestamp", "trigger": "Builder places purchased asset in their world" }
+          ],
+          "calculation": "COUNT(DISTINCT assets with ≥1 remix OR ≥1 world placement within 30 days) / COUNT(DISTINCT assets published in period)",
+          "data_quality_notes": [
+            "Must distinguish genuine remixes from trivial edits (e.g., color change only). Use voxel-diff threshold: ≥10% structural change = genuine remix.",
+            "Self-remixes (creator remixing their own asset) should be excluded from reuse rate but tracked separately.",
+            "Asset placement without purchase (free starter assets) counts as reuse but should be segmented."
+          ]
+        },
+
+        "source": "slide_18_roadmap_data.json — Gate 1: 15% reuse rate"
+      },
+
+      {
+        "id": "kpi_time_to_first_reuse",
+        "label": "Time to First Reuse",
+        "description": "Median time from asset publication to first reuse (purchase, remix, or world placement). Measures marketplace discovery speed and content demand. Shorter = healthier marketplace.",
+        "unit": "hours",
+        "icon": "clock",
+        "color": "#FFB347",
+
+        "current_value": null,
+        "current_label": "Pre-launch",
+        "sparkline_data": [null, null, null, null, null, null],
+
+        "targets": {
+          "green": { "max": 48, "label": "< 48 hours", "description": "Marketplace is liquid and discoverable. Creators get fast feedback." },
+          "yellow": { "min": 48, "max": 168, "label": "48h - 7 days", "description": "Marketplace discovery needs work. Too many assets going unseen." },
+          "red": { "min": 168, "label": "> 7 days", "description": "Critical: marketplace is not functioning. Assets are buried." }
+        },
+
+        "target_by_phase": {
+          "phase_1": { "target": 48, "unit": "hours", "gate": "Gate 1" },
+          "phase_2": { "target": 24, "unit": "hours" },
+          "phase_3": { "target": 12, "unit": "hours" }
+        },
+
+        "instrumentation": {
+          "events_required": [
+            { "event": "asset_published", "payload": "asset_id, creator_id, timestamp", "trigger": "Creator publishes" },
+            { "event": "asset_first_reuse", "payload": "asset_id, first_reuse_type (purchase|remix|placement), reuser_id, timestamp", "trigger": "First non-creator interaction with asset" }
+          ],
+          "calculation": "MEDIAN(asset_first_reuse.timestamp - asset_published.timestamp) for all assets published in period that received at least 1 reuse",
+          "data_quality_notes": [
+            "Exclude assets that never get reused from median calculation (those are captured by reuse rate instead).",
+            "Segment by asset category — some categories (weapons, characters) will have faster reuse than niche categories (ambient decor).",
+            "Track 'time to first view' separately from 'time to first reuse' to distinguish discovery vs conversion problems."
+          ]
+        },
+
+        "source": "slide_18_roadmap_data.json — Gate 1: <48hr time-to-first-reuse"
+      },
+
+      {
+        "id": "kpi_time_to_first_publish",
+        "label": "Time to First Publish",
+        "description": "Median time from user signup to first published creation (asset or world). This is the 'Player to Creator in Minutes' thesis metric. Shorter = lower barrier to creation = higher creator density.",
+        "unit": "minutes",
+        "icon": "zap",
+        "color": "#4A90D9",
+
+        "current_value": null,
+        "current_label": "Pre-launch",
+        "sparkline_data": [null, null, null, null, null, null],
+
+        "targets": {
+          "green": { "max": 30, "label": "< 30 min", "description": "Creation is truly 'built in, not bolted on.' Blueprint thesis validated." },
+          "yellow": { "min": 30, "max": 120, "label": "30 min - 2 hours", "description": "Friction in creation flow. Investigate tutorial dropoff and template quality." },
+          "red": { "min": 120, "label": "> 2 hours", "description": "Critical: creation barrier too high. Approaching Roblox Studio territory." }
+        },
+
+        "target_by_phase": {
+          "phase_1": { "target": 60, "unit": "minutes", "note": "Web/mobile, lower fidelity" },
+          "phase_2": { "target": 30, "unit": "minutes", "gate": "Gate 2" },
+          "phase_3": { "target": 15, "unit": "minutes", "note": "With AI assistance improvements" }
+        },
+
+        "instrumentation": {
+          "events_required": [
+            { "event": "user_signup", "payload": "user_id, platform (web|mobile|vr), source (organic|invite|ad), timestamp", "trigger": "Account created" },
+            { "event": "editor_opened", "payload": "user_id, editor_type (asset|world), timestamp", "trigger": "User enters creation mode" },
+            { "event": "first_creation_published", "payload": "user_id, creation_type (asset|world), creation_id, timestamp", "trigger": "First publish action" }
+          ],
+          "calculation": "MEDIAN(first_creation_published.timestamp - user_signup.timestamp) for users who publish within 30 days of signup",
+          "data_quality_notes": [
+            "Segment by platform — VR users may have faster first-publish (more immersive) or slower (unfamiliar controls).",
+            "Track editor_opened separately to identify: did they try to create but give up? Or did they never try?",
+            "Exclude users who signed up purely to play (no editor_opened event) from the denominator."
+          ]
+        },
+
+        "source": "voxl_pitch.pdf p14 (Player to Creator in Minutes); slide_18 Gate 2: <30 min"
+      },
+
+      {
+        "id": "kpi_d7_retention",
+        "label": "D7 Retention",
+        "description": "Percentage of new users who return on Day 7 after first session. The industry-standard PMF signal for consumer products. For VR gaming, >25% D7 indicates strong product-market fit.",
+        "unit": "%",
+        "icon": "repeat",
+        "color": "#00D4AA",
+
+        "current_value": null,
+        "current_label": "Pre-launch",
+        "sparkline_data": [null, null, null, null, null, null],
+
+        "targets": {
+          "red": { "max": 0.12, "label": "< 12%", "description": "No PMF signal. Core experience not compelling enough. Major pivot needed." },
+          "yellow": { "min": 0.12, "max": 0.22, "label": "12-22%", "description": "Weak retention. Content quality or social features need improvement." },
+          "green": { "min": 0.22, "max": 1.0, "label": "> 22%", "description": "Strong PMF signal. Retention comparable to top VR titles." }
+        },
+
+        "target_by_phase": {
+          "phase_1": { "target": 0.15, "note": "Web/mobile only, limited content" },
+          "phase_2": { "target": 0.25, "note": "VR launch, richer content library" },
+          "phase_3": { "target": 0.35, "gate": "Gate 3 — 40% D7 target" }
+        },
+
+        "related_metrics": {
+          "d1_retention": { "target": 0.45, "label": "D1 Retention" },
+          "d30_retention": { "target": 0.25, "label": "D30 Retention", "hard_gate": true, "source": "pathtovoxl.pdf p6" },
+          "d90_retention": { "target": 0.15, "label": "D90 Retention" }
+        },
+
+        "instrumentation": {
+          "events_required": [
+            { "event": "session_start", "payload": "user_id, platform, session_id, timestamp", "trigger": "App opened / page loaded" },
+            { "event": "session_end", "payload": "user_id, session_id, duration_seconds, timestamp", "trigger": "App closed / idle timeout" },
+            { "event": "user_first_session", "payload": "user_id, timestamp", "trigger": "Derived: first session_start for user" }
+          ],
+          "calculation": "COUNT(users with session_start on day = signup_date + 7) / COUNT(users with signup_date on cohort day)",
+          "data_quality_notes": [
+            "Use calendar day, not 24-hour window — 'D7' = any session on the 7th calendar day after signup.",
+            "Segment by acquisition channel — organic vs paid users may have very different retention curves.",
+            "Track 'session quality' alongside retention: a 30-second session on D7 is weaker signal than a 20-minute session.",
+            "For VR, account for headset sharing (multiple household users on one device)."
+          ]
+        },
+
+        "source": "pathtovoxl.pdf p6 (25% D30 target); slide_18 Gate 3: 40% D7"
+      },
+
+      {
+        "id": "kpi_gmv_concentration",
+        "label": "GMV Concentration",
+        "description": "How concentrated is marketplace revenue? Measured as the share of total GMV earned by the top 10% of creators. A healthy marketplace has moderate concentration (top 10% earning 40-60% of GMV). Too concentrated (>80%) means the platform depends on a few whales. Too flat (<30%) means no one earns enough to be retained.",
+        "unit": "% (top 10% share)",
+        "icon": "bar-chart",
+        "color": "#9B59B6",
+
+        "current_value": null,
+        "current_label": "Pre-launch",
+        "sparkline_data": [null, null, null, null, null, null],
+
+        "targets": {
+          "red_high": { "min": 0.80, "label": "> 80%", "description": "Dangerous whale dependency. Platform revenue relies on <20 creators. Diversify urgently." },
+          "yellow_high": { "min": 0.60, "max": 0.80, "label": "60-80%", "description": "Slightly concentrated. Monitor for whale dependency. Boost mid-tier creator earnings." },
+          "green": { "min": 0.40, "max": 0.60, "label": "40-60%", "description": "Healthy distribution. Top creators earn well, mid-tier creators earn enough to stay." },
+          "yellow_low": { "min": 0.20, "max": 0.40, "label": "20-40%", "description": "Too flat. No one earns enough to be retained. Need more spending or higher D2P prices." },
+          "red_low": { "max": 0.20, "label": "< 20%", "description": "Revenue too diffuse. Marketplace has no winners. Content quality likely too homogeneous." }
+        },
+
+        "target_by_phase": {
+          "phase_1": { "target": "60-70%", "note": "Acceptable — Founding Creators will dominate early" },
+          "phase_2": { "target": "50-60%", "note": "Mid-tier emerging as marketplace grows" },
+          "phase_3": { "target": "40-55%", "note": "Healthy long-tail developing" }
+        },
+
+        "related_metrics": {
+          "gini_coefficient": { "target": 0.55, "range": "0.45-0.65", "description": "Gini coefficient of creator earnings. 0 = perfect equality, 1 = one creator gets everything." },
+          "median_creator_monthly_earnings": { "target": "$25", "phase_2": "$25", "phase_3": "$75", "description": "Median monthly earnings for active creators (those with ≥1 sale)" }
+        },
+
+        "instrumentation": {
+          "events_required": [
+            { "event": "transaction_completed", "payload": "transaction_id, seller_id, buyer_id, asset_id, amount_bytes, amount_usd, transaction_type (d2p|p2p|remix_royalty), timestamp", "trigger": "Payment settled" },
+            { "event": "creator_payout", "payload": "creator_id, amount_bytes, amount_usd, source_transaction_ids, period, timestamp", "trigger": "Payout processed" }
+          ],
+          "calculation": "SUM(GMV for top 10% creators by total earnings in period) / SUM(total GMV in period)",
+          "data_quality_notes": [
+            "Exclude team-created official D2P content from concentration calculations (those are platform revenue, not UGC).",
+            "Track concentration separately for D2P vs P2P vs remix royalty streams.",
+            "Monitor for 'creator consolidation' — top creators buying smaller creators' assets to resell."
+          ]
+        }
+      },
+
+      {
+        "id": "kpi_fraud_rate",
+        "label": "Fraud Rate",
+        "description": "Percentage of marketplace transactions flagged as fraudulent — including wash trading (self-transactions to inflate metrics), bot-created spam assets, plagiarized content, and price manipulation. On-chain transparency helps detection, but proactive monitoring is essential.",
+        "unit": "%",
+        "icon": "shield",
+        "color": "#E74C3C",
+
+        "current_value": null,
+        "current_label": "Pre-launch",
+        "sparkline_data": [null, null, null, null, null, null],
+
+        "targets": {
+          "green": { "max": 0.02, "label": "< 2%", "description": "Healthy. Fraud exists but is contained. Detection and prevention working." },
+          "yellow": { "min": 0.02, "max": 0.05, "label": "2-5%", "description": "Elevated. Increase detection thresholds. Review flagged accounts. May need manual review queue." },
+          "red": { "min": 0.05, "label": "> 5%", "description": "Critical: marketplace integrity compromised. Freeze suspicious accounts. Deploy emergency countermeasures." }
+        },
+
+        "target_by_phase": {
+          "phase_1": { "target": "< 3%", "note": "Small community, easier to police. Acceptable higher rate during learning." },
+          "phase_2": { "target": "< 2%", "note": "Automated detection must be in place before scale." },
+          "phase_3": { "target": "< 1%", "note": "At scale, even 1% can erode trust significantly." }
+        },
+
+        "fraud_types": [
+          { "type": "Wash Trading", "description": "Creator buys their own assets to inflate sales metrics and climb leaderboards.", "detection": "Flag transactions where buyer_id and seller_id share wallet/IP/device fingerprint." },
+          { "type": "Spam Assets", "description": "Bot accounts mass-publishing low-quality or AI-generated junk to flood marketplace.", "detection": "Voxel-complexity threshold: assets below minimum structural complexity are flagged for review." },
+          { "type": "Plagiarism / Clones", "description": "Copying another creator's asset and publishing as original (stealing royalty chain origin).", "detection": "Voxel-diff comparison: new assets compared against existing catalog. >90% match = flagged." },
+          { "type": "Price Manipulation", "description": "Artificially inflating P2P prices through coordinated buying, then dumping.", "detection": "Anomaly detection on price velocity: flag assets with >200% price increase in <24 hours." }
+        ],
+
+        "instrumentation": {
+          "events_required": [
+            { "event": "transaction_completed", "payload": "transaction_id, seller_id, buyer_id, amount, ip_hash, device_fingerprint, timestamp", "trigger": "Payment settled" },
+            { "event": "fraud_flag_raised", "payload": "transaction_id, flag_type (wash|spam|plagiarism|price_manipulation), confidence_score, timestamp", "trigger": "Automated detection or manual report" },
+            { "event": "fraud_flag_resolved", "payload": "flag_id, resolution (confirmed_fraud|false_positive|inconclusive), reviewer_id, timestamp", "trigger": "Manual review complete" },
+            { "event": "asset_similarity_scan", "payload": "asset_id, closest_match_id, similarity_score, timestamp", "trigger": "Post-publish automated scan" }
+          ],
+          "calculation": "COUNT(transactions with confirmed_fraud resolution in period) / COUNT(total transactions in period)",
+          "data_quality_notes": [
+            "Distinguish between 'flagged' rate (includes false positives) and 'confirmed fraud' rate (after review).",
+            "On-chain provenance (Sui) provides immutable creation timestamps that prevent retroactive plagiarism claims.",
+            "Track false positive rate separately — too many false flags erode creator trust.",
+            "Implement graduated penalties: warning → temporary suspension → permanent ban."
+          ]
+        },
+
+        "source": "voxl_pitch.pdf p19 (Sui on-chain economy)"
+      }
+    ]
+  },
+
+  "north_star_metrics": {
+    "title": "North Star by Phase",
+    "description": "Each phase has one north-star metric that everything else ladders up to.",
+    "phases": [
+      {
+        "phase": "Phase 1 — Creator Beta",
+        "north_star": "Reuse Rate",
+        "target": "15%",
+        "rationale": "In the supply phase, the question is: does content compound? If assets are reused, the flywheel has ignition.",
+        "source": "slide_18_roadmap_data.json — Gate 1"
+      },
+      {
+        "phase": "Phase 2 — Builder Beta",
+        "north_star": "D30 Retention",
+        "target": "25%",
+        "rationale": "In the demand phase, the question is: do players come back? If D30 hits 25%, there's product-market fit.",
+        "source": "pathtovoxl.pdf p6 (25% D30 target, hard gate)"
+      },
+      {
+        "phase": "Phase 3 — Public Launch",
+        "north_star": "Monthly GMV",
+        "target": "$500K/mo",
+        "rationale": "At scale, the question is: does the economy work? If GMV sustains, the flywheel is self-reinforcing and the business model is proven.",
+        "source": "slide_18_roadmap_data.json — Gate 3"
+      }
+    ]
+  },
+
+  "instrumentation_summary": {
+    "title": "Data Instrumentation Plan",
+    "description": "Summary of all product events that need to be tracked to power the funnels and KPI dashboard. This is the analytics foundation.",
+    "total_events": 22,
+    "event_categories": [
+      {
+        "category": "User Lifecycle",
+        "events": ["user_signup", "user_first_session", "session_start", "session_end"],
+        "count": 4,
+        "priority": "P0 — Must have at launch"
+      },
+      {
+        "category": "Creation",
+        "events": ["editor_opened", "first_creation_published", "asset_published", "asset_remixed"],
+        "count": 4,
+        "priority": "P0 — Must have at launch"
+      },
+      {
+        "category": "Marketplace",
+        "events": ["asset_purchased", "asset_placed_in_world", "asset_first_reuse", "transaction_completed"],
+        "count": 4,
+        "priority": "P0 — Must have at marketplace launch"
+      },
+      {
+        "category": "Monetization",
+        "events": ["creator_payout", "bytes_purchased", "bytes_spent", "world_publishing_fee_paid"],
+        "count": 4,
+        "priority": "P0 — Must have at D2P launch"
+      },
+      {
+        "category": "Social",
+        "events": ["invite_sent", "invite_accepted", "friend_added", "co_build_session_started"],
+        "count": 4,
+        "priority": "P1 — Required for Phase 2"
+      },
+      {
+        "category": "Trust & Safety",
+        "events": ["fraud_flag_raised", "fraud_flag_resolved", "asset_similarity_scan", "account_suspended"],
+        "count": 4,
+        "priority": "P1 — Required before P2P marketplace"
+      },
+      {
+        "category": "World Engagement",
+        "events": ["world_published", "world_visited", "world_session_duration"],
+        "count": 3,
+        "priority": "P0 — Must have at Atlas launch"
+      }
+    ],
+    "tooling_recommendation": {
+      "event_pipeline": "Sui blockchain events (on-chain transactions) + custom analytics pipeline (off-chain behavior)",
+      "warehouse": "BigQuery or ClickHouse for event aggregation",
+      "dashboarding": "Real-time dashboard (Grafana or custom) for KPI widgets, weekly cohort reports",
+      "alerting": "PagerDuty/Slack alerts when any KPI hits red threshold"
+    }
+  },
+
+  "citations": [
+    { "id": "C1", "label": "5-Min Creator", "source": "voxl_pitch.pdf p14", "quote": "With blueprints, a player can become a competent creator in 5 minutes." },
+    { "id": "C2", "label": "Listing = Posting", "source": "voxl_pitch.pdf p15", "quote": "When the barrier to creation is low, listing on the marketplace is just feels like posting on a feed." },
+    { "id": "C3", "label": "Content Compounds", "source": "voxl_pitch.pdf p14", "quote": "Every new creation becomes the blueprint for the next. Content compounds across the network." },
+    { "id": "C4", "label": "Monetise Fast", "source": "voxl_pitch.pdf p16", "quote": "Players Monetise as Fast as They Can Build." },
+    { "id": "C5", "label": "Right Parts", "source": "FAQQQ.pdf p5", "quote": "Making a new world is easy when you have the right parts." },
+    { "id": "C6", "label": "25% D30", "source": "pathtovoxl.pdf p6", "quote": "We target 25% D30 retention." },
+    { "id": "C7", "label": "40K DAU", "source": "pathtovoxl.pdf p6", "quote": "Targeting 40K DAU within the first 12 months." },
+    { "id": "C8", "label": "Revenue Milestones", "source": "voxl_pitch.pdf p17", "quote": "Launch: 2K DAU, $0.05 ARPDAU. Checkpoint: 70K DAU, $0.10 ARPDAU. Target: 500K DAU, $0.20 ARPDAU." },
+    { "id": "C9", "label": "Creator Density", "source": "voxl_pitch.pdf p6", "quote": "Creator density is still <1%. Fortnite CD=0.08%. Roblox CD=0.1%." },
+    { "id": "C10", "label": "Default Creator", "source": "voxl_pitch.pdf p15", "quote": "Each player is by default a creator." },
+    { "id": "C11", "label": "Gate 1 Reuse", "source": "slide_18_roadmap_data.json", "quote": "Gate 1 Supply Proof: 15% reuse rate target, 8% minimum, 25% stretch." },
+    { "id": "C12", "label": "Gate 1 TTFR", "source": "slide_18_roadmap_data.json", "quote": "Gate 1: Time to First Reuse — <48 hours target." },
+    { "id": "C13", "label": "Gate 2 TTP", "source": "slide_18_roadmap_data.json", "quote": "Gate 2: Time to First Publish — <30 minutes median." },
+    { "id": "C14", "label": "Gate 2 D30", "source": "slide_18_roadmap_data.json", "quote": "Gate 2: D30 Retention — 25% target. MUST hit 15% minimum (hard gate)." },
+    { "id": "C15", "label": "VR Addressable", "source": "pathtovoxl.pdf p6", "quote": "Addressable cosmetic market in VR is ~$400M annually and growing. Quest Total MAU = ~10M." },
+    { "id": "C16", "label": "Ecosystem Revenue", "source": "voxl_pitch.pdf p20", "quote": "Ecosystems within a single platform can be profitable enough to spawn entire companies. Hypixel +$3M/mo." }
+  ]
+}

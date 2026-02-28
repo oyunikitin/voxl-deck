@@ -1,0 +1,449 @@
+{
+  "slide": 8,
+  "title": "Product Walkthrough — Create / Build / Earn",
+  "purpose": "Walk the investor through the full user journey in three clean panels. This is the 'how it actually works' slide — concrete, tactile, and grounded in real UI flows. After the conceptual slides (6-7), this one shows the product is real.",
+
+  "hero": {
+    "headline": "Create. Build. Earn.",
+    "sub": "The complete player-to-creator journey in three steps. Every player walks this path — from first voxel to first sale.",
+    "source": "voxl_pitch.pdf p13-16"
+  },
+
+  "panels": [
+    {
+      "id": "create",
+      "number": 1,
+      "label": "Create",
+      "subtitle": "Make an Asset",
+      "color": "#FFD700",
+      "icon": "cube_sparkle",
+      "tagline": "From idea to blueprint in 5 minutes",
+      "description": "Build a voxel asset using Vox Boxes, add Glyphs for behavior, and publish it as a remixable blueprint on the marketplace. No code, no external tools, no export pipelines.",
+
+      "steps": [
+        {
+          "step_number": 1,
+          "label": "Build with Vox Boxes",
+          "description": "Open the in-game builder. Place voxel blocks to create your asset. Intuitive (no textures, no topology), Modular (fits with everything), Recursive (works at every scale).",
+          "ui_element": "Voxel editor canvas with palette, grid, and undo/redo",
+          "time": "5-30 min",
+          "source": "voxl_pitch.pdf p11",
+          "mockup_note": "Grid canvas with colored voxel blocks being placed. Palette bar on left showing available colors. Boxy AI assistant in bottom-right."
+        },
+        {
+          "step_number": 2,
+          "label": "Add Glyphs (Game Logic)",
+          "description": "Attach physics modifiers to your creation. Glyphs are object-specific — combining them is fun even if you don't know what you're doing. Logic glyph → behavior → system → machine → world logic.",
+          "ui_element": "Glyph panel: drag-drop icons onto voxel object",
+          "time": "Minutes",
+          "source": "voxl_pitch.pdf p12",
+          "mockup_note": "Object with glyph icons floating around it. Drag a 'fire' glyph onto a cannon. Preview shows the cannon shooting."
+        },
+        {
+          "step_number": 3,
+          "label": "Tag, License & Publish",
+          "description": "Name your creation, add tags for discoverability (medieval, vehicle, weapon, etc.), select a license preset (Open Remix / Commercial / Non-Commercial / Collector Only), set your price in Bytes, and publish. Listing feels like posting on a feed.",
+          "ui_element": "Publish form: name, tags, license dropdown, price input, 'Publish' button",
+          "time": "Instant",
+          "source": "voxl_pitch.pdf p15",
+          "mockup_note": "Clean form with asset thumbnail preview on left. Name field, tag chips, license selector (4 presets from Slide 7), price in Bytes, big green 'Publish to Marketplace' button."
+        }
+      ],
+
+      "example_output": {
+        "asset_name": "Fire Mech — Orange",
+        "creator": "carol.voxl",
+        "vox_boxes": 847,
+        "glyphs": ["walk", "grab", "fire"],
+        "license": "Commercial",
+        "price": "600 Bytes",
+        "tags": ["mech", "vehicle", "combat", "fire"]
+      },
+
+      "demo_videos": [
+        {
+          "file": "Mech Video Showcase/ORANGE2.MP4",
+          "label": "Published Asset — Orange Mech",
+          "duration": "8s",
+          "context": "Example of a completed 'Create' output"
+        },
+        {
+          "file": "Mech Video Showcase/white.MP4",
+          "label": "Published Asset — White Mech",
+          "duration": "8s",
+          "context": "Original creation before remix"
+        },
+        {
+          "file": "Mech Video Showcase/mint.MP4",
+          "label": "Published Asset — Mint Mech",
+          "duration": "8s",
+          "context": "Color remix of original"
+        },
+        {
+          "file": "Mech Video Showcase/reef.MP4",
+          "label": "Published Asset — Reef Mech",
+          "duration": "8s",
+          "context": "Derivative creation"
+        }
+      ],
+
+      "proof_points": [
+        {
+          "stat": "With blueprints, a player can become a competent creator in 5 minutes.",
+          "source": "voxl_pitch.pdf p14",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Voxels simplify creation to the basics, allowing anyone to create anything. No textures, no topology.",
+          "source": "voxl_pitch.pdf p11",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "When the barrier to creation is low, listing on the marketplace just feels like posting on a feed.",
+          "source": "voxl_pitch.pdf p15",
+          "confidence": "HIGH"
+        }
+      ],
+
+      "investor_deep_dive": {
+        "key_metric": "Time to first creation: ~5 min (vs. hours/days on Roblox/UEFN)",
+        "moat": "The voxel constraint means every creation is aesthetically coherent with every other. No Roblox 'MS Paint nightmares next to polished games' problem.",
+        "source": "Claude Roblox VS Voxl.pdf p2"
+      }
+    },
+
+    {
+      "id": "build",
+      "number": 2,
+      "label": "Build",
+      "subtitle": "Assemble a World",
+      "color": "#00CC66",
+      "icon": "world_assemble",
+      "tagline": "Fork a template, drag in assets, publish a game",
+      "description": "Compose assets into game worlds. Fork an existing blueprint, drag assets from your collection and the marketplace, add game logic with Glyphs, and publish to the Atlas. Build together in co-op.",
+
+      "steps": [
+        {
+          "step_number": 1,
+          "label": "Fork a Blueprint Template",
+          "description": "Start from a world blueprint — a pre-made template with terrain, rules, and structure. Fork it to make it yours. The blueprint is your jumping-off point, not a cage.",
+          "ui_element": "Blueprint browser: grid of world templates (racing, arena, exploration, etc.)",
+          "time": "Instant",
+          "source": "voxl_pitch.pdf p13-14",
+          "mockup_note": "Grid of blueprint cards: 'Racing World', 'PvP Arena', 'Exploration Island', 'Trading Hub'. Each with thumbnail, difficulty badge, and 'Fork' button."
+        },
+        {
+          "step_number": 2,
+          "label": "Drag Assets from Marketplace",
+          "description": "Browse the marketplace or your collection. Drag assets directly into your world. Every asset you use is tracked — if someone remixes your world, upstream creators get royalties. Jeff is at once a player and a collector of UGC.",
+          "ui_element": "Split view: world canvas (left) + asset browser panel (right) with drag-drop",
+          "time": "Minutes to hours",
+          "source": "FAQQQ.pdf p4, voxl_pitch.pdf p15",
+          "mockup_note": "Left: 3D world viewport with terrain. Right: marketplace panel showing asset cards (mechs, structures, props). Drag a mech from panel into world. Ghost preview shows placement."
+        },
+        {
+          "step_number": 3,
+          "label": "Publish to the Atlas",
+          "description": "Name your world, set game mode (Trade / Explore / Race / Fight), configure entry fee or free-to-play, and publish to the Atlas. Your world goes live immediately on the persistent world map. Atlas fees: 25 Bytes/week.",
+          "ui_element": "World publish form: name, game mode selector, entry config, Atlas placement preview",
+          "time": "Instant",
+          "source": "voxl_pitch.pdf p18",
+          "mockup_note": "Form with world name, game mode dropdown (Trade/Explore/Race/Fight), entry fee toggle, 'Publish to Atlas' button. Preview shows world tile appearing on the hex-grid Atlas map."
+        }
+      ],
+
+      "example_output": {
+        "world_name": "MechaFight Arena",
+        "creator": "eve.voxl",
+        "game_mode": "Fight",
+        "assets_used": ["Mint Mech (bob.voxl)", "Arena Blueprint (official)", "Custom Glyphs"],
+        "atlas_fee": "25 Bytes/week",
+        "entry_fee": "50 Bytes per match"
+      },
+
+      "demo_videos": [
+        {
+          "file": "VR Gameplay/build n play racer map1.mp4",
+          "label": "VR — Build & Play Racer",
+          "duration": "long",
+          "size": "314MB",
+          "context": "Full world built from assets: racing track in VR"
+        },
+        {
+          "file": "VR Gameplay/beau RTX DOJO map.mp4",
+          "label": "VR — RTX Dojo Map",
+          "duration": "long",
+          "size": "173MB",
+          "context": "Combat arena world built from voxel assets"
+        },
+        {
+          "file": "VR Gameplay/sheepsaber teaser1.mp4",
+          "label": "VR — SheepSaber Teaser",
+          "duration": "long",
+          "size": "105MB",
+          "context": "PvP game mode built on the platform"
+        },
+        {
+          "file": "Boxy AR/AR_STREET_full 2.MP4",
+          "label": "Boxy AR — Street Build",
+          "duration": "15s",
+          "context": "Building with assets in AR environment"
+        },
+        {
+          "file": "Boxy AR/FULL_04sound 2.MP4",
+          "label": "Boxy AR — Full Demo",
+          "duration": "10s",
+          "context": "Complete AR creation workflow"
+        },
+        {
+          "file": "Web experience/7400236409357889181.MP4",
+          "label": "Web — World Builder",
+          "duration": "~30s",
+          "context": "Building worlds on voxl.online"
+        },
+        {
+          "file": "Web experience/894706884179035861.MP4",
+          "label": "Web — World Builder 2",
+          "duration": "~30s",
+          "context": "Building worlds on voxl.online"
+        },
+        {
+          "file": "welcometovoxl.mp4",
+          "label": "Welcome to VOXL (Hero)",
+          "duration": "77s",
+          "context": "Full platform overview including world building"
+        }
+      ],
+
+      "proof_points": [
+        {
+          "stat": "Blueprints break things down into pieces that can be handled one by one. Just like Lego.",
+          "source": "voxl_pitch.pdf p13",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "The key step is that Jeff is at once a player and a collector of UGC. By surfing VOXL, Jeff can also find assets for his own UGC creations that can be instantly deployed.",
+          "source": "FAQQQ.pdf p4",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Worlds Emerge from Shared Creation and Competition. The Atlas is a creation economy at scale.",
+          "source": "voxl_pitch.pdf p18",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Build together in co-op. Players know they can change the world because they built it themselves.",
+          "source": "voxl_pitch.pdf p13",
+          "confidence": "HIGH"
+        }
+      ],
+
+      "investor_deep_dive": {
+        "key_metric": "Atlas world types map to proven game genres: Trade (economy), Explore (sandbox), Race (competitive), Fight (PvP)",
+        "moat": "Creation IS play. Unlike Roblox's separate Studio, VOXL's building happens inside the same runtime. This is a fundamental architectural choice that cannot be replicated without rebuilding everything.",
+        "source": "Claude Roblox VS Voxl.pdf p1"
+      }
+    },
+
+    {
+      "id": "earn",
+      "number": 3,
+      "label": "Earn",
+      "subtitle": "Revenue Flows to You",
+      "color": "#9966FF",
+      "icon": "money_flow",
+      "tagline": "Primary sales + in-game spend + downstream royalties",
+      "description": "Three revenue streams for every creator: direct sales on the marketplace, in-game spending within your worlds, and passive royalties from every downstream remix. Players monetise as fast as they can build.",
+
+      "steps": [
+        {
+          "step_number": 1,
+          "label": "Primary Sales (D2P)",
+          "description": "Sell your assets and blueprints directly to players. Custom everything: PFP Effects, Victory Emotes, Screen Animations, Faction Tags, Spawn Particles, Ringtones. Players can directly purchase unique items from creators and official builders.",
+          "ui_element": "Creator dashboard: sales chart, recent transactions, total revenue",
+          "time": "Ongoing",
+          "source": "voxl_pitch.pdf p17, p20",
+          "mockup_note": "Dashboard panel showing: Total Sales (1,247 F), This Week (+312 F, green arrow up), chart showing daily sales bar graph. List of recent sales: 'Mint Mech sold to jeff.voxl — 350 F'."
+        },
+        {
+          "step_number": 2,
+          "label": "In-Game Revenue (Ecosystems)",
+          "description": "Your Atlas worlds generate revenue from visitors: entry fees, ecosystem-specific cosmetics, ranks, packs, e-tournaments and season events. A single faction can wrap up tournaments with token gating as the backend.",
+          "ui_element": "World analytics: visitors, revenue per world, active events",
+          "time": "Ongoing",
+          "source": "voxl_pitch.pdf p18, p20",
+          "mockup_note": "World dashboard: 'MechaFight Arena' with visitor count (2,341 this week), revenue breakdown (Entry Fees: 4,200 F, Cosmetics: 1,800 F, Tournament: 3,000 F). Atlas fee deduction: -25 F/wk."
+        },
+        {
+          "step_number": 3,
+          "label": "Downstream Royalties (P2P)",
+          "description": "Every time someone remixes your asset — or remixes a remix of your asset — you earn automatically. 70% direct → 10% first parent → 5% second parent → 2.5% third parent. Long-tail royalties inspire collaborative creation. Profit could lie 3+ remixes down the road.",
+          "ui_element": "Royalty tracker: graph visualization of remix tree with flowing $ amounts",
+          "time": "Passive, forever",
+          "source": "voxl_pitch.pdf p20",
+          "mockup_note": "Mini asset graph showing your creation and all downstream remixes. Each node shows earnings. Total passive royalties counter: '+4,800 F from 190 downstream remixes'. Green dots flowing backward."
+        }
+      ],
+
+      "earnings_dashboard_mockup": {
+        "total_balance": "12,450 Bytes",
+        "breakdown": [
+          {"stream": "Direct Sales", "amount": 4200, "percentage": 34, "color": "#FFD700", "icon": "storefront"},
+          {"stream": "World Revenue", "amount": 3400, "percentage": 27, "color": "#00CC66", "icon": "globe"},
+          {"stream": "Remix Royalties", "amount": 4850, "percentage": 39, "color": "#9966FF", "icon": "cascade"}
+        ],
+        "recent_transactions": [
+          {"type": "sale", "description": "Orange Mech sold to dave.voxl", "amount": "+600 F", "time": "2 min ago"},
+          {"type": "royalty", "description": "Reef Mech (derivative) sold — royalty from dave.voxl", "amount": "+40 F", "time": "5 min ago"},
+          {"type": "world", "description": "MechaFight Arena — entry fee from player_42", "amount": "+50 F", "time": "12 min ago"},
+          {"type": "royalty", "description": "3rd-gen remix of your mech sold", "amount": "+10 F", "time": "1 hr ago"},
+          {"type": "sale", "description": "Blueprint: Japanese Bath House sold", "amount": "+250 F", "time": "3 hr ago"}
+        ],
+        "trend_chart": {
+          "period": "Last 30 days",
+          "data_note": "Show stacked area chart with 3 colors (gold/green/purple) for the 3 revenue streams growing over time"
+        }
+      },
+
+      "physical_merch_extension": {
+        "description": "Beyond digital — VOXL assets can extend to physical merchandise. Plushies, figures, and collectibles based on popular voxel creations. Additional monetization layer for top creators.",
+        "example": "Boxy plushie showcase — real physical products based on the VOXL mascot",
+        "files": [
+          {
+            "file": "Plushie Showcase/IMG_2863.JPG",
+            "label": "Boxy Plushie — Photo 1",
+            "format": "JPG",
+            "context": "Physical merch extension of digital IP"
+          },
+          {
+            "file": "Plushie Showcase/IMG_7423 2.HEIC",
+            "label": "Boxy Plushie — Photo 2",
+            "format": "HEIC",
+            "context": "Physical merch in real environment"
+          },
+          {
+            "file": "Plushie Showcase/IMG_2866.HEIC",
+            "label": "Boxy Plushie — Photo 3",
+            "format": "HEIC",
+            "context": "Physical merch detail shot"
+          }
+        ],
+        "investor_note": "Physical merch is a signal of IP strength. When players want to buy physical versions of digital creations, it validates the emotional connection to the content. This is the Minecraft/Pokemon pattern — digital-first IP that extends to physical."
+      },
+
+      "demo_videos": [
+        {
+          "file": "Mech Video Showcase/ORANGE2.MP4",
+          "label": "Earnable Asset — Orange Mech",
+          "duration": "8s",
+          "context": "This asset generates ongoing royalties"
+        }
+      ],
+
+      "proof_points": [
+        {
+          "stat": "Long-tail remix royalties inspire players to create remixable kits collaboratively to increase chance of kickback. Profit could lie 3+ remixes down the road.",
+          "source": "voxl_pitch.pdf p20",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Players Monetise as Fast as They Can Build.",
+          "source": "voxl_pitch.pdf p16",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Players create ecosystems of published multiplayer worlds on the Atlas, drawing profit from visitors through monetisation of ecosystem-specific cosmetics, ranks, packs etc.",
+          "source": "voxl_pitch.pdf p20",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Cashflow from day 1. Achievable with D2P seed content alone.",
+          "source": "voxl_pitch.pdf p17",
+          "confidence": "HIGH"
+        }
+      ],
+
+      "investor_deep_dive": {
+        "key_metric": "3 revenue streams compound: D2P (35%) + P2P (45%) + Ecosystem (20%) at target 500K DAU",
+        "revenue_milestones": [
+          {"stage": "Launch", "dau": "2K", "monthly": "$3K", "mix": "100% D2P"},
+          {"stage": "Checkpoint", "dau": "70K", "monthly": "$210K", "mix": "65% D2P + 35% P2P"},
+          {"stage": "Target", "dau": "500K", "monthly": "$3M", "mix": "35% D2P + 45% P2P + 20% Ecosystem"}
+        ],
+        "moat": "Unlike platforms where only <1% of creators earn, EVERY creator in the VOXL chain earns from remix royalties. This is the structural unlock — creator density is not capped by platform gate-keeping.",
+        "source": "voxl_pitch.pdf p17, p20"
+      }
+    }
+  ],
+
+  "journey_flow": {
+    "purpose": "A horizontal arrow connecting the 3 panels showing the complete user journey",
+    "stages": [
+      {"from": "Player", "action": "Opens builder", "to": "Create"},
+      {"from": "Create", "action": "Publishes asset", "to": "Build"},
+      {"from": "Build", "action": "Publishes world", "to": "Earn"},
+      {"from": "Earn", "action": "Reinvests earnings", "to": "Create", "note": "The flywheel: earnings fund more creation"}
+    ],
+    "time_annotation": "5 min → 30 min → Instant publish → Forever earning"
+  },
+
+  "full_video_inventory": {
+    "create_panel": [
+      {"file": "Mech Video Showcase/white.MP4", "duration": "8s"},
+      {"file": "Mech Video Showcase/mint.MP4", "duration": "8s"},
+      {"file": "Mech Video Showcase/ORANGE2.MP4", "duration": "8s"},
+      {"file": "Mech Video Showcase/reef.MP4", "duration": "8s"}
+    ],
+    "build_panel": [
+      {"file": "VR Gameplay/build n play racer map1.mp4", "size": "314MB"},
+      {"file": "VR Gameplay/beau RTX DOJO map.mp4", "size": "173MB"},
+      {"file": "VR Gameplay/sheepsaber teaser1.mp4", "size": "105MB"},
+      {"file": "Boxy AR/AR_STREET_full 2.MP4", "duration": "15s"},
+      {"file": "Boxy AR/AR_CAM_01sound 2.MP4", "duration": "12s"},
+      {"file": "Boxy AR/AR_PHONE_CALL_02 2.MP4", "duration": "10s"},
+      {"file": "Boxy AR/AR_BRIDGEsound_03 2.MP4", "duration": "13s"},
+      {"file": "Boxy AR/FULL_04sound 2.MP4", "duration": "10s"},
+      {"file": "Web experience/7400236409357889181.MP4", "duration": "~30s"},
+      {"file": "Web experience/894706884179035861.MP4", "duration": "~30s"},
+      {"file": "welcometovoxl.mp4", "duration": "77s"}
+    ],
+    "earn_panel": [
+      {"file": "Plushie Showcase/IMG_2863.JPG", "format": "JPG"},
+      {"file": "Plushie Showcase/IMG_7423 2.HEIC", "format": "HEIC"},
+      {"file": "Plushie Showcase/IMG_2866.HEIC", "format": "HEIC"}
+    ]
+  },
+
+  "competitive_context": {
+    "roblox_journey": {
+      "create": "Download Roblox Studio (separate app) → learn Lua scripting → model in Blender → import → weeks",
+      "build": "Wire models to physics + scripts → test in separate mode → publish and pray for algorithm",
+      "earn": "DevEx payout at ~25% to <1% who qualify. No remix royalties."
+    },
+    "voxl_journey": {
+      "create": "Open in-game builder → place vox boxes → add glyphs → 5 minutes",
+      "build": "Fork blueprint → drag assets from marketplace → publish to Atlas → instant",
+      "earn": "70% direct sale + 10%/5%/2.5% cascade royalties + world revenue. Everyone earns."
+    },
+    "source": "voxl_pitch.pdf p7, p13-20, Claude Roblox VS Voxl.pdf p1"
+  },
+
+  "key_quotes": [
+    {
+      "quote": "Making a new world is easy when you have the right parts. Boxy (your pet robot cat) is here to accelerate the process, helping you where needed.",
+      "source": "FAQQQ.pdf p5"
+    },
+    {
+      "quote": "Each player is by default a creator. Voxboxes make blueprints ownable, tradeable and remixable. Players use them to create worlds.",
+      "source": "voxl_pitch.pdf p15"
+    },
+    {
+      "quote": "Every new creation becomes the blueprint for the next. Content compounds across the network.",
+      "source": "voxl_pitch.pdf p14"
+    },
+    {
+      "quote": "The marketplace integrates knowledge with a motivation to build and connect, supercharging content creation and seeding more creators.",
+      "source": "voxl_pitch.pdf p16"
+    }
+  ]
+}

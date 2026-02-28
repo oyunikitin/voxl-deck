@@ -1,0 +1,78 @@
+{
+  "slide": 1,
+  "title": "Cover Page",
+  "pdf_extracted": {
+    "company_name": "VOXL",
+    "logo_style": "White blocky/voxel-style wordmark — rounded square letterforms spelling V-O-X-L",
+    "tagline": "build, share, play",
+    "footer_text": "Confidential and Proprietary. All rights reserved. Not for distribution without prior written consent.",
+    "page_number": 1,
+    "color_scheme": {
+      "background_top": "#001030 (deep navy / starry night)",
+      "background_bottom": "#0044AA (medium blue horizon)",
+      "grass": "#66CC22 (bright voxel green)",
+      "logo_text": "#FFFFFF",
+      "tagline_text": "#FFFFFF",
+      "accent_gold": "#C8A832 (mech armor gold)",
+      "accent_red": "#DD3344 (flying red vehicle)"
+    },
+    "visual_description": "Full-bleed cinematic scene: a gold/black voxel mech wielding a long lance weapon stands on rolling green grass hills under a star-filled night sky. A red voxel vehicle spins away to the right on impact. The VOXL logo and tagline float centered above the action.",
+    "typography": {
+      "logo": "Custom voxel/block typeface, very large, centered",
+      "tagline": "Monospace lowercase, medium weight, letter-spaced, centered below logo"
+    }
+  },
+  "thesis": "Dev-first UGC platform where assets compound value across games",
+  "stage": "Seed 2026",
+  "existing_extracted_assets": {
+    "cover_bg.png": "7.5 MB — 4096x2304 full background (starry sky + grass + mech scene)",
+    "cover_full_render.png": "1.9 MB — full cover page render",
+    "voxl_logo_strip.png": "80 KB — 1851x54 logo strip (white on transparent)",
+    "cover_image_2_xref19_44x36.png": "2 KB — 44x36 small icon (mech eye detail / crosshair)"
+  },
+  "video_catalog": {
+    "hero_candidate_recommended": {
+      "file": "welcometovoxl.mp4",
+      "path": "/home/oleg/dev/voxl/welcometovoxl.mp4",
+      "duration_sec": 76.7,
+      "resolution": "1920x1080",
+      "size_mb": 35,
+      "note": "Main welcome/overview video — best for trimming a 20-30s hero loop"
+    },
+    "boxy_ar": [
+      {"file": "AR_STREET_full 2.MP4", "duration_sec": 15.0, "size_mb": 20},
+      {"file": "AR_CAM_01sound 2.MP4", "duration_sec": 11.8, "size_mb": 16},
+      {"file": "AR_PHONE_CALL_02 2.MP4", "duration_sec": 10.0, "size_mb": 14},
+      {"file": "AR_BRIDGEsound_03 2.MP4", "duration_sec": 13.3, "size_mb": 5.4},
+      {"file": "FULL_04sound 2.MP4", "duration_sec": 10.0, "size_mb": 13}
+    ],
+    "mech_video_showcase": [
+      {"file": "ORANGE2.MP4", "duration_sec": 8.0, "size_mb": 11},
+      {"file": "reef.MP4", "duration_sec": 8.0, "size_mb": 12},
+      {"file": "mint.MP4", "duration_sec": 8.0, "size_mb": 13},
+      {"file": "white.MP4", "duration_sec": 8.0, "size_mb": 12}
+    ],
+    "vr_gameplay": [
+      {"file": "build n play racer map1.mp4", "size_mb": 314},
+      {"file": "beau RTX DOJO map.mp4", "size_mb": 173},
+      {"file": "sheepsaber teaser1.mp4", "size_mb": 105}
+    ],
+    "web_experience": [
+      {"file": "7400236409357889181.MP4", "size_mb": 32},
+      {"file": "894706884179035861.MP4", "size_mb": 32}
+    ]
+  },
+  "plushie_showcase": [
+    {"file": "IMG_2863.JPG", "size_kb": 642, "format": "JPEG"},
+    {"file": "IMG_7423 2.HEIC", "size_mb": 3.0, "format": "HEIC"},
+    {"file": "IMG_2866.HEIC", "size_mb": 3.4, "format": "HEIC"}
+  ],
+  "hero_video_recommendation": "Use 'welcometovoxl.mp4' — trim to first 25-30 seconds for a cinematic hero loop. Alternatively, concatenate 2-3 Mech Video Showcase clips (8s each) for a purely visual, no-audio mech montage loop.",
+  "missing_assets": [
+    "NEEDS: Isolated VOXL logo as SVG or high-res PNG on transparent background (the extracted strip is low-height 1851x54)",
+    "NEEDS: Brand color palette spec (hex values above are sampled from the slide, not official)",
+    "NEEDS: QR code or short URL for demo link (none found in PDF page 1)",
+    "NEEDS: Trimmed 20-30s hero video clip (welcometovoxl.mp4 is 77s — needs trimming)",
+    "NEEDS: Plushie JPEGs converted from HEIC for web use (2 of 3 are HEIC format)"
+  ]
+}

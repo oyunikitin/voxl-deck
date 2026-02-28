@@ -1,0 +1,82 @@
+.gantt {
+  position: relative;
+  overflow-x: auto;
+}
+
+.header {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+}
+
+.labelCol {
+  min-width: 120px;
+  flex-shrink: 0;
+  font-family: var(--font-pixel);
+  font-size: 0.85rem;
+  padding: 6px 8px;
+  color: var(--text-secondary);
+}
+
+.monthCell {
+  flex: 1;
+  min-width: 30px;
+  text-align: center;
+  font-family: var(--font-micro);
+  font-size: 0.8rem;
+  color: var(--muted);
+  padding: 6px 0;
+}
+
+.currentMonth {
+  background: rgba(0, 140, 255, 0.08);
+  color: var(--color-voxl-blue);
+  font-weight: bold;
+}
+
+.row {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+  min-height: 40px;
+}
+
+.barTrack {
+  flex: 1;
+  position: relative;
+  height: 24px;
+}
+
+.bar {
+  position: absolute;
+  top: 2px;
+  height: 20px;
+  border-radius: var(--radius);
+  opacity: 0.7;
+}
+
+.milestone {
+  position: absolute;
+  top: -4px;
+  transform: translateX(-50%);
+  font-size: 0.8rem;
+  color: var(--color-voxl-gold);
+}
+
+.nowLine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--color-break);
+  z-index: 1;
+}
+
+.nowLine::after {
+  content: 'NOW';
+  position: absolute;
+  top: -18px;
+  left: -12px;
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+  color: var(--color-break);
+}

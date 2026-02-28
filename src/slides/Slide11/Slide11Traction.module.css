@@ -1,0 +1,362 @@
+.slide {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: var(--space-2xl) 0;
+}
+
+.headline {
+  font-family: var(--font-pixel);
+  font-size: 2rem;
+  color: var(--text);
+  margin-bottom: var(--space-sm);
+}
+
+.sub {
+  font-family: var(--font-body);
+  color: var(--text-secondary);
+  max-width: 720px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.heroContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xl);
+}
+
+.heroRender {
+  width: 200px;
+  height: auto;
+  filter: drop-shadow(0 8px 24px rgba(0, 140, 255, 0.15));
+  flex-shrink: 0;
+}
+
+/* Metric cards */
+.metricsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .metricsRow {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.metricCard {
+  text-align: center;
+}
+
+.metricLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  margin-bottom: var(--space-xs);
+}
+
+.metricSubs {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: var(--space-sm);
+}
+
+.metricSubItem {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+/* Evidence gallery */
+.gallerySection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.gallerySectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  margin-bottom: var(--space-sm);
+}
+
+.galleryCategory {
+  margin-bottom: var(--space-lg);
+}
+
+.galleryCategoryLabel {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  margin-bottom: var(--space-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.categoryDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--space-md);
+}
+
+.galleryThumbnail {
+  position: relative;
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border: 1px solid var(--border);
+}
+
+.galleryThumbnail:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.thumbnailVisual {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  background: var(--surface-2);
+}
+
+.thumbnailPlayIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+}
+
+.thumbnailInfo {
+  padding: var(--space-sm);
+}
+
+.thumbnailTitle {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.thumbnailDuration {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+.thumbnailProves {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--color-confirmed);
+  margin-top: 2px;
+}
+
+.galleryTotals {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  padding: var(--space-md) 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+/* Partnerships */
+.partnershipsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.partnerName {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  margin-bottom: var(--space-xs);
+}
+
+.partnerType {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.partnerDetail {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin-top: var(--space-xs);
+}
+
+/* Timeline */
+.timelineSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.sectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+}
+
+.timeline {
+  display: flex;
+  align-items: flex-start;
+  overflow-x: auto;
+  gap: 0;
+  padding: var(--space-md) 0;
+  position: relative;
+}
+
+.timelineLine {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--border);
+}
+
+.timelineNow {
+  position: absolute;
+  top: 10px;
+  height: 22px;
+  width: 2px;
+  background: var(--color-voxl-gold);
+}
+
+.timelineItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 90px;
+  position: relative;
+  z-index: 1;
+}
+
+.timelineDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-bottom: var(--space-xs);
+}
+
+.dotCompleted {
+  background: var(--color-confirmed);
+}
+
+.dotUpcoming {
+  background: transparent;
+  border: 2px solid var(--color-voxl-gold);
+}
+
+.dotTarget {
+  background: transparent;
+  border: 2px solid var(--color-voxl-blue);
+}
+
+.timelineDate {
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+
+.timelineLabel {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: 80px;
+}
+
+/* Growth chart */
+.growthChart {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-xs);
+  height: 160px;
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.growthBar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.growthBarFill {
+  width: 100%;
+  border-radius: var(--radius) var(--radius) 0 0;
+  transition: height var(--transition-slow);
+}
+
+.growthBarLabel {
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.growthBarValue {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+/* Benchmarks */
+.benchmarksGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.benchmarkCard {
+  padding: var(--space-sm);
+}
+
+.benchmarkTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  margin-bottom: 2px;
+}
+
+.benchmarkValue {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-voxl-gold);
+}
+
+.benchmarkDetail {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+}

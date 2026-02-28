@@ -1,0 +1,215 @@
+.hero {
+  position: relative;
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-image: url('/assets/shared/background.png');
+  background-size: cover;
+  background-position: center bottom;
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* ---- Stars ---- */
+.starsLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #ffffff;
+  animation: starTwinkle 3s ease-in-out infinite;
+}
+
+/* ---- Center content ---- */
+.heroCenter {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  text-align: center;
+  animation: slideUp 1s ease 0.3s both;
+}
+
+.tagline {
+  font-family: var(--font-pixel);
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  color: var(--text-on-dark);
+  letter-spacing: 0.25em;
+  text-transform: lowercase;
+  opacity: 0;
+  animation: slideUp 0.8s ease 0.7s both;
+}
+
+.stage {
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  color: #0F0F0F;
+  letter-spacing: 0.15em;
+  opacity: 0;
+  animation: slideUp 0.6s ease 1s both;
+  background: var(--color-voxl-gold);
+  padding: 4px 16px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.confidential {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.4);
+  max-width: 420px;
+  line-height: 1.4;
+  margin-top: var(--space-lg);
+}
+
+/* ---- Video card ---- */
+.videoSection {
+  position: relative;
+  z-index: 3;
+  margin-top: var(--space-xl);
+  animation: slideUp 0.8s ease 1.2s both;
+  opacity: 0;
+}
+
+.videoCard {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 0 24px var(--color-voxl-blue);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+  width: clamp(600px, 80vw, 1000px);
+  position: relative;
+}
+
+.videoCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 36px var(--color-voxl-blue);
+}
+
+.muteBtn {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  z-index: 4;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition-fast);
+}
+
+.muteBtn:hover {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+/* ---- Mode floating cards ---- */
+.modeCard {
+  position: relative;
+  z-index: 4;
+  margin-top: var(--space-xl);
+  max-width: 400px;
+  backdrop-filter: blur(12px);
+  background: rgba(245, 245, 245, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg) var(--space-xl);
+  color: var(--text-on-dark);
+  text-align: center;
+  animation: slideUp 0.6s ease 1.4s both;
+  opacity: 0;
+}
+
+.modeCardTitle {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  margin-bottom: var(--space-sm);
+  color: var(--color-voxl-gold);
+}
+
+.modeCardBody {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.5;
+  margin-bottom: var(--space-md);
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: var(--space-sm) var(--space-lg);
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  border-radius: var(--radius);
+  background: var(--color-voxl-blue);
+  color: #fff;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.ctaButton:hover {
+  background: #006acc;
+  transform: translateY(-1px);
+}
+
+.presenterCta {
+  composes: ctaButton;
+  font-size: 1.1rem;
+  padding: var(--space-md) var(--space-2xl);
+  animation: pulse 2s ease-in-out infinite;
+  margin-top: var(--space-xl);
+}
+
+/* ---- Scanline on hero ---- */
+.scanline {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ---- Render decoration ---- */
+.renderDecoration {
+  position: absolute;
+  bottom: 60px;
+  right: 40px;
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.renderImg {
+  width: 180px;
+  height: auto;
+  filter: drop-shadow(0 4px 24px rgba(0, 140, 255, 0.3));
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .videoCard {
+    width: 90vw;
+  }
+
+  .modeCard {
+    max-width: 90vw;
+  }
+}

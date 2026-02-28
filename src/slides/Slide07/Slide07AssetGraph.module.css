@@ -1,0 +1,353 @@
+.slide {
+  background: var(--bg);
+}
+
+/* ---- Hero ---- */
+.heroSection {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.heroHeadline {
+  font-family: var(--font-pixel);
+  font-size: clamp(1.8rem, 4vw, 3.5rem);
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.heroSub {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* ---- Graph Canvas ---- */
+.graphSection {
+  position: relative;
+  margin-bottom: var(--space-2xl);
+}
+
+.graphCanvas {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.genLabels {
+  display: flex;
+  justify-content: space-around;
+  padding: var(--space-sm) var(--space-lg) 0;
+}
+
+.genLabel {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.graphHint {
+  text-align: center;
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  padding: var(--space-xs) 0 var(--space-sm);
+}
+
+/* ---- Inspector Panel ---- */
+.inspectorOverlay {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 340px;
+  height: 100vh;
+  background: var(--bg);
+  border-left: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  z-index: 200;
+  transform: translateX(0);
+  transition: transform var(--transition-base);
+  overflow-y: auto;
+  padding: var(--space-lg);
+}
+
+.inspectorClose {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.inspectorClose:hover {
+  color: var(--text);
+}
+
+.inspectorTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.inspectorField {
+  margin-bottom: var(--space-sm);
+}
+
+.inspectorLabel {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.inspectorValue {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.inspectorBadge {
+  display: inline-block;
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  padding: 2px 8px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+/* ---- Revenue Simulator ---- */
+.simulatorSection {
+  margin-bottom: var(--space-2xl);
+}
+
+.simulatorTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  margin-bottom: var(--space-lg);
+}
+
+.simulatorControls {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: var(--space-lg);
+}
+
+.simulatorSelect {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.payoutBars {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.payoutRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.payoutLabel {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text);
+  min-width: 200px;
+}
+
+.payoutBarOuter {
+  flex: 1;
+  height: 28px;
+  background: var(--surface-2);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.payoutBarInner {
+  height: 100%;
+  border-radius: var(--radius);
+  transition: width 0.5s ease;
+  display: flex;
+  align-items: center;
+  padding-left: var(--space-sm);
+}
+
+.payoutPct {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.payoutAmount {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+  min-width: 80px;
+  text-align: right;
+}
+
+.animateBtn {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--color-voxl-blue);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  margin-top: var(--space-md);
+  transition: background var(--transition-fast);
+}
+
+.animateBtn:hover {
+  background: #006ACC;
+}
+
+.payoutTotal {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-top: var(--space-md);
+  padding-top: var(--space-sm);
+  border-top: 2px solid var(--border);
+}
+
+/* ---- Compound Earnings Chart ---- */
+.chartSection {
+  margin-bottom: var(--space-2xl);
+}
+
+.chartTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  margin-bottom: var(--space-lg);
+}
+
+.chartAnnotation {
+  text-align: center;
+  margin-top: var(--space-md);
+}
+
+.chartBadge {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: #00CC66;
+  background: rgba(0, 204, 102, 0.1);
+  padding: var(--space-xs) var(--space-lg);
+  border-radius: var(--radius-xl);
+  border: 2px solid #00CC66;
+}
+
+/* ---- License Presets ---- */
+.licensesSection {
+  margin-bottom: var(--space-2xl);
+}
+
+.licensesTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  margin-bottom: var(--space-lg);
+}
+
+.licensesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.licenseCard {
+  text-align: center;
+  cursor: pointer;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.licenseCard:hover {
+  transform: translateY(-2px);
+}
+
+.licenseCardSelected {
+  composes: licenseCard;
+  box-shadow: var(--shadow-lg);
+}
+
+.licenseIcon {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-xs);
+}
+
+.licenseName {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: var(--space-xs);
+}
+
+.licenseDesc {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.3;
+}
+
+.licensePerms {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-sm) 0 0;
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* ---- Competitive Table ---- */
+.competitiveSection {
+  margin-bottom: var(--space-lg);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .licensesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .simulatorControls {
+    flex-direction: column;
+  }
+
+  .payoutLabel {
+    min-width: 140px;
+  }
+
+  .inspectorOverlay {
+    width: 100%;
+    height: 60vh;
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-left: none;
+    border-top: 1px solid var(--border);
+  }
+}

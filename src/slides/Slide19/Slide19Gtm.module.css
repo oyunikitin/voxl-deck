@@ -1,0 +1,451 @@
+.slide {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: var(--space-xl) 0;
+}
+
+.headline {
+  font-family: var(--font-pixel);
+  font-size: 2.2rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.sub {
+  font-family: var(--font-body);
+  color: var(--muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Beachhead Selector */
+.sectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.wedgeGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+@media (max-width: 768px) {
+  .wedgeGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wedgeCard {
+  padding: var(--space-lg);
+  cursor: pointer;
+  transition: opacity var(--transition-base), box-shadow var(--transition-base);
+}
+
+.wedgeCardChosen {
+  border-left-color: var(--color-voxl-gold) !important;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.wedgeCardUnchosen {
+  opacity: 0.5;
+}
+
+.wedgeCardUnchosen:hover {
+  opacity: 0.75;
+}
+
+.wedgeLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+  margin: 0 0 var(--space-xs);
+}
+
+.wedgeTagline {
+  font-family: var(--font-body);
+  color: var(--muted);
+  font-size: 1rem;
+  margin: 0 0 var(--space-sm);
+}
+
+.chosenBadge {
+  display: inline-block;
+  background: var(--color-voxl-gold);
+  color: var(--text);
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-top: var(--space-xs);
+}
+
+.whyNot {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin-top: var(--space-sm);
+  font-style: italic;
+}
+
+/* Domino Sequence */
+.dominoSection {
+  padding: var(--space-lg) 0;
+}
+
+.flywheelClose {
+  text-align: center;
+  margin-top: var(--space-lg);
+  padding: var(--space-md);
+  border: 1px dashed var(--color-voxl-gold);
+  border-radius: var(--radius);
+  background: rgba(255, 215, 0, 0.04);
+}
+
+.flywheelCloseLabel {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.densityGrid {
+  display: flex;
+  gap: var(--space-lg);
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: var(--space-sm);
+}
+
+.densityItem {
+  text-align: center;
+}
+
+.densityValue {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  display: block;
+}
+
+.densityLabel {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  display: block;
+}
+
+/* Strategy Card */
+.strategySection {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-xl);
+}
+
+.strategyTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  color: var(--text);
+  margin: 0 0 var(--space-lg);
+}
+
+.strategyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+@media (max-width: 768px) {
+  .strategyGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.personaCard {
+  grid-column: 1 / -1;
+}
+
+.personaTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+  margin: 0 0 var(--space-xs);
+}
+
+.personaDesc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-sm);
+  line-height: 1.5;
+}
+
+.personaInsight {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-voxl-blue);
+  margin: 0;
+  padding: var(--space-sm);
+  background: rgba(0, 140, 255, 0.06);
+  border-radius: var(--radius);
+}
+
+.channelList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.channelItem {
+  padding: var(--space-sm);
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+.channelName {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.channelTactic {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.channelCost {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--color-assumption);
+  margin-top: 2px;
+}
+
+.subCardTitle {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.activationMetric {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text);
+  margin: 0 0 var(--space-xs);
+}
+
+.activationTime {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--color-confirmed);
+}
+
+.retentionList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.retentionItem {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  padding-left: var(--space-md);
+  position: relative;
+}
+
+.retentionItem::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-confirmed);
+}
+
+.monetizationGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.monColumn h5 {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin: 0 0 var(--space-xs);
+}
+
+.monItem {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin: 0 0 2px;
+}
+
+/* Why This Order */
+.whySection {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-xl);
+}
+
+.qaList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.qaItem {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.qaQuestion {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text);
+  padding: var(--space-md);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background: var(--surface);
+  border: none;
+  width: 100%;
+  text-align: left;
+}
+
+.qaQuestion:hover {
+  background: var(--surface-2);
+}
+
+.qaArrow {
+  transition: transform var(--transition-fast);
+  font-size: 1.05rem;
+}
+
+.qaArrowOpen {
+  transform: rotate(90deg);
+}
+
+.qaAnswer {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  padding: 0 var(--space-md) var(--space-md);
+  line-height: 1.6;
+}
+
+/* Channel Mix Table */
+.channelTable {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-xl);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+.table th {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  text-align: left;
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 2px solid var(--border);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.table td {
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.typeBadge {
+  display: inline-block;
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: white;
+}
+
+/* Cold Start Risks */
+.risksSection {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-xl);
+}
+
+.risksGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .risksGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.riskCard {
+  padding: var(--space-md);
+}
+
+.riskProbability {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: var(--space-sm);
+  color: white;
+}
+
+.riskTitle {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.riskLabel {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin: var(--space-sm) 0 var(--space-xs);
+}
+
+.riskText {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}

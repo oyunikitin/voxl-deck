@@ -1,0 +1,6 @@
+.bar {
+  width: 40px;
+  height: 4px;
+  background: var(--color-voxl-gold);
+  border-radius: 2px;
+}

@@ -1,0 +1,800 @@
+{
+  "slide": 22,
+  "title": "Team + The Ask + Use of Funds — Let's Build This Together",
+  "purpose": "The final slide. This is the last impression investors take away. It answers three questions: (1) Who is building this? — showcase the team across 4 functional areas with roles, credentials, and growth plan. (2) How much do you need? — $10M seed round with clear runway math. (3) Where does the money go? — 3 transparent buckets with deliverables and timelines. End with a strong CTA that makes the investor want to schedule the next meeting.",
+
+  "hero": {
+    "headline": "The Team Behind the Compound Creator Economy",
+    "sub": "21 builders today. 33 by Expand. Every dollar mapped to a deliverable. Every hire mapped to a milestone.",
+    "source": "pathtovoxl.pdf p2, p5, p7-9"
+  },
+
+  "team": {
+    "description": "Team organized by 4 functional areas. Each area shows current headcount, planned hires by phase, and key credentials. Team member cards include role, salary band, phase joined, and functional area.",
+
+    "current_headcount": 11,
+    "seed_headcount": 21,
+    "wedge_headcount": 29,
+    "expand_headcount": 33,
+    "source": "pathtovoxl.pdf p5 (Seed), p7 (Wedge), p8 (2nd Round), p9 (Expand)",
+
+    "functional_areas": [
+      {
+        "id": "platform_engine",
+        "label": "Platform / Engine",
+        "color": "#4A90D9",
+        "icon": "cpu",
+        "description": "Core voxel engine, VR runtime, multiplayer networking, rendering pipeline, tools/systems. This is the foundation — everything else depends on the engine being fast, stable, and extensible.",
+        "seed_headcount": 7,
+        "wedge_additions": 3,
+        "expand_additions": 4,
+        "total_by_expand": 14,
+        "key_deliverables": [
+          "60 FPS voxel rendering in VR (Quest 3)",
+          "Sub-100ms multiplayer sync (16+ concurrent)",
+          "Blueprint fork/remix pipeline",
+          "Boxy AI voxel generation integration",
+          "Cross-platform runtime (VR → mobile → web)"
+        ],
+        "roles": [
+          {
+            "title": "Lead Engineer",
+            "salary_range": "$135K–$180K",
+            "phase": "Seed",
+            "status": "current",
+            "description": "Architecture lead. Owns engine roadmap, code review, and technical debt prioritization.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Multiplayer / Networking Engineer",
+            "salary_range": "$110K–$160K",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Real-time sync, lobby systems, concurrent player management. Critical for social VR experience.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Gameplay Engineer (×2)",
+            "salary_range": "$95K–$130K each",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Game mode logic, player interactions, physics, scoring systems. Build the experiences that keep players coming back.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Technical Artist",
+            "salary_range": "$110K–$150K",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Shader development, VFX pipeline, voxel art tooling. Bridge between art and engineering.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Game Designer",
+            "salary_range": "$100K–$150K",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Core loop design, progression systems, economy balancing. Ensures the 'fun' is measurable and repeatable.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "UI/UX Designer",
+            "salary_range": "$100K–$150K",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "VR interface design, spatial UI, onboarding flows. Making complex creation feel intuitive in 3D.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Rendering Engineer",
+            "salary_range": "$100K–$150K",
+            "phase": "Wedge",
+            "status": "planned",
+            "description": "GPU optimization, LOD systems, voxel rendering performance. Critical for Quest 3 performance targets.",
+            "source": "pathtovoxl.pdf p7"
+          },
+          {
+            "title": "Game Designer (Wedge)",
+            "salary_range": "$100K–$160K",
+            "phase": "Wedge",
+            "status": "planned",
+            "description": "Second game designer for expanded game mode library and creator tooling UX.",
+            "source": "pathtovoxl.pdf p7"
+          },
+          {
+            "title": "UI/UX Designer (Wedge)",
+            "salary_range": "$100K–$135K",
+            "phase": "Wedge",
+            "status": "planned",
+            "description": "Mobile + web UI, marketplace UX, cross-platform design consistency.",
+            "source": "pathtovoxl.pdf p7"
+          },
+          {
+            "title": "Tools / Systems Engineer",
+            "salary_range": "$100K–$140K",
+            "phase": "Expand (2nd Round)",
+            "status": "planned",
+            "description": "Internal tooling, build pipeline, developer productivity. Accelerates the entire team.",
+            "source": "pathtovoxl.pdf p8"
+          },
+          {
+            "title": "Animation / Character Engineer",
+            "salary_range": "$85K–$110K",
+            "phase": "Expand (2nd Round)",
+            "status": "planned",
+            "description": "Character rigging, animation systems, avatar customization pipeline.",
+            "source": "pathtovoxl.pdf p8"
+          },
+          {
+            "title": "Engine Engineer",
+            "salary_range": "$110K–$155K",
+            "phase": "Expand (2nd Round)",
+            "status": "planned",
+            "description": "Low-level engine optimization, cross-platform abstraction, memory management.",
+            "source": "pathtovoxl.pdf p8"
+          },
+          {
+            "title": "Audio Engineer",
+            "salary_range": "$95K–$100K",
+            "phase": "Expand (2nd Round)",
+            "status": "planned",
+            "description": "Spatial audio, sound design systems, procedural audio for voxel worlds.",
+            "source": "pathtovoxl.pdf p8"
+          },
+          {
+            "title": "Gameplay Engineer (Expand)",
+            "salary_range": "$95K–$130K",
+            "phase": "Expand (2nd Round)",
+            "status": "planned",
+            "description": "Third gameplay engineer for cross-platform game modes and community-requested features.",
+            "source": "pathtovoxl.pdf p8"
+          }
+        ]
+      },
+      {
+        "id": "marketplace_econ",
+        "label": "Marketplace / Economy",
+        "color": "#27AE60",
+        "icon": "store",
+        "description": "Backend infrastructure, marketplace systems, Sui blockchain integration, payment processing, VOXL token economics. This area powers the revenue engine and the creator economy.",
+        "seed_headcount": 5,
+        "wedge_additions": 0,
+        "expand_additions": 1,
+        "total_by_expand": 6,
+        "key_deliverables": [
+          "Sui-integrated marketplace (list, buy, remix)",
+          "Royalty cascade smart contracts (70→10→5→2.5%)",
+          "BYTES token economy + staking",
+          "Payment rails (fiat on-ramp via MoonPay/similar)",
+          "Creator analytics dashboard",
+          "DevOps / infrastructure scaling"
+        ],
+        "roles": [
+          {
+            "title": "Fullstack Developer (×2)",
+            "salary_range": "$110K–$150K each",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Marketplace frontend + API. React/Next.js + Node.js. Owns creator dashboard, listing flows, and discovery.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Backend Developer",
+            "salary_range": "$110K–$150K",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Core API, database architecture, Sui blockchain integration, payment processing, real-time event pipeline.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "React Native Developer (×2)",
+            "salary_range": "$60K–$80K each",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Mobile companion app — marketplace browsing, notifications, social features, inventory management.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "DevOps Engineer",
+            "salary_range": "$100K–$160K",
+            "phase": "Expand (2nd Round)",
+            "status": "planned",
+            "description": "Infrastructure scaling, CI/CD, monitoring, cost optimization. Critical as DAU scales from 40K to 100K+.",
+            "source": "pathtovoxl.pdf p8"
+          }
+        ]
+      },
+      {
+        "id": "trust_safety",
+        "label": "Trust & Safety",
+        "color": "#E74C3C",
+        "icon": "shield",
+        "description": "On-chain provenance, content moderation, fraud detection, IP protection infrastructure. Essential for creator trust and partnership readiness (Meta, Sony, Atari require robust T&S).",
+        "seed_headcount": 0,
+        "wedge_additions": 3,
+        "expand_additions": 0,
+        "total_by_expand": 3,
+        "note": "Trust & Safety is initially handled by the ML team (Wedge phase) plus shared backend responsibilities. Dedicated T&S ops hire planned for post-Series A.",
+        "key_deliverables": [
+          "On-chain provenance tracking (every remix traced to origin)",
+          "Automated content moderation (ML-based + human review queue)",
+          "Fraud detection on marketplace transactions",
+          "IP partnership infrastructure (Atari asset licensing pipeline)",
+          "DMCA/takedown workflow",
+          "Child safety compliance (COPPA, age gating)"
+        ],
+        "roles": [
+          {
+            "title": "Generative ML Engineer (×2)",
+            "salary_range": "$100K–$150K each",
+            "phase": "Wedge",
+            "status": "planned",
+            "description": "Boxy AI model training, voxel generation, content classification. Dual role: powers AI creation AND content moderation pipeline.",
+            "source": "pathtovoxl.pdf p7"
+          },
+          {
+            "title": "Lead ML / Representation Engineer",
+            "salary_range": "$120K–$175K",
+            "phase": "Wedge",
+            "status": "planned",
+            "description": "ML architecture lead. Owns Boxy model, representation learning for asset similarity/provenance, fraud detection models.",
+            "source": "pathtovoxl.pdf p7"
+          }
+        ]
+      },
+      {
+        "id": "growth_community",
+        "label": "Growth / Community",
+        "color": "#F39C12",
+        "icon": "megaphone",
+        "description": "Content marketing, community management, creator programs, partnerships, and distribution. This area drives top-of-funnel and creator retention.",
+        "seed_headcount": 5,
+        "wedge_additions": 1,
+        "expand_additions": 0,
+        "total_by_expand": 6,
+        "key_deliverables": [
+          "Founding Creator Program (200 creators, $2K grants)",
+          "Atari collaboration content (licensed voxel assets)",
+          "TikTok/YouTube content pipeline (3–5 posts/week)",
+          "Discord community management (5K→50K members)",
+          "Game jam sponsorships (quarterly)",
+          "Influencer partnership program"
+        ],
+        "roles": [
+          {
+            "title": "Social Media Manager",
+            "salary_range": "$60K",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Owns TikTok, YouTube, Twitter/X presence. Content calendar, engagement metrics, trend monitoring.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Pixel Artist",
+            "salary_range": "$60K",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Creates voxel art for marketing, social media, and template library. Visual identity of the brand.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Content Creator (×2)",
+            "salary_range": "$50K each",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "In-house video production, gameplay captures, tutorial content. Demonstrates what's possible on the platform.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Music / Audio Producer",
+            "salary_range": "$90K",
+            "phase": "Seed",
+            "status": "new_hire",
+            "description": "Original soundtrack, sound effects library, audio branding. Also supports in-game audio content.",
+            "source": "pathtovoxl.pdf p5"
+          },
+          {
+            "title": "Blender Animator",
+            "salary_range": "$55K–$80K",
+            "phase": "Seed + Wedge",
+            "status": "current + planned",
+            "description": "3D animation for trailers, marketing, and in-game cinematics. One at Seed, second added at Wedge.",
+            "source": "pathtovoxl.pdf p5, p7"
+          }
+        ]
+      }
+    ],
+
+    "team_scaling_timeline": {
+      "description": "Headcount progression across 3 phases. Each phase has a hiring trigger tied to milestone achievement, not just calendar date.",
+      "phases": [
+        {
+          "phase": "Seed",
+          "period": "2026",
+          "headcount": 21,
+          "breakdown": "10 current + 11 new hires",
+          "quarterly_burn": "$137.5K",
+          "total_phase_burn": "$550K",
+          "hiring_trigger": "Close $10M seed round",
+          "key_milestone": "MVP live on Quest 3, 5K DAU, marketplace operational",
+          "source": "pathtovoxl.pdf p4-5"
+        },
+        {
+          "phase": "Wedge",
+          "period": "2026–2027",
+          "headcount": 29,
+          "breakdown": "21 Seed + 7 new hires + 1 additional Blender Animator",
+          "quarterly_burn": "$750K",
+          "total_phase_burn": "$2.6M",
+          "hiring_trigger": "5K DAU achieved + marketplace GMV > $50K/month",
+          "key_milestone": "40K DAU, 25% D30 retention, VR wedge established, ML team operational",
+          "source": "pathtovoxl.pdf p6-7"
+        },
+        {
+          "phase": "Expand (2nd Round Hiring)",
+          "period": "Late 2027–2028",
+          "headcount": 33,
+          "breakdown": "27 Wedge + 6 new hires",
+          "quarterly_burn": "$940K",
+          "total_phase_burn": "$5.4M",
+          "hiring_trigger": "40K DAU + D30 > 25% + GMV > $200K/month",
+          "key_milestone": "100K DAU, cross-platform live, $3–7M annual revenue, Series A ready",
+          "source": "pathtovoxl.pdf p8-9"
+        }
+      ],
+      "source": "pathtovoxl.pdf p2-9"
+    }
+  },
+
+  "the_ask": {
+    "headline": "$10M Seed Round",
+    "sub": "Hit Wedge traction and accelerate toward Series A.",
+    "amount": 10000000,
+    "round_type": "Seed",
+    "purpose": "Fund team scaling from 11 → 33, build core platform + marketplace, establish VR wedge with 40K DAU, and generate $3–7M annual revenue by Expand phase.",
+
+    "runway_calculation": {
+      "description": "Conservative runway math based on phased hiring — not all $10M spent at once. Team ramps with milestones, not calendar dates.",
+      "seed_phase_burn": 550000,
+      "wedge_phase_burn": 2600000,
+      "expand_entry_burn": 5400000,
+      "total_through_expand_entry": 8550000,
+      "remaining_buffer": 1450000,
+      "estimated_runway_months": 24,
+      "runway_note": "24 months to Expand entry. Buffer covers 1.5 additional quarters. Revenue ($3–7M/yr at Expand) extends runway further or demonstrates Series A readiness.",
+      "source": "pathtovoxl.pdf p4 ($550K), p6 ($2.6M), p9 ($5.4M)"
+    },
+
+    "milestones_to_series_a": [
+      {
+        "milestone": "5K DAU on Quest 3",
+        "timeline": "Month 6–8",
+        "phase": "Seed",
+        "description": "VR-native MVP live with 5K daily active users. Marketplace operational with 1K+ listed assets."
+      },
+      {
+        "milestone": "40K DAU + 25% D30 Retention",
+        "timeline": "Month 12–14",
+        "phase": "Wedge",
+        "description": "VR wedge established. Creator density > 4%. Marketplace GMV > $200K/month. ML team shipping Boxy v2."
+      },
+      {
+        "milestone": "100K DAU + $3–7M Annual Revenue",
+        "timeline": "Month 18–24",
+        "phase": "Expand",
+        "description": "Cross-platform live (VR + mobile + web). Revenue run rate demonstrates product-market fit. Series A ready."
+      }
+    ],
+
+    "source": "pathtovoxl.pdf p2 (Exec Summary: '$10M seed'), p4 (Seed phase), p6 (Wedge), p9 (Expand)"
+  },
+
+  "use_of_funds": {
+    "description": "Three transparent buckets. Each dollar mapped to a deliverable. Investors can see exactly where their money goes and what it produces.",
+
+    "buckets": [
+      {
+        "id": "product_studio",
+        "label": "Product / Studio / Runtime / Asset Graph",
+        "percentage": 60,
+        "amount": 6000000,
+        "color": "#4A90D9",
+        "icon": "code",
+        "description": "The core platform. Everything the user touches — voxel engine, VR runtime, multiplayer, game modes, Boxy AI, marketplace infrastructure, mobile app.",
+        "key_deliverables": [
+          "Voxel engine with 60 FPS VR rendering (Quest 3)",
+          "Multiplayer infrastructure (16+ concurrent, sub-100ms sync)",
+          "Blueprint system + fork/remix pipeline",
+          "Boxy AI voxel generation (text/voice → 3D)",
+          "Sui-integrated marketplace (list, buy, remix, royalties)",
+          "Mobile companion app (React Native)",
+          "Creator analytics dashboard",
+          "5 launch game modes (build, battle, race, puzzle, social)"
+        ],
+        "team_allocation": "Platform/Engine (14) + Marketplace/Econ (6) = 20 roles",
+        "timeline": "Continuous across all 3 phases. Engine first (Seed), marketplace + ML (Wedge), cross-platform + scale (Expand).",
+        "source": "pathtovoxl.pdf p4-9; voxl_pitch.pdf p6-8, p13-16"
+      },
+      {
+        "id": "trust_safety_ip",
+        "label": "Trust & Safety + IP + Moderation",
+        "percentage": 15,
+        "amount": 1500000,
+        "color": "#E74C3C",
+        "icon": "shield-check",
+        "description": "On-chain provenance, content moderation, fraud detection, IP partnership infrastructure. This is what makes VOXL partnership-ready (Meta, Sony, Atari all require robust T&S).",
+        "key_deliverables": [
+          "On-chain provenance tracking (Sui — every remix traced)",
+          "ML-powered content moderation pipeline",
+          "Marketplace fraud detection system",
+          "IP licensing infrastructure (Atari collab pipeline)",
+          "DMCA/takedown workflow automation",
+          "Child safety compliance (COPPA, age gating)",
+          "Creator dispute resolution system"
+        ],
+        "team_allocation": "ML Team (3 — Wedge) + shared Backend/DevOps support",
+        "timeline": "Foundation in Seed (Sui integration), ML pipeline in Wedge, full automation in Expand.",
+        "source": "voxl_pitch.pdf p17-19 (Value Flows, Atlas, Web3); FAQQQ.pdf p6-7 (AI/Boxy, Evolution)"
+      },
+      {
+        "id": "gtm_creator_program",
+        "label": "GTM: Creator Program + Templates + Discovery",
+        "percentage": 25,
+        "amount": 2500000,
+        "color": "#F39C12",
+        "icon": "rocket",
+        "description": "Go-to-market execution. Founding Creator Program, content marketing, community management, partnership activations, and discovery systems. This is what fills the top of all 3 funnels.",
+        "key_deliverables": [
+          "Founding Creator Program (200 creators, $2K grants each = $400K)",
+          "Atari collaboration content launch",
+          "Content pipeline: 3–5 TikTok/YouTube posts per week",
+          "Discord community scaling (5K → 50K members)",
+          "Quarterly game jam sponsorships ($50K/quarter)",
+          "Influencer partnership program (10 VR creators)",
+          "Template library (500+ starter blueprints)",
+          "Discovery algorithm + trending/featured curation"
+        ],
+        "team_allocation": "Growth/Community (6) + React Native App team for distribution",
+        "timeline": "Creator Program launches Month 1 (Seed). Content pipeline ramps through Wedge. Discovery systems mature in Expand.",
+        "source": "pathtovoxl.pdf p4 (Seed deliverables), p6 (Wedge GTM); voxl_pitch.pdf p14 (Player to Creator)"
+      }
+    ],
+
+    "donut_chart_data": {
+      "description": "Data for the animated donut chart. 3 segments with hover tooltips showing amount and key deliverables.",
+      "segments": [
+        { "label": "Product / Studio", "value": 60, "amount": "$6M", "color": "#4A90D9" },
+        { "label": "Trust & Safety + IP", "value": 15, "amount": "$1.5M", "color": "#E74C3C" },
+        { "label": "GTM / Creator Program", "value": 25, "amount": "$2.5M", "color": "#F39C12" }
+      ],
+      "center_label": "$10M",
+      "center_sub": "Seed Round"
+    }
+  },
+
+  "partnerships": {
+    "description": "Strategic partnerships that validate the platform thesis and provide distribution leverage.",
+    "confirmed": [
+      {
+        "partner": "Meta",
+        "type": "Platform",
+        "status": "Active relationship",
+        "value": "Quest 3 as primary launch platform. Access to VR developer resources and potential featuring.",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "partner": "Atari",
+        "type": "IP / Content",
+        "status": "Confirmed Q3 2026",
+        "value": "Licensed voxel assets from Atari IP catalog. Flagship collaboration that demonstrates IP partnership model.",
+        "source": "pathtovoxl.pdf p4"
+      }
+    ],
+    "exploring": [
+      {
+        "partner": "Sony",
+        "type": "Platform / Distribution",
+        "status": "Exploring",
+        "value": "PSVR2 expansion. Second VR platform for cross-platform strategy.",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "partner": "Neowiz",
+        "type": "Publishing / Distribution",
+        "status": "Exploring",
+        "value": "Asian market distribution. Neowiz has strong presence in Korean gaming market.",
+        "source": "pathtovoxl.pdf p6"
+      }
+    ]
+  },
+
+  "why_now": {
+    "headline": "The VR UGC Window Is Open — And Closing Fast",
+    "points": [
+      {
+        "point": "Quest 3 installed base is exploding",
+        "detail": "Meta sold 20M+ Quest headsets. Quest 3 is the first headset good enough for sustained UGC creation. The hardware is finally here.",
+        "source": "voxl_pitch.pdf p3 (Market Snapshot)"
+      },
+      {
+        "point": "No one owns VR UGC yet",
+        "detail": "Roblox is flat-screen first. Fortnite Creative is limited. Minecraft VR is an afterthought. The VR-native UGC platform doesn't exist yet. First mover captures the creator network.",
+        "source": "FAQQQ.pdf p8-9 (Own Lane, Coexistence)"
+      },
+      {
+        "point": "AI generation is production-ready",
+        "detail": "Text-to-3D and voice-to-voxel are viable now. Boxy AI makes creation accessible to non-artists. This wasn't possible 18 months ago.",
+        "source": "FAQQQ.pdf p6-7 (AI/Boxy, Evolution)"
+      },
+      {
+        "point": "On-chain asset ownership is mature",
+        "detail": "Sui blockchain enables sub-second, near-zero-cost transactions. On-chain provenance and royalties work at scale. Web3 infrastructure finally meets UX requirements.",
+        "source": "voxl_pitch.pdf p17-20 (Value Flows, Atlas, Web3 Onboarding)"
+      }
+    ],
+    "source": "voxl_pitch.pdf p3, p17-20; FAQQQ.pdf p6-10"
+  },
+
+  "competitive_moats": {
+    "description": "Five defensible moats that compound over time. Each moat reinforces the others.",
+    "moats": [
+      {
+        "moat": "Creator Network Effects",
+        "strength": "Strong",
+        "description": "Every creator who publishes makes the platform more valuable for every other creator (remix supply) and every player (content library). This is the hardest moat to replicate.",
+        "compounding": "Linear at first, exponential after 10K creators (remix chains create content multiplication)."
+      },
+      {
+        "moat": "Voxel-Native Engine",
+        "strength": "Strong",
+        "description": "Purpose-built voxel engine optimized for VR. Not a Unity/Unreal mod. Years of engineering investment that competitors would need to replicate from scratch.",
+        "compounding": "Each optimization compounds — faster engine → more complex worlds → more creators → more optimization investment."
+      },
+      {
+        "moat": "On-Chain Asset Graph",
+        "strength": "Medium–Strong",
+        "description": "Every asset's provenance, remix history, and royalty chain is on Sui. This creates a transparent, auditable creator economy that traditional platforms can't retrofit.",
+        "compounding": "Asset graph grows with every transaction. Historical provenance data becomes increasingly valuable."
+      },
+      {
+        "moat": "AI Generation (Boxy)",
+        "strength": "Medium",
+        "description": "Fine-tuned voxel generation models trained on platform-specific data. More creators → more training data → better models → more creators.",
+        "compounding": "Data flywheel — each creation improves the model that helps create the next one."
+      },
+      {
+        "moat": "IP Partnership Infrastructure",
+        "strength": "Early",
+        "description": "Atari collaboration proves the model. Licensing pipeline, provenance tracking, and royalty distribution make it easy for IP holders to participate. Each partnership makes the next one easier to close.",
+        "compounding": "Reference customers + proven royalty distribution → faster partner onboarding."
+      }
+    ],
+    "source": "voxl_pitch.pdf p6-8 (Creator Density), p13-16 (Economic Flywheel); FAQQQ.pdf p8-9 (Own Lane)"
+  },
+
+  "revenue_model_summary": {
+    "description": "Quick reference for how $10M turns into a revenue-generating business.",
+    "streams": [
+      {
+        "stream": "D2P Sales (Direct-to-Player)",
+        "margin": "100%",
+        "description": "Platform-published assets, game passes, seasonal content. Highest margin revenue.",
+        "target": "$1–2M/yr by Expand"
+      },
+      {
+        "stream": "P2P Marketplace (30% Take Rate)",
+        "margin": "30% of GMV",
+        "description": "Creator-to-creator and creator-to-player transactions. 30% platform fee on every sale.",
+        "target": "$1–3M/yr by Expand (assumes $3–10M GMV)"
+      },
+      {
+        "stream": "World Publishing Fee (25 BYTES/week)",
+        "margin": "~95%",
+        "description": "Weekly fee to keep worlds live and discoverable. Recurring revenue from active builders.",
+        "target": "$500K–1M/yr by Expand"
+      },
+      {
+        "stream": "AI Generation (Boxy Pro — $4.99/mo)",
+        "margin": "~70% (after compute)",
+        "description": "Premium AI generation credits. Subscription model for power creators.",
+        "target": "$300K–500K/yr by Expand"
+      }
+    ],
+    "total_expand_target": "$3–7M annual revenue",
+    "source": "voxl_pitch.pdf p15 (Marketplace), p17 (Value Flows); pathtovoxl.pdf p9 (Expand revenue)"
+  },
+
+  "cta": {
+    "headline": "Let's Build the Compound Creator Economy.",
+    "sub": "VOXL is building the platform where every creation earns, every remix pays forward, and every player is one tap from becoming a creator.",
+    "contact": {
+      "name": "[Founder Name]",
+      "title": "CEO & Co-Founder, VOXL",
+      "email": "[email]",
+      "calendly": "[Calendly link]",
+      "note": "Presenter fills in actual contact info before use."
+    },
+    "closing_stats": [
+      { "stat": "$10M", "label": "Seed Round" },
+      { "stat": "24 mo", "label": "Runway to Expand" },
+      { "stat": "33", "label": "Team at Full Scale" },
+      { "stat": "100K", "label": "DAU Target" },
+      { "stat": "$3–7M", "label": "Annual Revenue at Expand" }
+    ],
+    "source": "pathtovoxl.pdf p2, p9"
+  },
+
+  "narration": {
+    "description": "Presenter script for walking through the final slide. 6 beats, each ~15 seconds.",
+    "beats": [
+      {
+        "beat": 1,
+        "label": "Team Overview",
+        "duration_sec": 15,
+        "narration": "We've assembled a team of 11 — and we're hiring to 21 at close. Every role is mapped to a specific milestone. No vanity hires.",
+        "visual_cue": "Team cards animate in by functional area. Headcount counter ticks from 11 → 21."
+      },
+      {
+        "beat": 2,
+        "label": "Functional Areas",
+        "duration_sec": 15,
+        "narration": "Four areas: Platform/Engine is the foundation. Marketplace/Econ powers the creator economy. Trust & Safety makes us partnership-ready. Growth fills the funnels.",
+        "visual_cue": "4 area cards highlight sequentially with role counts and key deliverables."
+      },
+      {
+        "beat": 3,
+        "label": "The Ask",
+        "duration_sec": 15,
+        "narration": "We're raising ten million at seed. That gives us 24 months of runway through Expand. Every dollar is mapped to a deliverable.",
+        "visual_cue": "$10M animates in large. Runway bar fills to 24 months. Milestone markers appear."
+      },
+      {
+        "beat": 4,
+        "label": "Use of Funds",
+        "duration_sec": 15,
+        "narration": "Sixty percent goes to product — engine, marketplace, AI. Fifteen percent to trust and safety. Twenty-five percent to go-to-market and the creator program.",
+        "visual_cue": "Donut chart animates segment by segment. Hover reveals deliverables for each bucket."
+      },
+      {
+        "beat": 5,
+        "label": "Milestones",
+        "duration_sec": 15,
+        "narration": "Month 6: five thousand DAU on Quest. Month 12: forty thousand with twenty-five percent retention. Month 18 to 24: one hundred thousand DAU and three to seven million in revenue. That's our Series A story.",
+        "visual_cue": "Timeline bar with 3 milestone markers. Each lights up as narrated."
+      },
+      {
+        "beat": 6,
+        "label": "CTA",
+        "duration_sec": 10,
+        "narration": "Let's build the compound creator economy together. I'd love to continue this conversation.",
+        "visual_cue": "CTA fades in with contact info. Closing stats appear as animated counters."
+      }
+    ]
+  },
+
+  "modes": {
+    "presenter": {
+      "description": "Clean, auto-animated walkthrough. Team cards → Functional Areas → The Ask → Use of Funds donut → Milestones → CTA. No editable fields. All animations timed to narration beats.",
+      "auto_advance": true,
+      "total_duration_sec": 85
+    },
+    "investor": {
+      "description": "Every number is expandable. Click team cards to see salary bands, click donut segments to see deliverable lists, click milestones to see success criteria. Citations visible on hover. Partnerships section expanded.",
+      "expandable_sections": [
+        "Team member salary bands and credentials",
+        "Use of Funds deliverable details per bucket",
+        "Runway calculation breakdown",
+        "Milestone success criteria and KPIs",
+        "Partnership details and status",
+        "Competitive moats analysis",
+        "Revenue model projections"
+      ]
+    },
+    "builder": {
+      "description": "All fields editable. Adjust ask amount, bucket percentages (auto-recalculate amounts), headcount per phase, salary ranges, milestone timelines. Contact info editable for presenter customization.",
+      "editable_fields": [
+        "Ask amount ($10M default)",
+        "Bucket percentages (must sum to 100%)",
+        "Team headcount per phase",
+        "Salary ranges per role",
+        "Milestone timelines",
+        "Revenue targets",
+        "Contact information",
+        "Partnership list"
+      ]
+    }
+  },
+
+  "citations": [
+    {
+      "id": "C22-01",
+      "text": "Raising $10M to hit Wedge traction and accelerate toward Series A",
+      "source": "pathtovoxl.pdf p2 (Executive Summary)"
+    },
+    {
+      "id": "C22-02",
+      "text": "Seed phase: 21 total team (10 current + 11 new hires), $550K total burn, 5K DAU target",
+      "source": "pathtovoxl.pdf p4-5 (Seed Phase + Team Breakdown)"
+    },
+    {
+      "id": "C22-03",
+      "text": "Wedge phase: 29 team (+7 new hires including ML team), $2.6M total burn, 40K DAU, $400M TAM",
+      "source": "pathtovoxl.pdf p6-7 (Wedge Phase + Team)"
+    },
+    {
+      "id": "C22-04",
+      "text": "Wedge 2nd Round: +6 new hires = 33 total. Includes Tools/Systems, Engine, DevOps, Audio, Animation, Gameplay",
+      "source": "pathtovoxl.pdf p8 (2nd Round Hiring)"
+    },
+    {
+      "id": "C22-05",
+      "text": "Expand phase: 33 team, $940K quarterly burn, $5.4M total, 100K DAU, $3–7M annual revenue",
+      "source": "pathtovoxl.pdf p9 (Expand Phase)"
+    },
+    {
+      "id": "C22-06",
+      "text": "Lead Engineer $135-180K, Multiplayer $110-160K, Gameplay ×2 $95-130K, Technical Artist $110-150K, Game Designer $100-150K, UI/UX $100-150K",
+      "source": "pathtovoxl.pdf p5 (Main Branch Seed Team)"
+    },
+    {
+      "id": "C22-07",
+      "text": "Studio team: Social Media $60K, Pixel Artist $60K, Content Creator ×2 $50K, Music/Audio $90K, Blender Animator $55-80K",
+      "source": "pathtovoxl.pdf p5 (Studio Seed Team)"
+    },
+    {
+      "id": "C22-08",
+      "text": "React Native Developer ×2 $60-80K, Fullstack ×2 $110-150K, Backend $110-150K",
+      "source": "pathtovoxl.pdf p5 (App + Web/Backend Seed Team)"
+    },
+    {
+      "id": "C22-09",
+      "text": "Wedge ML Team: Generative ML ×2 $100-150K, Lead ML/Representation $120-175K",
+      "source": "pathtovoxl.pdf p7 (Wedge Team — ML)"
+    },
+    {
+      "id": "C22-10",
+      "text": "Rendering Engineer $100-150K, React Native ×2, Game Designer $100-160K, UI/UX $100-135K",
+      "source": "pathtovoxl.pdf p7 (Wedge Team — Main Branch + App additions)"
+    },
+    {
+      "id": "C22-11",
+      "text": "2nd Round: Tools/Systems $100-140K, Animation/Character $85-110K, Engine $110-155K, Audio $95-100K, DevOps $100-160K, Gameplay $95-130K",
+      "source": "pathtovoxl.pdf p8 (2nd Round Hiring)"
+    },
+    {
+      "id": "C22-12",
+      "text": "Partnerships: Meta, Sony, Atari, Neowiz (exploring)",
+      "source": "pathtovoxl.pdf p6 (Wedge Phase)"
+    },
+    {
+      "id": "C22-13",
+      "text": "Atari collaboration confirmed for Q3 2026",
+      "source": "pathtovoxl.pdf p4 (Seed Deliverables)"
+    },
+    {
+      "id": "C22-14",
+      "text": "Revenue streams: D2P (100% margin), P2P (30% take), World Publishing (25 BYTES/week), AI Gen ($4.99/mo)",
+      "source": "voxl_pitch.pdf p15, p17"
+    },
+    {
+      "id": "C22-15",
+      "text": "We're in our own lane — VR-native UGC doesn't exist yet. Coexistence with Roblox/Fortnite, not replacement.",
+      "source": "FAQQQ.pdf p8-9 (Own Lane, Coexistence)"
+    },
+    {
+      "id": "C22-16",
+      "text": "Boxy AI: amorphous AI assistant that evolves with the platform. Text/voice → voxel generation.",
+      "source": "FAQQQ.pdf p6-7 (AI/Boxy, Evolution)"
+    },
+    {
+      "id": "C22-17",
+      "text": "Creator density target: 4–6% (vs Roblox 0.1%, Fortnite 0.08%)",
+      "source": "voxl_pitch.pdf p6 (Creator Density)"
+    },
+    {
+      "id": "C22-18",
+      "text": "Royalty cascade: 70% → 10% → 5% → 2.5% (14.7× compound multiplier)",
+      "source": "voxl_pitch.pdf p15-16 (Marketplace, Economic Flywheel)"
+    }
+  ]
+}

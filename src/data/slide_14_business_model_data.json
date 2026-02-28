@@ -1,0 +1,690 @@
+{
+  "slide": 14,
+  "title": "Business Model — How VOXL Makes Money",
+  "purpose": "Show investors a clear, multi-stream revenue model that starts simple (D2P from day 1) and compounds as the platform grows (P2P marketplace, then ecosystem fees). The model is proven by industry analogues (Roblox 30% take, Genshin gacha, CS:GO skins) but differentiated by the royalty cascade and creation-as-gameplay loop. The investor should think: 'This is a real business model with cashflow from day 1 and compounding economics at scale.'",
+
+  "hero": {
+    "headline": "Value Flows Through Play.",
+    "sub": "Three revenue streams that compound. Cashflow from day one. Creator-aligned economics.",
+    "source": "voxl_pitch.pdf p17"
+  },
+
+  "currency_system": {
+    "headline": "In-Game Currency (Bytes) Aligns Play, Creation, and Ownership",
+    "description": "Bytes is the universal in-game currency. Players earn and spend Bytes through gameplay, creation, and trading. Every economic activity flows through Bytes.",
+    "layers": [
+      {
+        "layer": "Public Mainnet",
+        "currency": "Bytes",
+        "icon": "1045 ◻",
+        "description": "Hidden on-chain economy using Bytes (tethered, fiat interface). Accessible on all platforms. Kid friendly.",
+        "audience": "All players",
+        "features": ["Fiat interface (pay with real money, receive Bytes)", "No crypto knowledge needed", "COPPA/age-appropriate", "Works on all platforms (VR, Mobile, Web)"],
+        "source": "voxl_pitch.pdf p19"
+      },
+      {
+        "layer": "Upper Layer",
+        "currency": "$BYTE",
+        "icon": "$BYTE",
+        "description": "For competitive players, builders, and collectors. Expanded trading, market dynamics. Age verified, opt-in through web portal.",
+        "audience": "Competitive players, builders, collectors (age-verified)",
+        "features": ["Expanded trading and market dynamics", "Age verified, opt-in", "Web portal access", "Full on-chain capabilities"],
+        "source": "voxl_pitch.pdf p19"
+      }
+    ],
+    "key_insight": "A 2-layer economy that starts simple and unlocks utility without forcing crypto on kids or casual players.",
+    "source": "voxl_pitch.pdf p19"
+  },
+
+  "revenue_streams": {
+    "core": [
+      {
+        "id": "d2p",
+        "label": "Premium Assets (D2P)",
+        "short_label": "D2P Sales",
+        "icon": "shopping_bag",
+        "color": "#FFD700",
+        "phase": "core",
+        "activation": "Day 1 (Seed phase)",
+        "status": "CONFIRMED",
+
+        "description": "Direct sales of official VOXL content to players. The primary revenue source at launch and the simplest path to cashflow.",
+        "detail": "Players can directly purchase unique items from creators and official builders. Custom everything: PFP Effects, Victory Emotes, Screen Animations, Faction Tags, Spawn Particles, Ringtones, Blueprints, cosmetics, and rare items.",
+
+        "economics": {
+          "take_rate": "100%",
+          "explanation": "VOXL creates and sells official content directly. 100% margin on first-party content.",
+          "price_range": "1–500 Bytes per item",
+          "price_range_note": "[ASSUMPTION — exact pricing TBD based on economy balancing]"
+        },
+
+        "arpdau_progression": {
+          "launch": { "arpdau": "$0.05", "share": "100%", "note": "Cashflow from day 1. D2P seed content alone." },
+          "checkpoint": { "arpdau": "$0.065", "share": "65%", "note": "Still majority of revenue as P2P ramps." },
+          "target": { "arpdau": "$0.08", "share": "35%", "note": "Smaller share but higher absolute value due to DAU growth." }
+        },
+
+        "examples": [
+          "Official VOXL Logic modules (game mechanics)",
+          "Premium Blueprints (complex pre-built structures)",
+          "Rare cosmetics (limited edition mechs, skins)",
+          "PFP Effects, Victory Emotes, Screen Animations",
+          "Faction Tags, Spawn Particles, Ringtones",
+          "Seasonal content drops (Atari collab, holiday events)"
+        ],
+
+        "comparable": "Genshin Impact gacha ($1.9B peak), Fortnite Item Shop ($5.5B peak). From simple gacha mechanics, platforms can make a killing. In social settings like VR chat, cosmetics are king.",
+
+        "source": "voxl_pitch.pdf p17, p20"
+      },
+
+      {
+        "id": "p2p",
+        "label": "Transaction Fees (P2P)",
+        "short_label": "P2P Marketplace",
+        "icon": "exchange",
+        "color": "#00D4AA",
+        "phase": "core",
+        "activation": "Wedge phase (phases in)",
+        "status": "CONFIRMED",
+
+        "description": "30% transaction fee on all player-to-player marketplace sales. The compounding revenue engine — every trade generates platform revenue AND upstream creator royalties.",
+        "detail": "Long-tail remix royalties inspire players to create remixable kits collaboratively to increase chance of kickback. Profit could lie 3+ remixes down the road, so they focus on creating quality content that makes the platform stronger.",
+
+        "economics": {
+          "take_rate": "30%",
+          "explanation": "Roblox model: 30% transaction fee on all P2P sales. Competitive with industry (Roblox ~75%, Epic 12-40%). Creators keep 70%.",
+          "royalty_cascade": {
+            "description": "On derivative/remix sales, royalties flow upstream through the creation chain automatically via on-chain settlement.",
+            "levels": [
+              { "level": "Original Creator", "rate": "70%", "label": "Primary royalty" },
+              { "level": "First Remix Creator", "rate": "10%", "label": "Downstream 1" },
+              { "level": "Second Remix Creator", "rate": "5%", "label": "Downstream 2" },
+              { "level": "Third Remix Creator", "rate": "2.5%", "label": "Downstream 3" }
+            ],
+            "compound_multiplier": "14.7×",
+            "compound_explanation": "One popular asset can generate up to 14.7× its base earnings through compound downstream remixes. This incentivizes quality creation over quantity.",
+            "source": "voxl_pitch.pdf p20"
+          }
+        },
+
+        "arpdau_progression": {
+          "launch": { "arpdau": "$0.00", "share": "0%", "note": "Not yet active." },
+          "checkpoint": { "arpdau": "$0.035", "share": "35%", "note": "P2P market activates. Remixing compounds creation. Atlas communities form." },
+          "target": { "arpdau": "$0.10", "share": "45%", "note": "Largest revenue stream at scale. Compounding drives increasing share." }
+        },
+
+        "examples": [
+          "Player sells a custom mech skin to another player",
+          "Creator lists a Blueprint pack on the marketplace",
+          "Remix sale triggers automatic royalty to original creator",
+          "Secondary market trade of rare/limited items",
+          "Bulk asset kits for world builders"
+        ],
+
+        "comparable": "Roblox Limiteds (2024): Big success for creators, no remixing — just direct P2P resales. CS:GO ~$1B/year skins market. Industry UGC giants like Minecraft and Roblox are experimenting with revenue-share with royalties, but it will take new tech for this to become norm. NFTs failed — we think they were a signal.",
+
+        "source": "voxl_pitch.pdf p17, p20"
+      },
+
+      {
+        "id": "ecosystem",
+        "label": "World Publishing (Ecosystems)",
+        "short_label": "World Fees",
+        "icon": "globe",
+        "color": "#4A90D9",
+        "phase": "core",
+        "activation": "Expand phase",
+        "status": "CONFIRMED",
+
+        "description": "Atlas fees for players to host and manage their own persistent multiplayer worlds. The third revenue stream that activates at scale when community ecosystems form.",
+        "detail": "Players create ecosystems of published multiplayer worlds on the Atlas, drawing profit from visitors through monetisation of ecosystem-specific cosmetics, ranks, packs etc. E-tournaments and season events can all be wrapped up by a single faction with token gating as the backend.",
+
+        "economics": {
+          "take_rate": "Subscription (25 Bytes/week)",
+          "explanation": "Recurring weekly fee per published world. As worlds attract visitors and generate their own micro-economies, the hosting fee becomes a small fraction of world revenue.",
+          "price_point": "25 Bytes/week per world",
+          "price_note": "~$1/week equivalent at expected Bytes/USD ratio [ASSUMPTION]"
+        },
+
+        "arpdau_progression": {
+          "launch": { "arpdau": "$0.00", "share": "0%", "note": "Not yet active." },
+          "checkpoint": { "arpdau": "$0.00", "share": "0%", "note": "Not yet active. Atlas communities forming." },
+          "target": { "arpdau": "$0.045", "share": "20%", "note": "Ecosystems reach critical mass. Collaboration and complex experiences at scale." }
+        },
+
+        "examples": [
+          "MECHAFIGHT arena world — charges entry fee to competitors",
+          "Vox Kingdom — sells ecosystem-specific cosmetics and ranks",
+          "Racing world — season passes and tournament entry",
+          "Trading hub — premium storefront placement",
+          "Faction-gated seasonal events with token gating"
+        ],
+
+        "comparable": "Hypixel: $3M/month Minecraft server. MinePlex: $1M/month (shut down). MECHAFIGHT — flagship creator-built mech combat game on VOXL; Vox Kingdom — ecosystem with cosmetics, ranks, and token-gated factions. These ecosystems within a single platform can be profitable enough to spawn entire companies and games.",
+
+        "source": "voxl_pitch.pdf p17, p18, p20"
+      }
+    ],
+
+    "later": [
+      {
+        "id": "studio_pro",
+        "label": "Studio Pro Subscription",
+        "short_label": "Studio Pro",
+        "icon": "tools",
+        "color": "#9B59B6",
+        "phase": "later",
+        "activation": "Phase 2 — after Wedge",
+        "status": "PLANNED",
+
+        "description": "Premium creator tools subscription: advanced analytics, CI/CD pipeline, premium templates, priority publishing, and Boxy ML enhanced features.",
+        "detail": "A SaaS-style recurring revenue stream for power creators who want professional-grade tools. Modeled on Unity/Unreal subscription tiers but integrated into the VOXL platform.",
+
+        "economics": {
+          "take_rate": "Subscription",
+          "price_range": "$10–$50/month",
+          "price_note": "[ASSUMPTION — pricing TBD based on creator demand signals]",
+          "explanation": "Recurring monthly fee for premium creator tools. Targets the top 10-20% of active creators who want analytics, priority placement, and advanced Boxy ML features."
+        },
+
+        "features": [
+          "Advanced analytics dashboard (sales, remix tracking, audience insights)",
+          "CI/CD pipeline for asset management and version control",
+          "Premium Blueprint templates and starter kits",
+          "Priority marketplace placement and featuring",
+          "Enhanced Boxy ML capabilities (faster generation, higher resolution)",
+          "Batch publishing tools"
+        ],
+
+        "rationale": "Creator tools subscriptions are proven (Unity $40/mo, Unreal royalty model, Roblox Premium). As VOXL's creator base matures, power users will pay for professional tooling.",
+
+        "source": "[PLANNED — not in current pitch materials]"
+      },
+
+      {
+        "id": "discovery_ads",
+        "label": "Discovery Ads / Sponsored Placement",
+        "short_label": "Discovery Ads",
+        "icon": "megaphone",
+        "color": "#FF6B35",
+        "phase": "later",
+        "activation": "Phase 3 — after mature trust & safety",
+        "status": "PLANNED",
+
+        "description": "Promoted content placement in the marketplace and Atlas discovery feed. Only activated after trust & safety systems are mature and the user base is large enough to support an ad market.",
+        "detail": "Creators and brands can pay for promoted placement of their assets, worlds, or experiences in the discovery feed. This is analogous to Roblox's Sponsored Experiences or YouTube's promoted content.",
+
+        "economics": {
+          "take_rate": "CPM / CPC model",
+          "price_range": "$5–$50 CPM",
+          "price_note": "[ASSUMPTION — modeled on Roblox Sponsored Experiences rates]",
+          "explanation": "Cost-per-impression or cost-per-click model. Revenue scales with DAU and engagement. Requires 100K+ DAU to be meaningful."
+        },
+
+        "rationale": "Roblox generates significant revenue from Sponsored Experiences. Discovery becomes a revenue stream once the marketplace has enough content to create a discovery problem worth solving. This must come AFTER trust & safety maturity — never before.",
+
+        "source": "[PLANNED — not in current pitch materials]"
+      },
+
+      {
+        "id": "brand_partnerships",
+        "label": "Brand Partnerships & Collabs",
+        "short_label": "Brand Deals",
+        "icon": "handshake",
+        "color": "#FF6B35",
+        "phase": "later",
+        "activation": "Starting Q3 2026 (Atari) — expanding in Wedge/Expand",
+        "status": "IN PROGRESS",
+
+        "description": "IP collaborations and brand partnerships. Revenue from licensing fees, co-branded content drops, and revenue-share on collab assets.",
+        "detail": "VOXL's voxel aesthetic and creation platform make it uniquely suited for brand collabs — any IP can be 'voxelized' into Blueprint packs. The Atari collaboration (Q3 2026) is the first confirmed partnership.",
+
+        "economics": {
+          "take_rate": "Revenue share + licensing fees",
+          "price_range": "Deal-dependent",
+          "explanation": "Each brand deal has a unique structure. Typically: upfront licensing fee + ongoing revenue share on co-branded asset sales."
+        },
+
+        "confirmed_partnerships": [
+          {
+            "brand": "Atari",
+            "status": "CONFIRMED",
+            "timeline": "Q3 2026",
+            "detail": "IP collaboration. Atari-themed game modes and asset packs.",
+            "source": "pathtovoxl.pdf p4"
+          }
+        ],
+
+        "exploring_partnerships": [
+          { "brand": "Meta", "status": "Exploring", "source": "pathtovoxl.pdf p2" },
+          { "brand": "Sony", "status": "Exploring", "source": "pathtovoxl.pdf p2" },
+          { "brand": "Neowiz", "status": "Exploring", "source": "pathtovoxl.pdf p2" }
+        ],
+
+        "source": "pathtovoxl.pdf p2, p4"
+      }
+    ]
+  },
+
+  "revenue_flow_diagram": {
+    "headline": "How Value Flows Through the Platform",
+    "description": "An animated flow diagram showing how a single transaction generates revenue for the platform, the seller, and upstream creators.",
+
+    "example_transaction": {
+      "title": "Player buys a Mech Skin (P2P Sale)",
+      "input": "1000 Bytes",
+      "input_usd_equivalent": "~$10 [ASSUMPTION]",
+      "flows": [
+        {
+          "recipient": "VOXL Platform",
+          "amount": "300 Bytes",
+          "percentage": "30%",
+          "color": "#FFD700",
+          "description": "Platform transaction fee. This is VOXL's revenue."
+        },
+        {
+          "recipient": "Seller (Creator A)",
+          "amount": "490 Bytes",
+          "percentage": "49%",
+          "color": "#00D4AA",
+          "description": "Creator A built this mech skin using a remixed base model. Gets the majority of the sale."
+        },
+        {
+          "recipient": "Original Creator (Creator B)",
+          "amount": "70 Bytes",
+          "percentage": "7%",
+          "color": "#4A90D9",
+          "description": "Creator B made the original base model that was remixed. Earns 10% royalty on the sale automatically."
+        },
+        {
+          "recipient": "Upstream Creator (Creator C)",
+          "amount": "35 Bytes",
+          "percentage": "3.5%",
+          "color": "#9B59B6",
+          "description": "Creator C made the voxel template that Creator B used. Earns 5% royalty from 2 levels up."
+        },
+        {
+          "recipient": "Deep Upstream (Creator D)",
+          "amount": "17.5 Bytes",
+          "percentage": "1.75%",
+          "color": "#FF6B35",
+          "description": "Creator D's original primitive contributed to the chain. Earns 2.5% from 3 levels up."
+        },
+        {
+          "recipient": "Reserve / Burns",
+          "amount": "87.5 Bytes",
+          "percentage": "8.75%",
+          "color": "#555555",
+          "description": "Remainder distributed to ecosystem reserve or burned for deflationary pressure."
+        }
+      ],
+      "source": "voxl_pitch.pdf p20 (royalty cascade: 70% → 10% → 5% → 2.5%)"
+    },
+
+    "example_d2p": {
+      "title": "Player buys Official VOXL Blueprint (D2P Sale)",
+      "input": "200 Bytes",
+      "input_usd_equivalent": "~$2 [ASSUMPTION]",
+      "flows": [
+        {
+          "recipient": "VOXL Platform",
+          "amount": "200 Bytes",
+          "percentage": "100%",
+          "color": "#FFD700",
+          "description": "Direct sale of first-party content. 100% margin."
+        }
+      ],
+      "source": "voxl_pitch.pdf p17"
+    },
+
+    "example_ecosystem": {
+      "title": "Player enters a Published World (Ecosystem)",
+      "input": "25 Bytes/week (world hosting) + entry fees",
+      "flows": [
+        {
+          "recipient": "VOXL Platform",
+          "amount": "25 Bytes/week",
+          "percentage": "Hosting fee",
+          "color": "#FFD700",
+          "description": "Weekly Atlas hosting fee."
+        },
+        {
+          "recipient": "World Owner",
+          "amount": "Entry fees + in-world sales",
+          "percentage": "70% (after 30% platform take)",
+          "color": "#4A90D9",
+          "description": "World owner sets entry fees, sells ecosystem-specific cosmetics, hosts tournaments."
+        }
+      ],
+      "source": "voxl_pitch.pdf p17, p20"
+    }
+  },
+
+  "royalty_cascade": {
+    "headline": "The Royalty Cascade — Earn Forever, Not Once",
+    "description": "The structural innovation in VOXL's business model. When assets are remixed, royalties flow upstream through the entire creation chain automatically via on-chain settlement.",
+
+    "levels": [
+      { "depth": 0, "label": "Direct Sale", "creator_share": "70%", "platform_share": "30%", "color": "#00D4AA" },
+      { "depth": 1, "label": "First Remix Sale", "upstream_royalty": "10%", "color": "#4A90D9" },
+      { "depth": 2, "label": "Second Remix Sale", "upstream_royalty": "5%", "color": "#9B59B6" },
+      { "depth": 3, "label": "Third Remix Sale", "upstream_royalty": "2.5%", "color": "#FF6B35" }
+    ],
+
+    "compound_multiplier": "14.7×",
+    "compound_explanation": "A single asset that gets remixed across 3 generations of derivatives can earn up to 14.7× its initial sale price through compound royalty cascading. This creates a virtuous cycle: creators focus on creating quality, remixable content because the long-tail earnings exceed one-time sales.",
+
+    "why_it_matters": [
+      "Incentivizes quality over quantity — creators focus on making remixable content",
+      "Turns every player into a potential revenue source for upstream creators",
+      "Creates collaborative incentives — creators want others to remix their work",
+      "Makes the platform stronger over time as content compounds",
+      "Solves the 'create once, earn once' problem that plagues all current platforms"
+    ],
+
+    "comparison": {
+      "roblox": "Roblox Limiteds: P2P resales work, but NO remix royalties. Creators earn only from direct sales.",
+      "minecraft": "Minecraft Marketplace: No re-sale royalties, no remixing at all.",
+      "nfts": "NFTs: Attempted royalties but enforcement failed. Marketplaces bypassed royalties for lower fees.",
+      "voxl": "VOXL: On-chain atomic settlement makes royalties automatic and trustless. Creators can't be bypassed."
+    },
+
+    "source": "voxl_pitch.pdf p20"
+  },
+
+  "flywheel": {
+    "headline": "The Economic Flywheel",
+    "description": "Three interlocking mechanisms that compound: Voxels × Blueprints × Marketplace. Each loop reinforces the others.",
+    "components": [
+      {
+        "step": 1,
+        "label": "Voxels",
+        "description": "Voxels unlock scaling laws in UGC that can only be accessed through simplicity. 5 mins to create gives the player instant agency.",
+        "effect": "Low barrier → high creator density → more content",
+        "source": "voxl_pitch.pdf p16"
+      },
+      {
+        "step": 2,
+        "label": "Blueprints",
+        "description": "Every creation becomes the blueprint for the next, compounding from single object → world scale. Player retention increases as they take part in building.",
+        "effect": "Compounding content → retention → more builders → more content",
+        "source": "voxl_pitch.pdf p16"
+      },
+      {
+        "step": 3,
+        "label": "Marketplace",
+        "description": "The marketplace integrates knowledge with a motivation to build and connect, supercharging content creation and seeding more creators.",
+        "effect": "Economic incentive → more quality content → more buyers → more revenue → more creators",
+        "source": "voxl_pitch.pdf p16"
+      }
+    ],
+    "punchline": "Players Monetise as Fast as They Can Build.",
+    "source": "voxl_pitch.pdf p16"
+  },
+
+  "revenue_milestones": {
+    "headline": "Revenue Milestones — From Launch to Scale",
+    "milestones": [
+      {
+        "stage": "Launch",
+        "icon": "rocket",
+        "dau": "2,000",
+        "arpdau": "$0.05",
+        "monthly_revenue": "$3,000",
+        "annual_revenue": "$36,000",
+        "revenue_mix": {
+          "d2p": { "share": "100%", "arpdau": "$0.05" },
+          "p2p": { "share": "0%", "arpdau": "$0.00" },
+          "ecosystem": { "share": "0%", "arpdau": "$0.00" }
+        },
+        "context": "Cashflow from day 1. Achievable with D2P seed content alone.",
+        "source": "voxl_pitch.pdf p17"
+      },
+      {
+        "stage": "Checkpoint",
+        "icon": "flag",
+        "dau": "70,000",
+        "arpdau": "$0.10",
+        "monthly_revenue": "$210,000",
+        "annual_revenue": "$2,500,000",
+        "revenue_mix": {
+          "d2p": { "share": "65%", "arpdau": "$0.065" },
+          "p2p": { "share": "35%", "arpdau": "$0.035" },
+          "ecosystem": { "share": "0%", "arpdau": "$0.00" }
+        },
+        "context": "ARPDAU doubles as P2P market activates. Remixing compounds creation. Atlas communities form ecosystems.",
+        "source": "voxl_pitch.pdf p17"
+      },
+      {
+        "stage": "Target",
+        "icon": "bullseye",
+        "dau": "500,000",
+        "arpdau": "$0.20",
+        "monthly_revenue": "$3,000,000",
+        "annual_revenue": "$36,000,000",
+        "revenue_mix": {
+          "d2p": { "share": "35%", "arpdau": "$0.08" },
+          "p2p": { "share": "45%", "arpdau": "$0.10" },
+          "ecosystem": { "share": "20%", "arpdau": "$0.045" }
+        },
+        "context": "Ecosystems reach critical mass, activating collaboration and complex experiences at scale. Remixing fuels growth while royalties incentivise thoughtful creation.",
+        "source": "voxl_pitch.pdf p17"
+      }
+    ]
+  },
+
+  "take_rate_comparison": {
+    "headline": "Platform Take Rate Comparison",
+    "description": "VOXL's 30% take rate is competitive — significantly lower than Roblox, aligned with industry standard.",
+    "platforms": [
+      { "platform": "Roblox", "take_rate": "~75%", "creator_share": "~25%", "note": "Creators need 50K+ Robux to cash out via DevEx", "color": "#FF4444" },
+      { "platform": "Apple App Store", "take_rate": "30%", "creator_share": "70%", "note": "Industry standard for app stores", "color": "#999999" },
+      { "platform": "Epic Games Store", "take_rate": "12%", "creator_share": "88%", "note": "Aggressive pricing to gain market share", "color": "#FF6B35" },
+      { "platform": "Steam", "take_rate": "30%", "creator_share": "70%", "note": "Standard for PC distribution", "color": "#1B2838" },
+      { "platform": "VOXL", "take_rate": "30%", "creator_share": "70%", "note": "Plus royalty cascade on remixes — creators earn from downstream", "color": "#FFD700" }
+    ],
+    "key_insight": "VOXL's 30% take rate matches industry standard — but the royalty cascade means creators earn more TOTAL because they earn from every downstream remix, not just their own sales. This is the structural advantage.",
+    "source": "voxl_pitch.pdf p17, p20"
+  },
+
+  "revenue_stream_timeline": {
+    "headline": "Revenue Streams Phase In Over Time",
+    "timeline": [
+      {
+        "phase": "Seed (2026)",
+        "streams_active": ["d2p"],
+        "streams_ramping": [],
+        "streams_planned": ["p2p", "ecosystem", "studio_pro", "discovery_ads", "brand_partnerships"],
+        "note": "D2P only. Cashflow from day 1 via official content sales."
+      },
+      {
+        "phase": "Wedge (2026–2027)",
+        "streams_active": ["d2p", "p2p"],
+        "streams_ramping": ["brand_partnerships"],
+        "streams_planned": ["ecosystem", "studio_pro", "discovery_ads"],
+        "note": "P2P marketplace phases in. Atari collab launches Q3 2026. Royalty cascade activates."
+      },
+      {
+        "phase": "Expand (2027+)",
+        "streams_active": ["d2p", "p2p", "ecosystem", "brand_partnerships"],
+        "streams_ramping": ["studio_pro"],
+        "streams_planned": ["discovery_ads"],
+        "note": "All 3 core streams active. World Publishing launches. Studio Pro for power creators."
+      },
+      {
+        "phase": "Scale (2028+)",
+        "streams_active": ["d2p", "p2p", "ecosystem", "studio_pro", "brand_partnerships", "discovery_ads"],
+        "streams_ramping": [],
+        "streams_planned": [],
+        "note": "Full revenue model. Discovery ads only after mature trust & safety at 100K+ DAU."
+      }
+    ]
+  },
+
+  "interactive_calculator": {
+    "headline": "Revenue Split Calculator",
+    "description": "Adjust the take rate slider to see how revenue splits between VOXL, the seller, and upstream creators in real-time.",
+    "default_inputs": {
+      "sale_price": 1000,
+      "sale_price_label": "Sale Price (Bytes)",
+      "platform_take_rate": 30,
+      "platform_take_rate_label": "Platform Take Rate (%)",
+      "seller_share": 70,
+      "seller_share_label": "Seller Share (%)",
+      "remix_depth": 2,
+      "remix_depth_label": "Remix Depth (generations)",
+      "upstream_royalty_rates": [10, 5, 2.5],
+      "upstream_royalty_label": "Upstream Royalty Rates (%)"
+    },
+    "outputs": {
+      "platform_revenue": "300 Bytes (30%)",
+      "seller_revenue": "490 Bytes (49%)",
+      "upstream_1": "70 Bytes (7%)",
+      "upstream_2": "35 Bytes (3.5%)",
+      "remainder": "105 Bytes (10.5%)"
+    },
+    "slider_ranges": {
+      "sale_price": { "min": 100, "max": 10000, "step": 100 },
+      "platform_take_rate": { "min": 5, "max": 50, "step": 1 },
+      "remix_depth": { "min": 0, "max": 3, "step": 1 }
+    }
+  },
+
+  "investor_notes": [
+    {
+      "id": 1,
+      "note": "D2P provides cashflow from day 1 — no need to wait for P2P marketplace liquidity. This de-risks the early phase.",
+      "category": "de-risk",
+      "source": "voxl_pitch.pdf p17"
+    },
+    {
+      "id": 2,
+      "note": "The 30% take rate is creator-friendly compared to Roblox (75%). This is a deliberate acquisition strategy — attract creators by paying them more, then earn from the platform effect.",
+      "category": "strategy",
+      "source": "voxl_pitch.pdf p17"
+    },
+    {
+      "id": 3,
+      "note": "The royalty cascade is the structural moat. It creates incentives that don't exist on any other platform: creators WANT their work remixed because it generates passive income. This compounds content creation.",
+      "category": "moat",
+      "source": "voxl_pitch.pdf p20"
+    },
+    {
+      "id": 4,
+      "note": "Revenue mix shifts from D2P-heavy (launch) to P2P-heavy (scale). This mirrors Roblox's evolution — platform fee revenue grows with marketplace liquidity. The ecosystem (World Publishing) adds a third recurring revenue layer.",
+      "category": "growth",
+      "source": "voxl_pitch.pdf p17"
+    },
+    {
+      "id": 5,
+      "note": "The 2-layer economy (Bytes public + $BYTE upper) solves the regulatory challenge. Kids use fiat-tethered Bytes (COPPA-safe). Age-verified users unlock full trading. This is structurally different from NFT platforms that exposed everyone to crypto.",
+      "category": "regulatory",
+      "source": "voxl_pitch.pdf p19"
+    },
+    {
+      "id": 6,
+      "note": "Studio Pro and Discovery Ads are 'later' streams that don't require investor conviction today. They're optionality, not dependency. The core model works on D2P + P2P + Ecosystem alone.",
+      "category": "optionality",
+      "source": "[analysis]"
+    }
+  ],
+
+  "market_context": {
+    "headline": "Industry Trends Validating the Model",
+    "trends": [
+      {
+        "trend": "Genshin Impact",
+        "metric": "Peak $1.9B per year",
+        "insight": "From simple gacha mechanics, platforms can make a killing.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "trend": "CS:GO / Counterstrike",
+        "metric": "~$1B per year skins market",
+        "insight": "Huge skins market. In social settings like VR chat, cosmetics are king.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "trend": "Roblox Limiteds (2024)",
+        "metric": "Big success for creators",
+        "insight": "No remixing — just direct P2P resales. Proves demand for player-to-player trading.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "trend": "Minecraft Marketplace",
+        "metric": "No re-sale royalties, no remixing",
+        "insight": "Industry UGC giants experimenting with revenue-share. New tech needed for royalties to become norm.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "trend": "Hypixel / MinePlex",
+        "metric": "$3M/month and $1M/month",
+        "insight": "Ecosystems within a single platform can be profitable enough to spawn entire companies and games.",
+        "source": "voxl_pitch.pdf p20"
+      },
+      {
+        "trend": "ManaCube",
+        "metric": "+ more... (visible in PDF trends section)",
+        "insight": "Additional Minecraft server ecosystem listed alongside Hypixel and MinePlex as proof that player-run ecosystems within a platform can scale to significant recurring revenue.",
+        "source": "voxl_pitch.pdf p20 (logo visible in '+ more...' section)"
+      },
+      {
+        "trend": "VRChat",
+        "metric": "Huge skins market (no figure cited)",
+        "insight": "In social settings like VRChat, cosmetics are king.",
+        "source": "voxl_pitch.pdf p20"
+      }
+    ]
+  },
+
+  "design_tokens": {
+    "bg_primary": "#0D0D0D",
+    "bg_card": "#1A1A2E",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#AAAAAA",
+    "color_d2p": "#FFD700",
+    "color_p2p": "#00D4AA",
+    "color_ecosystem": "#4A90D9",
+    "color_studio_pro": "#9B59B6",
+    "color_ads": "#FF6B35",
+    "color_brand": "#FF6B35",
+    "color_confirmed": "#00C853",
+    "color_planned": "#FF6B35",
+    "font_mono": "'JetBrains Mono', 'Fira Code', monospace",
+    "border_radius": "8px"
+  },
+
+  "mode_behavior": {
+    "presenter": {
+      "revenue_cards": "Core cards only, headline + take rate",
+      "later_cards": "Grayed silhouettes with phase labels",
+      "revenue_flow": "Animated (auto-play)",
+      "calculator": "Hidden",
+      "royalty_cascade": "Simplified animation",
+      "timeline": "Phase labels only",
+      "investor_notes": "Hidden",
+      "source_citations": "Hidden"
+    },
+    "investor": {
+      "revenue_cards": "All cards, click to expand full details",
+      "later_cards": "Visible with phase labels, click to expand",
+      "revenue_flow": "Interactive — click nodes to see breakdown",
+      "calculator": "Interactive — adjust sliders",
+      "royalty_cascade": "Full breakdown with comparison table",
+      "timeline": "Full with activation dates",
+      "investor_notes": "Expandable",
+      "source_citations": "On hover/click"
+    },
+    "builder": {
+      "revenue_cards": "All fields editable",
+      "later_cards": "Editable + add/remove streams",
+      "revenue_flow": "Editable flow values",
+      "calculator": "Fully editable",
+      "royalty_cascade": "Editable rates",
+      "timeline": "Editable dates and phases",
+      "investor_notes": "Editable",
+      "source_citations": "Editable"
+    }
+  }
+}

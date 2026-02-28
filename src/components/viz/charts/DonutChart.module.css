@@ -1,0 +1,11 @@
+.centerLabel {
+  font-family: var(--font-pixel);
+  font-size: 2rem;
+  fill: var(--text);
+}
+
+.centerSub {
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+  fill: var(--muted);
+}

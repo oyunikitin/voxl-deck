@@ -1,0 +1,169 @@
+{
+  "slide": 2,
+  "title": "Executive Summary — VOXL in 30 Seconds",
+  "source_slide": {
+    "pdf": "voxl_pitch.pdf, page 2",
+    "headline": "Voxl is a UGC gaming platform for building, trading, and owning games",
+    "visual": "Dark grid background with ~20 floating voxel asset islands (mechs, helicopters, houses, creatures, swords) scattered around the headline. 'watch this!' CTA with cursor in lower center.",
+    "cta": "watch this!"
+  },
+
+  "quadrants": {
+    "WHAT": {
+      "one_liner": "VR-native voxel UGC platform (Lego + Roblox) where users build, remix, and trade game worlds/assets with true ownership",
+      "pitch_deck_line": "Voxl is a UGC gaming platform for building, trading, and owning games",
+      "faq_line": "Voxl is LEGO for Video Games.",
+      "core_components": [
+        "UGC game creation — players build voxel worlds from composable 'Vox Box' primitives",
+        "Asset graph marketplace — every object is a tradeable primitive, powered by Sui blockchain",
+        "Automatic royalties — 30% take rate on P2P transactions with revenue share to creators",
+        "AI companion 'Boxy' — voxel-native AI that makes blueprints (not amorphous generation)",
+        "Cross-platform engine — built in UE5, ports natively to PCVR, standalone VR, mobile, web"
+      ],
+      "products_built_today": [
+        "Boxy Builder Mobile — Tamagotchi-style app, ready to ship",
+        "voxl.online — web editing + world upload",
+        "Demo APK — tech MVP proving full-scale world building on standalone Quest VR"
+      ],
+      "key_differentiator": "Active play/creation loop (vs. Roblox's passive play). Players are active creators. Making a new world is easy when you have the right parts."
+    },
+
+    "WHO": {
+      "primary_audiences": [
+        {
+          "segment": "Dev-Builders",
+          "description": "Developers and power creators who build game modes, worlds, and experiences on the platform",
+          "value_prop": "Ship games faster using composable vox box primitives. Earn royalties when assets are reused."
+        },
+        {
+          "segment": "Asset Creators",
+          "description": "Artists and builders who create individual voxel assets, characters, skins, and cosmetics",
+          "value_prop": "Build once, earn across every game that uses your asset. True ownership via on-chain registry."
+        },
+        {
+          "segment": "Players",
+          "description": "Gamers (primarily kids/young audience) who play, collect, and remix",
+          "value_prop": "Player = collector. By surfing VOXL, Jeff already has a collection of things he can use to build with. No coding required."
+        }
+      ],
+      "mascot": "Jeff — the archetypal VOXL player who is simultaneously a player and a collector of UGC",
+      "ai_companion": "Boxy — pet robot cat that helps accelerate the creation process",
+      "competitive_positioning": "Players shouldn't have to choose between VOXL and Roblox. VOXL is in its own lane — not Roblox 2."
+    },
+
+    "WHY_WE_WIN": {
+      "thesis": "Compounding creator earnings through an asset graph where every object gains value as it's reused across games",
+      "moats": [
+        "Voxel building + AI gen + on-chain remixing creates defensible flywheel",
+        "Higher creator density = faster content metabolism = platform stays perpetually relevant",
+        "VR UGC is massively underserved — no one has delivered compelling UGC experiences in VR yet",
+        "UE5 codebase ports natively to PCVR, standalone VR, mobile with only UI/UX reskinning",
+        "Boxy AI speaks voxel language — constrained, fun, cheaper, faster than amorphous AI (Roblox Cube 3D)"
+      ],
+      "creator_density_insight": "The key metric is creator density. Fortnite CD = 0.08% (~80M MAU, ~70k creators). Roblox CD = 0.1% (380M MAU, ~24.5k paid DevEx). Even a 0.1% increase in CD causes exponential growth gains.",
+      "wedge_strategy": "Start narrow in low-competition VR → prove PMF, retention, virality → scale to cross-platform sandbox",
+      "partnerships_exploring": ["Meta", "Sony", "Atari", "Neowiz"]
+    },
+
+    "STATUS": {
+      "stage": "Seed 2026",
+      "raise": "$10M to hit Wedge traction and accelerate toward Series A",
+      "phased_growth": {
+        "seed_2026": {
+          "label": "Seed",
+          "color": "#87CEEB",
+          "description": "Establish brand and seed community via web/mobile mini experiences",
+          "marketplace": "D2P",
+          "dau_target": "5k",
+          "tam": "$1M",
+          "q_burn": "$550k",
+          "headcount": 21,
+          "total_burn": "$550k",
+          "deliverables": [
+            "VOXL Mini Online — Q2 2026 release | Web Distribution",
+            "Boxy Builder Mobile — Q2 2026 release | Android + iOS",
+            "Atari collab Q3 2026",
+            "Sui blockchain backend testing"
+          ],
+          "user_projection": "Seed <1k, target 5k by end of 2026"
+        },
+        "wedge_2026_2027": {
+          "label": "Wedge",
+          "color": "#00FF66",
+          "description": "Standalone VR release and wedge, grow to 40k DAU in 1 year with monthly content drops",
+          "marketplace": "D2P + P2P (phase in)",
+          "dau_target": "40k",
+          "tam": "$400M",
+          "q_burn": "$750k",
+          "headcount": 27,
+          "total_burn": "$2.6M",
+          "features": [
+            "Home world fully editable with voxel assets + marketplace",
+            "Multiplayer atlas — browse worlds and servers",
+            "Earn BYTES in mini games, spend on marketplace",
+            "5 starter game-modes + 1 new mode every month (Tag, Racing, Obstacle, PvP)",
+            "Target 25% D30 retention"
+          ],
+          "addressable_market": "VR cosmetic market ~$400M and growing (80% on Meta Quest)",
+          "projection": "40k DAU over 12 months ~$1M annual revenue"
+        },
+        "expand_2028_plus": {
+          "label": "Expand",
+          "color": "#FFD700",
+          "description": "Cross-platform (PC/VR/Mobile) UGC platform release",
+          "marketplace": "D2P + P2P",
+          "dau_target": "100k",
+          "tam": "$10B+",
+          "q_burn": "$940k",
+          "headcount": 33,
+          "total_burn": "$5.4M",
+          "features": [
+            "Fully editable multiplayer worlds",
+            "On-chain P2P marketplace (Sui)",
+            "Game logic primitives remixable by players at runtime",
+            "Server hosting",
+            "Voxel-specific AI creation and search tools (Boxy AI)",
+            "Cross-platform: PCVR, Standalone VR, Mobile"
+          ],
+          "revenue_model": [
+            "30% take rate on P2P transactions incl. revenue share",
+            "D2P sales on special assets and cosmetics",
+            "AI Gen subscription tier $4.99 USD/Month"
+          ],
+          "targets": "100k DAU, 50K multiplayer worlds, 500K unique assets",
+          "projection": "100k DAU $3-7M annual revenue accelerating toward Series A"
+        }
+      },
+      "infrastructure": {
+        "voxl_api": "Backend for instant upload of voxel worlds through browser into headset",
+        "marketplace_mainnet": "Efficiently powered by Sui chain mainnet. Every object is a primitive to be remixed.",
+        "boxy_ml": "Trains on everything in the marketplace — user behaviour and multimodal search. Sort through aesthetics and help users find the perfect match."
+      }
+    }
+  },
+
+  "market_context": {
+    "ugc_market_size": "~$6B in 2024 → ~$44B by 2032, growing 30% YOY",
+    "vr_hardware": "Meta ~75% market share, ~25M Quest installations, +20% YoY growth, playtime up 30%",
+    "reality_labs_revenue": "Up 74% YoY to $470M",
+    "quest_total_mau": "~10M",
+    "current_gen_vr_dau": {
+      "gorilla_tag": "~1M DAU",
+      "animal_crossing_vr": "~500k DAU",
+      "yeeps": "~300-500k DAU"
+    },
+    "competitors": {
+      "fortnite": {"mau": "~80M", "creators": "~70k", "cd": "0.08%"},
+      "roblox": {"mau": "380M", "paid_devex_creators": "~24.5k", "total_creators": "3M+", "cd": "0.1%"},
+      "tinyglade": {"downloads": "1M+", "type": "Cozy Map Maker UGC"},
+      "hytale": {"note": "Minecraft clone by Hypixel, 2M+ day-one players, emphasis on in-platform UGC and modding"}
+    }
+  },
+
+  "faq_highlights": {
+    "vs_roblox": "VOXL isn't Roblox 2. Players in VOXL are active creators. We're in our own lane — differentiate in ways kids care about.",
+    "ai_take": "Meet Boxy! Boxy makes voxl blueprints, speaks a language you can understand, is fun, cheaper, faster, and more imminent than amorphous AI.",
+    "player_experience": "Roblox = passive play (3D models, programs, assets). VOXL = active play/creation loop (Vox Boxes). The key step: Jeff is at once a player and a collector of UGC.",
+    "why_not_roblox_killer": "The problem with 'Roblox Killers' is they improve on the basis but don't differentiate enough in the ways that kids care about. Even with AI acceleration, if you're not differentiated you have to directly compete for player attention with Roblox — a losing battle."
+  }
+}

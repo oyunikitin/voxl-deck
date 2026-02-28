@@ -1,0 +1,8 @@
+.overlay {
+  background: url('/assets/shared/scanline.png') repeat;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}

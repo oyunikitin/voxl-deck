@@ -1,0 +1,283 @@
+.slide {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: var(--space-2xl) 0 var(--space-lg);
+}
+
+.headline {
+  font-family: var(--font-pixel);
+  font-size: 2rem;
+  color: var(--text);
+  margin-bottom: var(--space-sm);
+}
+
+.sub {
+  font-family: var(--font-body);
+  color: var(--text-secondary);
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Comparison matrix */
+.matrixSection {
+  overflow-x: auto;
+}
+
+.matrixGrid {
+  display: grid;
+  grid-template-columns: 200px repeat(6, 1fr);
+  gap: 2px;
+  background: var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  min-width: 800px;
+}
+
+.matrixHeaderCell {
+  background: var(--surface);
+  padding: var(--space-sm) var(--space-md);
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.matrixHeaderDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.matrixDimCell {
+  background: var(--bg);
+  padding: var(--space-sm) var(--space-md);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.matrixDimCritical {
+  background: var(--surface);
+}
+
+.criticalStar {
+  color: var(--color-voxl-gold);
+  font-size: 1.05rem;
+}
+
+.matrixCell {
+  background: var(--bg);
+  padding: var(--space-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: default;
+  transition: background var(--transition-fast);
+}
+
+.matrixCellCritical {
+  background: var(--surface);
+}
+
+.matrixCellVoxl {
+  border-left: 3px solid var(--color-voxl-gold);
+  box-shadow: inset 0 0 12px rgba(255, 215, 0, 0.05);
+}
+
+.matrixCell:hover {
+  background: var(--surface-2);
+}
+
+.statusYes {
+  color: var(--color-confirmed);
+}
+
+.statusNo {
+  color: var(--color-risk-high);
+}
+
+.statusPartial {
+  color: var(--color-voxl-gold);
+}
+
+.matrixAnnotation {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin-top: var(--space-md);
+  line-height: 1.5;
+}
+
+/* Tooltip for cell detail */
+.cellTooltip {
+  position: relative;
+}
+
+.cellDetail {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-sm) var(--space-md);
+  box-shadow: var(--shadow-lg);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 280px;
+  min-width: 200px;
+  white-space: normal;
+  text-align: left;
+  line-height: 1.4;
+}
+
+/* Pillars */
+.pillarsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .pillarsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pillarNumber {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  margin-bottom: var(--space-xs);
+}
+
+.pillarTagline {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-xs);
+}
+
+.pillarSummary {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.evidenceList {
+  list-style: disc;
+  padding-left: var(--space-lg);
+  margin-top: var(--space-sm);
+}
+
+.evidenceItem {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  margin-bottom: var(--space-xs);
+}
+
+.compoundsNote {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text);
+  font-style: italic;
+  margin-top: var(--space-sm);
+  padding: var(--space-sm);
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+/* Objection handler */
+.objectionsTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  margin-bottom: var(--space-md);
+}
+
+.objectionsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-md);
+}
+
+.objectionShort {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-top: var(--space-xs);
+  font-style: italic;
+}
+
+.objectionStrong {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text);
+  line-height: 1.5;
+  margin-bottom: var(--space-sm);
+}
+
+.objectionWeak {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* Anti-positioning */
+.antiPositioning {
+  margin-top: var(--space-lg);
+}
+
+.antiLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  margin-bottom: var(--space-sm);
+}
+
+.antiList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-md) 0;
+}
+
+.antiItem {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  padding: var(--space-xs) 0;
+}
+
+.antiItemNot {
+  color: var(--color-risk-high);
+}
+
+.posStatement {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--color-voxl-gold);
+}
+
+/* Critical analysis */
+.analysisTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  margin-bottom: var(--space-md);
+}

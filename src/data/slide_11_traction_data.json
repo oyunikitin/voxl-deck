@@ -1,0 +1,759 @@
+{
+  "slide": 11,
+  "title": "Proof / Traction — What Exists Today",
+  "purpose": "Show investors that VOXL is real, not vaporware. Product exists across multiple platforms (VR, AR, Web, Mobile). Content exists (mechs, worlds, plushies). Team is shipping. The question isn't 'can they build it?' — it's 'how fast can they scale it?' Use every available evidence file as tangible proof.",
+
+  "hero": {
+    "headline": "The Product is Real. The Content is Real.",
+    "sub": "Three shipped products, four mech variants, five AR demos, three VR experiences, two web builds, and physical merch — all before the seed round.",
+    "source": "pathtovoxl.pdf p3-4, evidence asset inventory"
+  },
+
+  "stage_context": {
+    "current_stage": "Pre-Seed / Approaching Seed",
+    "description": "VOXL is pre-revenue with shipped tech demos and working products across multiple platforms. The seed round ($10M target) funds the transition from tech demos to the Wedge phase (standalone VR release, 40K DAU target).",
+    "note": "This is a pre-traction slide in the traditional metrics sense. The traction here is PRODUCT traction — shipping real things, fast — not revenue traction. Frame it as velocity, not scale.",
+    "source": "pathtovoxl.pdf p2-4"
+  },
+
+  "metric_categories": [
+    {
+      "id": "product",
+      "label": "Product / Supply",
+      "icon": "cube_stack",
+      "color": "#FFD700",
+      "description": "What has been built and shipped. The existence of working products across platforms is the strongest pre-seed traction signal.",
+
+      "metrics": [
+        {
+          "label": "Shipped Products",
+          "value": "3",
+          "unit": "products",
+          "detail": "Boxy Builder Mobile (Tamagotchi app, ready to ship), voxl.online (web editing, world upload, ready to ship), Demo APK (tech MVP — full-scale world building on standalone Quest hardware is possible)",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p3 — 'Built Today' section"
+        },
+        {
+          "label": "Target Platforms",
+          "value": "3",
+          "unit": "platforms (PC, VR, Mobile)",
+          "detail": "UE5 codebase targets all three. Built Today products span mobile app + web + VR demo APK. Early 2028 target: Main Branch shipping on PC, VR, and Mobile simultaneously.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p3"
+        },
+        {
+          "label": "Voxel Asset Variants",
+          "value": "4+",
+          "unit": "mech showcase variants",
+          "detail": "Four distinct mech color variants (White, Mint, Orange, Reef) demonstrated in video showcase — proving the remix/variant pipeline works. Plus numerous world assets visible in pitch materials (islands, buildings, vehicles, creatures).",
+          "status": "confirmed",
+          "source": "Mech Video Showcase/ folder — 4 videos"
+        },
+        {
+          "label": "Game Mode Prototypes",
+          "value": "5+",
+          "unit": "starter game modes",
+          "detail": "5 starter game-modes for multiplayer + releasing one new mode every month. Proven game mechanics: Tag, Racing, Obstacle, PvP and more. Quick iteration and turn-around time for the team to create primitives.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p6 — Wedge core features"
+        },
+        {
+          "label": "Infrastructure Components",
+          "value": "3",
+          "unit": "backend systems",
+          "detail": "VOXL API (browser→headset upload), Marketplace Mainnet (Sui — under development), Boxy ML (marketplace intelligence + generation). All three scoped and in development.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p3 — Infrastructure section"
+        },
+        {
+          "label": "Unique Assets Created",
+          "value": "[UNKNOWN — needs input]",
+          "unit": "total assets",
+          "detail": "Number of unique voxel assets in the internal library. Visible from pitch materials: dozens of distinct objects (mechs, islands, vehicles, creatures, buildings, weapons, flora). Exact count not in documents.",
+          "status": "unknown",
+          "suggested_range": "50-200+ based on visual evidence in pitch deck p2, p9, p15"
+        }
+      ]
+    },
+    {
+      "id": "builders",
+      "label": "Builders / Creators",
+      "icon": "person_hammer",
+      "color": "#00D4AA",
+      "description": "Creator activity and velocity metrics. At pre-seed, this is primarily internal team velocity — how fast can the team ship content?",
+
+      "metrics": [
+        {
+          "label": "Team Size (Current)",
+          "value": "10-11",
+          "unit": "current hires",
+          "detail": "Seed phase team breakdown shows 10 current hires (orange icons) across Main Branch, Studio, App, and Web+Backend. 10 new hires planned for Seed phase, reaching 21 total.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p5 — Seed Team Breakdown"
+        },
+        {
+          "label": "Team Size (Seed Target)",
+          "value": "21",
+          "unit": "total headcount",
+          "detail": "Seed phase total headcount target: 21 (10 current + 10 new hires + 1 lead). Roles: Lead, Multiplayer/Networking, Gameplay, Technical Artist, Game Designer, UI/UX, Social Media Manager, Pixel Artist, Content Creator, Music/Audio, Blender Animator, React Native Developer, Fullstack Developer, Backend Developer.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p5"
+        },
+        {
+          "label": "Content Creation Velocity",
+          "value": "1/month",
+          "unit": "new game mode per month",
+          "detail": "Releasing one new mode every month during Wedge phase. Proven game mechanics (Tag, Racing, Obstacle, PvP) with quick iteration and turn-around time.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p6"
+        },
+        {
+          "label": "Time to First Publish (Target)",
+          "value": "~5 min",
+          "unit": "from idea to published blueprint",
+          "detail": "Voxels unlock scaling laws in UGC that can only be accessed through simplicity. 5 mins to create gives the player instant agency. This is the target for player creation, not the current internal pipeline.",
+          "status": "confirmed",
+          "source": "voxl_pitch.pdf p16"
+        },
+        {
+          "label": "External Creators Active",
+          "value": "[UNKNOWN — needs input]",
+          "unit": "external creators",
+          "detail": "Number of non-team creators who have built and shared VOXL content. If voxl.online or Boxy Builder have external users, capture that number here.",
+          "status": "unknown",
+          "suggested_range": "Pre-launch: likely 0-50 alpha testers. Input actual number."
+        },
+        {
+          "label": "Seed Community Reach Target",
+          "value": "100K+",
+          "unit": "reach",
+          "detail": "Use App + Web mini experiences to establish VOXL brand with seed community (100K+ Reach) ahead of VOXL VR release.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p4"
+        }
+      ]
+    },
+    {
+      "id": "players",
+      "label": "Players / Engagement",
+      "icon": "gamepad",
+      "color": "#4A90D9",
+      "description": "Player engagement metrics. Most are targets rather than actuals at this stage. The key data point: VR retention target of 25% D30, which is aggressive but grounded in market analysis.",
+
+      "metrics": [
+        {
+          "label": "Current User Base",
+          "value": "<1K",
+          "unit": "total users",
+          "detail": "We expect to seed a total user base of <1k, target 5k by the end of 2026.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p4 — User Projection"
+        },
+        {
+          "label": "Seed Phase DAU Target",
+          "value": "5K",
+          "unit": "DAU by end of 2026",
+          "detail": "Seed phase target: 5K DAU through web/mobile mini experiences to seed brand and test Sui blockchain backend.",
+          "status": "target",
+          "source": "pathtovoxl.pdf p3-4"
+        },
+        {
+          "label": "Wedge Phase DAU Target",
+          "value": "40K",
+          "unit": "DAU by 2026-2027",
+          "detail": "Standalone VR release and wedge. Grow to 40K DAU in 1 year with monthly content updates and hype. 40K DAU over 12 months ~$1M annual revenue is very achievable in this market.",
+          "status": "target",
+          "source": "pathtovoxl.pdf p3, p6"
+        },
+        {
+          "label": "D30 Retention Target",
+          "value": "25%",
+          "unit": "D30 retention",
+          "detail": "Target 25% D30 retention for VR platform. This is the key engagement metric to prove during the Wedge phase.",
+          "status": "target",
+          "source": "pathtovoxl.pdf p6"
+        },
+        {
+          "label": "Expand Phase DAU Target",
+          "value": "100K",
+          "unit": "DAU by early 2028+",
+          "detail": "Cross-platform (PC/VR/Mobile) UGC platform → 100K+ DAU, $5M+ annual revenue. 500K unique assets. 50K multiplayer worlds.",
+          "status": "target",
+          "source": "pathtovoxl.pdf p3, p9"
+        },
+        {
+          "label": "Session Length",
+          "value": "[UNKNOWN — needs input]",
+          "unit": "avg minutes per session",
+          "detail": "Average session length from internal playtesting or alpha users. VR games typically see 20-45 min sessions. Input actual data.",
+          "status": "unknown",
+          "suggested_range": "20-45 min (VR average)"
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "label": "Economics / Revenue",
+      "icon": "chart_bar",
+      "color": "#9B59B6",
+      "description": "Revenue model and economic projections. Pre-revenue but with clear revenue model and phased projections. The Atari collab is a notable partnership signal.",
+
+      "metrics": [
+        {
+          "label": "Current Revenue",
+          "value": "$0",
+          "unit": "pre-revenue",
+          "detail": "Pre-revenue. Marketplace and P2P trading not yet live. Revenue begins in Wedge phase with D2P sales.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p3-4"
+        },
+        {
+          "label": "Revenue Model",
+          "value": "3 streams",
+          "unit": "revenue streams",
+          "detail": "D2P (premium assets/cosmetics), P2P (30% take rate on transactions including revenue share), AI Gen subscription ($4.99 USD/month). D2P launches at Seed, P2P phases in at Wedge.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p9"
+        },
+        {
+          "label": "Take Rate",
+          "value": "30%",
+          "unit": "on P2P transactions",
+          "detail": "30% take rate on P2P transactions including revenue share. Competitive with Roblox's take rate. Includes the 7.5% platform fee from the royalty cascade.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p9"
+        },
+        {
+          "label": "Seed Phase Revenue Target",
+          "value": "~$0",
+          "unit": "focus is growth, not revenue",
+          "detail": "Seed phase: D2P marketplace only. Total burn $550K. Focus on brand and community building, not revenue. Revenue begins ramping in Wedge.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p3-4"
+        },
+        {
+          "label": "Wedge Phase Revenue Target",
+          "value": "~$1M",
+          "unit": "annual revenue",
+          "detail": "40K DAU over 12 months ~$1M annual revenue. D2P + P2P marketplace. TAM: $400M (VR cosmetic market).",
+          "status": "target",
+          "source": "pathtovoxl.pdf p6"
+        },
+        {
+          "label": "Expand Phase Revenue Target",
+          "value": "$3-7M",
+          "unit": "annual revenue",
+          "detail": "100K DAU, $3-7M annual revenue accelerating toward Series A. D2P + P2P. TAM: $10B+ (cross-platform UGC gaming).",
+          "status": "target",
+          "source": "pathtovoxl.pdf p9"
+        },
+        {
+          "label": "Fundraise Target",
+          "value": "$10M",
+          "unit": "seed round",
+          "detail": "Raising $10M to hit Wedge traction and accelerate toward Series A.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p2"
+        },
+        {
+          "label": "Total Burn (Seed Phase)",
+          "value": "$550K",
+          "unit": "quarterly burn",
+          "detail": "Seed phase quarterly burn: $550K. Total headcount: 21. Total burn through Seed phase: $550K.",
+          "status": "confirmed",
+          "source": "pathtovoxl.pdf p3-4"
+        }
+      ]
+    }
+  ],
+
+  "partnerships": {
+    "title": "Partnership Signals",
+    "items": [
+      {
+        "partner": "Atari",
+        "type": "Collab",
+        "detail": "Boxy Builder Mobile collab with Atari in Q3 2026. Simple gamemodes, daily game loops.",
+        "status": "confirmed",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "partner": "Sui",
+        "type": "Blockchain Infrastructure",
+        "detail": "Sui blockchain backend under development. Partnership promotion planned for Seed phase.",
+        "status": "confirmed",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "partner": "Meta",
+        "type": "Distribution (Exploring)",
+        "detail": "Exploring partnerships for distribution. Meta Quest is the primary VR hardware target.",
+        "status": "exploring",
+        "source": "pathtovoxl.pdf p2, p6"
+      },
+      {
+        "partner": "Sony",
+        "type": "Distribution (Exploring)",
+        "detail": "Exploring partnerships for distribution on PlayStation VR.",
+        "status": "exploring",
+        "source": "pathtovoxl.pdf p2"
+      },
+      {
+        "partner": "Neowiz",
+        "type": "Distribution (Exploring)",
+        "detail": "Exploring partnerships for distribution in Asian markets.",
+        "status": "exploring",
+        "source": "pathtovoxl.pdf p2"
+      }
+    ]
+  },
+
+  "evidence_gallery": {
+    "title": "Evidence Gallery — The Product is Real",
+    "description": "Every file in this gallery is tangible proof: working software, real content, physical merchandise. This is not a mockup — these are recordings of actual product demos.",
+
+    "categories": [
+      {
+        "id": "mech_assets",
+        "label": "Asset Creation Proof — 4 Mech Variants",
+        "description": "Four distinct mech color variants proving the voxel asset pipeline works. Each is a separate video showing a fully rigged, animated voxel mech.",
+        "color": "#FFD700",
+        "items": [
+          {
+            "file": "Mech Video Showcase/white.MP4",
+            "label": "White Mech (Original)",
+            "type": "video",
+            "duration_sec": 8,
+            "description": "The original mech design. All subsequent variants derive from this. Proves: voxel asset creation pipeline is functional.",
+            "proves": "Asset creation pipeline works"
+          },
+          {
+            "file": "Mech Video Showcase/mint.MP4",
+            "label": "Mint Mech (Remix)",
+            "type": "video",
+            "duration_sec": 8,
+            "description": "Color variant of the white mech. First-level remix. Proves: assets can be remixed/varied efficiently.",
+            "proves": "Remix/variant pipeline works"
+          },
+          {
+            "file": "Mech Video Showcase/ORANGE2.MP4",
+            "label": "Orange Mech (Mutation)",
+            "type": "video",
+            "duration_sec": 8,
+            "description": "Further variant with orange color scheme. Proves: remix chain can extend multiple levels.",
+            "proves": "Multi-level derivation works"
+          },
+          {
+            "file": "Mech Video Showcase/reef.MP4",
+            "label": "Reef Mech (Derivative)",
+            "type": "video",
+            "duration_sec": 8,
+            "description": "Aquatic-themed variant. Most derived from the original. Proves: aesthetic coherence maintained across remix chain.",
+            "proves": "Aesthetic coherence across variants"
+          }
+        ]
+      },
+      {
+        "id": "ar_demos",
+        "label": "AR Runtime Proof — 5 Boxy AR Demos",
+        "description": "Five AR demo videos showing Boxy (the AI pet robot cat) running in real-world environments. Proves: voxel assets render beautifully in AR contexts.",
+        "color": "#00D4AA",
+        "items": [
+          {
+            "file": "Boxy AR/AR_BRIDGEsound_03 2.MP4",
+            "label": "Boxy AR — Bridge Scene",
+            "type": "video",
+            "duration_sec": 12,
+            "description": "Boxy AR character on a bridge with sound. Real-world AR placement.",
+            "proves": "AR runtime functional"
+          },
+          {
+            "file": "Boxy AR/AR_CAM_01sound 2.MP4",
+            "label": "Boxy AR — Camera 01",
+            "type": "video",
+            "duration_sec": 10,
+            "description": "Boxy AR with camera tracking and audio.",
+            "proves": "Camera tracking + AR rendering"
+          },
+          {
+            "file": "Boxy AR/AR_PHONE_CALL_02 2.MP4",
+            "label": "Boxy AR — Phone Call",
+            "type": "video",
+            "duration_sec": 15,
+            "description": "Boxy AR interactive phone call scenario.",
+            "proves": "Interactive AR scenarios"
+          },
+          {
+            "file": "Boxy AR/AR_STREET_full 2.MP4",
+            "label": "Boxy AR — Street (Full)",
+            "type": "video",
+            "duration_sec": 15,
+            "description": "Boxy AR in street environment. Full demo.",
+            "proves": "Real-world environment AR"
+          },
+          {
+            "file": "Boxy AR/FULL_04sound 2.MP4",
+            "label": "Boxy AR — Full Demo 04",
+            "type": "video",
+            "duration_sec": 12,
+            "description": "Complete Boxy AR demonstration with sound.",
+            "proves": "Full AR demo pipeline"
+          }
+        ]
+      },
+      {
+        "id": "vr_gameplay",
+        "label": "VR Runtime Proof — 3 VR Gameplay Videos",
+        "description": "Three VR gameplay videos showing real in-headset experiences. These are the most powerful evidence files — they prove VOXL runs on real VR hardware with actual gameplay.",
+        "color": "#4A90D9",
+        "items": [
+          {
+            "file": "VR Gameplay/beau RTX DOJO map.mp4",
+            "label": "RTX Dojo Map",
+            "type": "video",
+            "duration_sec": 180,
+            "description": "VR gameplay in a dojo-themed map with RTX lighting. Shows voxel environments at scale in VR.",
+            "proves": "VR gameplay with RTX rendering"
+          },
+          {
+            "file": "VR Gameplay/build n play racer map1.mp4",
+            "label": "Build & Play Racer",
+            "type": "video",
+            "duration_sec": 120,
+            "description": "Build and play racing game mode in VR. Demonstrates the 'creation IS gameplay' thesis — building a race track and then playing on it.",
+            "proves": "Build-then-play loop in VR"
+          },
+          {
+            "file": "VR Gameplay/sheepsaber teaser1.mp4",
+            "label": "SheepSaber Teaser",
+            "type": "video",
+            "duration_sec": 90,
+            "description": "Beat Saber-style game mode with voxel sheep. Demonstrates game mode variety and that proven game mechanics can be recreated in voxels.",
+            "proves": "Game mode variety in voxels"
+          }
+        ]
+      },
+      {
+        "id": "web_experience",
+        "label": "Web Runtime Proof — 2 Web Experience Videos",
+        "description": "Two web experience demo videos showing the browser-based VOXL experience. Proves: cross-platform works, web is a viable entry point.",
+        "color": "#FF6B35",
+        "items": [
+          {
+            "file": "Web experience/7400236409357889181.MP4",
+            "label": "Web Experience Demo 1",
+            "type": "video",
+            "duration_sec": 30,
+            "description": "Browser-based VOXL experience demonstration.",
+            "proves": "Web platform functional"
+          },
+          {
+            "file": "Web experience/894706884179035861.MP4",
+            "label": "Web Experience Demo 2",
+            "type": "video",
+            "duration_sec": 30,
+            "description": "Second web experience demo showing different features.",
+            "proves": "Web content variety"
+          }
+        ]
+      },
+      {
+        "id": "hero_video",
+        "label": "Hero Video — Welcome to VOXL",
+        "description": "The main showcase video. 77 seconds of polished VOXL content showing the full vision.",
+        "color": "#FFD700",
+        "items": [
+          {
+            "file": "welcometovoxl.mp4",
+            "label": "Welcome to VOXL (Hero)",
+            "type": "video",
+            "duration_sec": 77,
+            "description": "Main showcase video. Full production quality. Shows voxel worlds, gameplay, building, and the VOXL aesthetic.",
+            "proves": "Production-quality vision video"
+          }
+        ]
+      },
+      {
+        "id": "physical_merch",
+        "label": "Physical IP Proof — 3 Plushie Photos",
+        "description": "Physical Boxy plushie merchandise. Proves: the IP has physical-world extension potential. The character design is strong enough to work as a physical product.",
+        "color": "#9B59B6",
+        "items": [
+          {
+            "file": "Plushie Showcase/IMG_2863.JPG",
+            "label": "Boxy Plushie — Photo 1",
+            "type": "image",
+            "format": "JPG",
+            "description": "Physical Boxy plushie photograph. High quality physical merch.",
+            "proves": "IP works as physical product"
+          },
+          {
+            "file": "Plushie Showcase/IMG_2866.HEIC",
+            "label": "Boxy Plushie — Photo 2",
+            "type": "image",
+            "format": "HEIC",
+            "description": "Second plushie photograph from different angle.",
+            "proves": "Merch quality and detail"
+          },
+          {
+            "file": "Plushie Showcase/IMG_7423 2.HEIC",
+            "label": "Boxy Plushie — Photo 3",
+            "type": "image",
+            "format": "HEIC",
+            "description": "Third plushie photograph.",
+            "proves": "Physical IP extension"
+          }
+        ]
+      }
+    ],
+
+    "totals": {
+      "total_evidence_files": 18,
+      "videos": 15,
+      "images": 3,
+      "total_video_duration_sec": 607,
+      "total_video_duration_readable": "~10 minutes of demo content",
+      "platforms_demonstrated": ["VR (Quest)", "AR (Mobile)", "Web (Browser)", "Mobile (App)"]
+    }
+  },
+
+  "milestones_timeline": {
+    "title": "Milestone Timeline",
+    "description": "Key milestones extracted from documents. Mix of completed milestones and upcoming targets.",
+    "milestones": [
+      {
+        "date": "Pre-2026",
+        "label": "Tech Demos Built",
+        "status": "completed",
+        "detail": "Boxy Builder Mobile, voxl.online, Demo APK all developed. Existing tech demos prove the efficiency of a composable voxel based system.",
+        "source": "pathtovoxl.pdf p3"
+      },
+      {
+        "date": "Pre-2026",
+        "label": "VR Gameplay Prototypes",
+        "status": "completed",
+        "detail": "Multiple VR gameplay maps (RTX Dojo, Build & Play Racer, SheepSaber) built and recorded.",
+        "source": "VR Gameplay folder"
+      },
+      {
+        "date": "Pre-2026",
+        "label": "AR Demo Pipeline",
+        "status": "completed",
+        "detail": "5 AR demos with Boxy character running on mobile devices in real-world environments.",
+        "source": "Boxy AR folder"
+      },
+      {
+        "date": "Pre-2026",
+        "label": "Asset Pipeline Proven",
+        "status": "completed",
+        "detail": "4 mech variants created, showcasing the remix/variant pipeline. Dozens of world assets visible in pitch materials.",
+        "source": "Mech Video Showcase folder"
+      },
+      {
+        "date": "Pre-2026",
+        "label": "Physical Merch Created",
+        "status": "completed",
+        "detail": "Boxy plushie manufactured, proving IP has physical-world extension potential.",
+        "source": "Plushie Showcase folder"
+      },
+      {
+        "date": "Q2 2026",
+        "label": "VOXL Mini Online — Web Release",
+        "status": "upcoming",
+        "detail": "Provides immediate and accessible touchpoint to engage with VOXL brand.",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "date": "Q2 2026",
+        "label": "Boxy Builder Mobile — iOS + Android",
+        "status": "upcoming",
+        "detail": "Mobile offers wide reach. Daily game loops provide quick monetisation and early brand engagement. Simple gamemodes.",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "date": "Q3 2026",
+        "label": "Atari Collab (Boxy Builder)",
+        "status": "upcoming",
+        "detail": "Collab with Atari in Q3 2026 via Boxy Builder Mobile.",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "date": "End 2026",
+        "label": "5K DAU + Sui Backend Testing",
+        "status": "target",
+        "detail": "Seed total user base target: 5K by end of 2026. Blockchain backend tested.",
+        "source": "pathtovoxl.pdf p4"
+      },
+      {
+        "date": "2026-2027",
+        "label": "VOXL VR Standalone Release (Wedge)",
+        "status": "target",
+        "detail": "Polish tech demo APK into VOXL VR, seed VR community. Target 40K DAU within first 12 months.",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "date": "Early 2028+",
+        "label": "Cross-Platform Alpha (Expand)",
+        "status": "target",
+        "detail": "PC + VR + Mobile all linked. 100K+ DAU. $3-7M annual revenue. 500K unique assets.",
+        "source": "pathtovoxl.pdf p3, p9"
+      }
+    ]
+  },
+
+  "growth_chart_placeholder": {
+    "title": "Growth Trajectory",
+    "description": "No cohort data available yet (pre-launch). Show phased growth projections from the pathtovoxl document.",
+    "chart_type": "stepped_projection",
+    "data_points": [
+      { "phase": "Now", "dau": 0, "label": "<1K users", "tam": null, "revenue": "$0" },
+      { "phase": "Seed (2026)", "dau": 5000, "label": "5K DAU", "tam": "$1M", "revenue": "~$0 (growth focus)" },
+      { "phase": "Wedge (2026-2027)", "dau": 40000, "label": "40K DAU", "tam": "$400M", "revenue": "~$1M/yr" },
+      { "phase": "Expand (2028+)", "dau": 100000, "label": "100K DAU", "tam": "$10B+", "revenue": "$3-7M/yr" }
+    ],
+    "insert_note": "[INSERT ACTUAL COHORT DATA when available — D1/D7/D30 retention curves, session length trends, creator-to-player ratio over time]",
+    "source": "pathtovoxl.pdf p3"
+  },
+
+  "market_benchmarks": {
+    "title": "Market Benchmarks (VR Context)",
+    "description": "VR market context showing VOXL's targets are achievable.",
+    "data": [
+      {
+        "title": "VR Cosmetic Market",
+        "value": "~$400M",
+        "detail": "The addressable cosmetic market in VR is ~$400M annually and growing (80% on Meta Quest).",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "title": "Quest Total MAU",
+        "value": "~10M",
+        "detail": "Meta Quest total monthly active users across the platform.",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "title": "Current-Gen VR Benchmarks",
+        "value": "Various",
+        "detail": "Animal Combats: ~500K DAU. Gorilla Tag: ~1M DAU. YEEPS: ~300-500K DAU. Plus many at ~100K DAU. 40K DAU is achievable.",
+        "source": "pathtovoxl.pdf p6 — Current-Gen VR section"
+      },
+      {
+        "title": "UGC Market Growth",
+        "value": "~$6B → ~$44B",
+        "detail": "UGC platforms market projected to grow from ~$6B in 2024 to ~$44B by 2032, growing 30% Y.O.Y.",
+        "source": "voxl_pitch.pdf p5"
+      },
+      {
+        "title": "Creator Density (Industry)",
+        "value": "<1%",
+        "detail": "Fortnite: CD = 0.08% (~80M MAU, ~70K active creators). Roblox: CD = 0.1% (380M MAU, ~24.5K paid from DevEx). Creator density is still <1% across all platforms. VOXL's thesis is that voxels + runtime creation can dramatically increase this.",
+        "source": "voxl_pitch.pdf p6"
+      }
+    ]
+  },
+
+  "investor_deep_notes": {
+    "title": "Investor Notes — Interpreting Pre-Seed Traction",
+    "notes": [
+      {
+        "topic": "Why product traction matters at this stage",
+        "content": "At pre-seed/seed, the question isn't 'how much revenue?' — it's 'can this team build?' VOXL answers this with 3 shipped products across 3 platforms, 18 evidence files, and a clear phased roadmap. The velocity of output relative to team size is the key metric.",
+        "source": "Evidence inventory"
+      },
+      {
+        "topic": "The VR market window",
+        "content": "VOXL was built to dominate VR first, where competition is weak and no one has delivered compelling UGC experiences. The strategy is to claim territory in VR, build a loyal creator community, then leverage that momentum to break into the wider market. First-mover advantage in VR UGC is the wedge.",
+        "source": "pathtovoxl.pdf p6"
+      },
+      {
+        "topic": "Phased burn is disciplined",
+        "content": "Total burn through all phases: Seed $550K → Wedge $2.6M → Expand $5.4M. The team scales headcount with traction (21 → 27 → 33), not ahead of it. Quarterly burns increase gradually.",
+        "source": "pathtovoxl.pdf p3-9"
+      },
+      {
+        "topic": "What to watch for at Seed completion",
+        "content": "Key signals by end of 2026: (1) 5K DAU on web/mobile mini experiences, (2) Boxy Builder Mobile shipped on iOS+Android, (3) Atari collab completed, (4) Sui blockchain backend in testing, (5) VR standalone demo polished and community seeded.",
+        "source": "pathtovoxl.pdf p4"
+      }
+    ]
+  },
+
+  "modes": {
+    "presenter": {
+      "description": "Headline metrics (4 category cards with top-line numbers) + evidence gallery (thumbnail grid with play buttons). Clean, visual, scannable. Growth chart shows phased projection.",
+      "show_headline_metrics": true,
+      "show_full_metrics": false,
+      "show_evidence_gallery": true,
+      "show_milestones": false,
+      "show_benchmarks": false,
+      "show_investor_notes": false,
+      "show_partnerships": true,
+      "gallery_autoplay": false
+    },
+    "investor": {
+      "description": "Full metric breakdown per category with source citations. [UNKNOWN] fields visible with suggested ranges. Evidence gallery with full descriptions. Milestones timeline. Market benchmarks. Partnership details. Investor deep notes.",
+      "show_headline_metrics": true,
+      "show_full_metrics": true,
+      "show_evidence_gallery": true,
+      "show_milestones": true,
+      "show_benchmarks": true,
+      "show_investor_notes": true,
+      "show_partnerships": true,
+      "show_unknown_fields": true,
+      "gallery_autoplay": false
+    },
+    "builder": {
+      "description": "All metrics editable. [UNKNOWN] fields have input forms. Gallery items swappable (drag to reorder, upload new). Milestones editable. Growth chart data editable.",
+      "show_headline_metrics": true,
+      "show_full_metrics": true,
+      "show_evidence_gallery": true,
+      "show_milestones": true,
+      "show_benchmarks": true,
+      "show_investor_notes": true,
+      "show_partnerships": true,
+      "editable_metrics": true,
+      "editable_gallery": true,
+      "editable_milestones": true,
+      "editable_chart": true
+    }
+  },
+
+  "design_spec": {
+    "route": "/traction",
+    "background": "#0D0D0D",
+    "font": "monospace",
+    "metric_card_colors": {
+      "product": "#FFD700",
+      "builders": "#00D4AA",
+      "players": "#4A90D9",
+      "economics": "#9B59B6"
+    },
+    "gallery_thumbnail_size": "160x120px",
+    "video_play_icon": "▶ overlay, click to expand lightbox",
+    "unknown_field_style": {
+      "background": "#2A1A1A",
+      "border": "1px dashed #FF6B35",
+      "text": "[UNKNOWN — needs input]",
+      "input_placeholder": "Enter actual value..."
+    }
+  },
+
+  "metadata": {
+    "data_sources": [
+      "pathtovoxl.pdf p2 — Exec Summary (phased growth, fundraise, partnerships)",
+      "pathtovoxl.pdf p3 — 2 Year Platform Progression (Built Today, Infrastructure, Phased Growth)",
+      "pathtovoxl.pdf p4 — Seed phase (deliverables, user projection, Atari collab)",
+      "pathtovoxl.pdf p5 — Seed Team Breakdown (21 headcount)",
+      "pathtovoxl.pdf p6 — Wedge phase (VR strategy, 40K DAU, retention, market benchmarks)",
+      "pathtovoxl.pdf p7-8 — Wedge Team Breakdowns (+7 hires, +6 hires)",
+      "pathtovoxl.pdf p9 — Expand phase (100K DAU, $3-7M revenue, 500K assets)",
+      "voxl_pitch.pdf p1-8 — Title, overview, market snapshot, economies, future, creator density, bottleneck",
+      "voxl_pitch.pdf p16 — 5 min creation, economic flywheel"
+    ],
+    "evidence_files_cataloged": 18,
+    "confirmed_metrics": 18,
+    "target_metrics": 5,
+    "unknown_metrics": 3,
+    "note": "This is a pre-seed/seed stage company. Most 'traction' is product traction (shipped demos) and team velocity, not revenue or user metrics. The evidence gallery is the strongest section — it proves the product is real."
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "slide": 5,
+  "title": "Developer Pain Points",
+  "purpose": "Make the investor understand why building UGC games is painfully slow, expensive, and platform-captured today. The developer is trapped in a fragmented, hostile toolchain.",
+
+  "pain_cards": [
+    {
+      "id": "slow_expensive_assembly",
+      "icon": "hourglass_cracking",
+      "headline": "Months to Ship, Minutes of Fun",
+      "description": "Building a UGC game requires stitching together 3D modelling (Blender), game logic (proprietary scripting), physics, networking, and art pipelines — all in separate tools, all with steep learning curves. Quality games are still hard to make. The result: it takes hours to make anything good to post and play.",
+      "proof_points": [
+        {
+          "stat": "67% of Roblox map builders have a computer science background. 3D modelling has to interface with programmed game logic to function.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "The critical breakpoint in the creator loop is bridged by UGC tools or 'game makers.' These tools allow inspired players to make UGC games. Quality games are still hard to make.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "In this system, the most determined and dedicated players succeed in making maps, even fewer can monetise.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Roblox's creation happens in Studio — a separate, offline, developer-facing environment. You build a game, publish it, then people play it. That's a fundamental architectural choice Roblox made.",
+          "source": "Claude Roblox VS Voxl.pdf p1",
+          "confidence": "HIGH"
+        }
+      ],
+      "emotional_hook": "You need a CS degree to build a fun game for kids. That's not a tools problem — that's a broken pipeline.",
+      "voxl_contrast": {
+        "headline": "5 Minutes to First Creation",
+        "detail": "With blueprints, a player can become a competent creator in 5 minutes. Glyphs (simple physics modifiers) bring voxel creations to life — no scripting needed. Logic glyph → behavior → system → machine → world logic.",
+        "source": "voxl_pitch.pdf p12, p14"
+      }
+    },
+    {
+      "id": "fragmented_marketplace",
+      "icon": "scattered_puzzle_pieces",
+      "headline": "A Dozen Tools, Zero Integration",
+      "description": "To build and ship a UGC game, devs scatter across Roblox Studio, Blender, Fortnite Creative, Art Station, Gumroad, YouTube, Discord, Patreon — each with separate accounts, asset formats, licensing, and communities. There is no single place where content, tools, learning, and monetization converge.",
+      "proof_points": [
+        {
+          "stat": "Creation is separate from play — separate programs, heavy use of pre-fabs.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Value leaks off platform — Art Station, Gumroad, Patreon + others.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Learning happens off platform — YouTube tutorial corpus / creator programs.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "The size of the online tutorial corpus is proportional to player desire to create + inefficiency of provided creator tools — pointing to a larger, un-captured value that eventually manifests as tutorial, driving value off platform.",
+          "source": "voxl_pitch.pdf p4",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Roblox's aesthetic is incoherent — ultra-polished games next to MS Paint nightmares. This is a trust problem. Players don't know what quality to expect, so they stick to top charts. Small creators can never break through because discovery is broken.",
+          "source": "Claude Roblox VS Voxl.pdf p2",
+          "confidence": "HIGH"
+        }
+      ],
+      "fragmented_tools_list": [
+        {"tool": "Roblox Studio", "role": "Game logic + building", "icon": "roblox"},
+        {"tool": "Blender", "role": "3D modelling", "icon": "blender"},
+        {"tool": "Fortnite Creative", "role": "Map building", "icon": "fortnite"},
+        {"tool": "Art Station", "role": "Asset sales", "icon": "artstation"},
+        {"tool": "Gumroad", "role": "Digital sales", "icon": "gumroad"},
+        {"tool": "YouTube", "role": "Tutorials + learning", "icon": "youtube"},
+        {"tool": "Discord", "role": "Community", "icon": "discord"},
+        {"tool": "Patreon", "role": "Subscriptions", "icon": "patreon"}
+      ],
+      "emotional_hook": "Building a Roblox game requires 8 different apps, 8 logins, 8 licensing models. The pipeline is the product's worst enemy.",
+      "voxl_contrast": {
+        "headline": "One Platform, Everything Integrated",
+        "detail": "VOXL's formula: simple objects + simple rules + social marketplace = infinite games. Build in-game, share on marketplace (feels like posting on a feed), learn through blueprints. Everything on-platform.",
+        "source": "voxl_pitch.pdf p10, p15"
+      }
+    },
+    {
+      "id": "platform_centric_monetization",
+      "icon": "locked_wallet",
+      "headline": "Platform Eats, Dev Starves",
+      "description": "Platform-centric monetization means the platform decides who gets paid, how much, and when. Discovery is algorithm-driven. The creator ceiling is <1%. As long as the platform stays popular, there's low incentive to innovate on tools — and creator density remains capped.",
+      "proof_points": [
+        {
+          "stat": "Game makers set ceiling <1%. As long as a platform stays popular, there is low incentive to innovate on tools themselves and creator density remains capped.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Platforms face a fundamental constraint problem. If anything is possible, players are met with choice paralysis. Constrain too much and creation feels like drag and drop, stifling originality and turning the content corpus into slop — a death spiral for a platform.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Successful platforms choose possibility at the cost of complexity.",
+          "source": "voxl_pitch.pdf p7",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Roblox Limiteds (2024): Big success for creators, no remixing just direct P2P resales. Minecraft Marketplace: No re-sale royalties, no remixing.",
+          "source": "voxl_pitch.pdf p20",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Monetising off-platform is difficult for creators as well, defaulting to YouTube ad-revenue, patreon-esque shopping sites and social media marketing (self-funded).",
+          "source": "voxl_pitch.pdf p4",
+          "confidence": "HIGH"
+        },
+        {
+          "stat": "Adding more games with better tools doesn't solve a consumer problem. Roblox already has hundreds of thousands of games.",
+          "source": "Claude Roblox VS Voxl.pdf p1",
+          "confidence": "HIGH"
+        }
+      ],
+      "emotional_hook": "You built a game that 50,000 people play. The platform takes 30%, pays you in Robux at a discount, and makes your game invisible if the algorithm doesn't like it.",
+      "voxl_contrast": {
+        "headline": "Players Monetise as Fast as They Can Build",
+        "detail": "On VOXL, listing on the marketplace feels like posting on a feed. Long-tail remix royalties inspire collaborative creation. The economic flywheel: Voxels (5 min to create) × Blueprints (content compounds) × Marketplace (knowledge + motivation = more creators).",
+        "source": "voxl_pitch.pdf p15-16"
+      }
+    }
+  ],
+
+  "time_to_ship_comparison": {
+    "purpose": "Interactive timeline showing the traditional UGC dev pipeline vs VOXL pipeline side-by-side",
+    "traditional_pipeline": {
+      "label": "Traditional UGC (Roblox / Fortnite)",
+      "total_time": "4-12 weeks",
+      "color": "#FF3333",
+      "steps": [
+        {"step": "Learn scripting language", "duration": "1-4 weeks", "icon": "book", "note": "Lua for Roblox, Verse for UEFN — separate dev environment required"},
+        {"step": "3D asset creation (Blender)", "duration": "1-2 weeks", "icon": "cube", "note": "Separate tool, export/import pipeline, format compatibility issues"},
+        {"step": "Asset integration + game logic", "duration": "1-2 weeks", "icon": "gears", "note": "Wire 3D models to physics, scripted interactions, playtesting in separate mode"},
+        {"step": "Map building + level design", "duration": "1-2 weeks", "icon": "map", "note": "Pre-fab placement, lighting, optimization"},
+        {"step": "Testing + debugging", "duration": "1-2 weeks", "icon": "bug", "note": "Cross-platform testing, performance profiling"},
+        {"step": "Publishing + discovery", "duration": "Ongoing", "icon": "megaphone", "note": "SEO, thumbnails, social media marketing (self-funded), pray for algorithm favor"}
+      ]
+    },
+    "voxl_pipeline": {
+      "label": "VOXL Pipeline",
+      "total_time": "Minutes to Days",
+      "color": "#00CC66",
+      "steps": [
+        {"step": "Follow a blueprint", "duration": "5 min", "icon": "blueprint", "note": "Guided build, learn-by-doing. Follow instructions → Haunted Lamp (5 min). Make something new → Cracked Stone Lamp (5 min)."},
+        {"step": "Build with Vox Boxes", "duration": "5-30 min", "icon": "voxel_cube", "note": "Intuitive (no textures, no topology), Modular (fits with everything), Recursive (works at every scale)"},
+        {"step": "Add game logic with Glyphs", "duration": "Minutes", "icon": "glyph", "note": "Physics modifiers that are object-specific. No scripting. Logic glyph → behavior → system → machine → world logic."},
+        {"step": "Quick Build + Customize", "duration": "Minutes", "icon": "clone", "note": "Build once, quick build forever. Every object starts as a blueprint. Customize as you go — guides, not rules."},
+        {"step": "Publish to Marketplace", "duration": "Instant", "icon": "upload", "note": "Listing feels like posting on a feed. Integrated marketplace, no separate tools. Value flows upward."},
+        {"step": "Earn from remixes forever", "duration": "Ongoing (passive)", "icon": "money_tree", "note": "70% → 10% → 5% → 2.5% royalty cascade. Content compounds across the network."}
+      ]
+    }
+  },
+
+  "fragmented_vs_unified_diagram": {
+    "purpose": "Visual showing the chaotic fragmented marketplace today vs. VOXL's unified platform",
+    "fragmented_today": {
+      "label": "Today: Fragmented Dev Ecosystem",
+      "description": "Developer has to navigate 8+ tools, each with separate licensing, accounts, formats, and communities",
+      "center_node": "Developer",
+      "scattered_nodes": [
+        {"name": "Roblox Studio", "category": "Building", "connection_style": "dashed_red"},
+        {"name": "Blender", "category": "3D Art", "connection_style": "dashed_red"},
+        {"name": "Fortnite Creative", "category": "Mapping", "connection_style": "dashed_red"},
+        {"name": "Art Station", "category": "Asset Sales", "connection_style": "dashed_orange"},
+        {"name": "Gumroad", "category": "Digital Sales", "connection_style": "dashed_orange"},
+        {"name": "YouTube", "category": "Learning", "connection_style": "dashed_yellow"},
+        {"name": "Discord", "category": "Community", "connection_style": "dashed_yellow"},
+        {"name": "Patreon", "category": "Revenue", "connection_style": "dashed_orange"}
+      ],
+      "visual_note": "Lines are dashed (disconnected), different colors (incompatible), nodes scattered randomly = visual chaos. Arrows go OUTWARD from developer = value leaking out."
+    },
+    "unified_voxl": {
+      "label": "VOXL: One Platform",
+      "description": "Everything the developer needs — building, logic, marketplace, learning, community, revenue — in one integrated loop",
+      "center_node": "VOXL",
+      "orbit_nodes": [
+        {"name": "Build (Vox Boxes)", "category": "Creation", "connection_style": "solid_green"},
+        {"name": "Logic (Glyphs)", "category": "Game Mechanics", "connection_style": "solid_green"},
+        {"name": "Blueprints", "category": "Learning + Templates", "connection_style": "solid_green"},
+        {"name": "Marketplace", "category": "Sales + Discovery", "connection_style": "solid_green"},
+        {"name": "Atlas", "category": "Publishing + Worlds", "connection_style": "solid_green"},
+        {"name": "Boxy AI", "category": "Accelerated Creation", "connection_style": "solid_green"}
+      ],
+      "visual_note": "All nodes orbit VOXL center in a clean circle. Lines are solid green (connected). Arrows flow in a LOOP (circular) = value stays in system. Much calmer, more organized."
+    }
+  },
+
+  "key_quotes_for_investor_mode": [
+    {
+      "quote": "The demand isn't for more games, it's for creative social play — a behavior that doesn't exist at scale anywhere today. Roblox can't serve it. Minecraft doesn't have the platform layer. Dreams failed because Sony killed it and it was too complex.",
+      "source": "Claude Roblox VS Voxl.pdf p2-3",
+      "relevance": "Why more/better tools on existing platforms won't solve the dev pain"
+    },
+    {
+      "quote": "Platforms face a fundamental constraint problem. If anything is possible, choice paralysis. Constrain too much = drag-and-drop slop. Successful platforms choose possibility at the cost of complexity.",
+      "source": "voxl_pitch.pdf p7",
+      "relevance": "VOXL's voxel constraint is the key architectural insight — possibility WITHOUT complexity"
+    },
+    {
+      "quote": "The voxel constraint as a shared medium means every creator on VOXL starts from the same aesthetic foundation, which lowers the trust barrier and allows organic discovery across the long tail.",
+      "source": "Claude Roblox VS Voxl.pdf p2",
+      "relevance": "Why devs on VOXL don't face Roblox's discovery problem"
+    },
+    {
+      "quote": "You're not building Roblox 2.0. You're building the first platform where making things together IS the game. That's a new genre, not an iteration.",
+      "source": "Claude Roblox VS Voxl.pdf p3",
+      "relevance": "Reframes the dev pain as a genre problem, not a tooling problem"
+    }
+  ]
+}

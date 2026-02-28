@@ -1,0 +1,698 @@
+{
+  "slide": 10,
+  "title": "Differentiation — VOXL vs the Competitive Landscape",
+  "purpose": "Show that VOXL is not 'Roblox 2.0' or 'another marketplace.' It's a new genre: the first platform where making things together IS the game. Back this with a rigorous feature matrix, honest objection handling, and the critical insight from the Claude analysis — the real differentiation is runtime creation as a social experience, not better tools.",
+
+  "hero": {
+    "headline": "A New Genre, Not an Iteration.",
+    "sub": "VOXL isn't competing with Roblox for the same players. It's building the first platform where creation is the game — a behavior no major platform serves at scale.",
+    "source": "Claude Roblox VS Voxl.pdf p3 — 'That's a new genre, not an iteration. Say it that way.'"
+  },
+
+  "core_thesis": {
+    "title": "The Real Differentiation",
+    "statement": "The real differentiation isn't 'better tools.' It's runtime creation as a social experience itself.",
+    "explanation": "Roblox's creation happens in Studio — a separate, offline, developer-facing environment. You build a game, publish it, then people play it. The creation and the play are totally separated. That's not a product limitation, it's a fundamental architectural choice Roblox made. It cannot be undone without rebuilding everything. VOXL collapses that separation. Building IS playing. The creation loop IS the retention loop.",
+    "source": "Claude Roblox VS Voxl.pdf p1-2",
+    "supporting_quotes": [
+      {
+        "quote": "The real differentiation isn't 'better tools.' It's runtime creation as a social experience itself.",
+        "source": "Claude Roblox VS Voxl.pdf p1"
+      },
+      {
+        "quote": "The demand isn't for more games, it's for creative social play — a behavior that Roblox can't serve because of how it's built.",
+        "source": "Claude Roblox VS Voxl.pdf p2"
+      },
+      {
+        "quote": "You're not building Roblox 2.0. You're building the first platform where making things together is the game.",
+        "source": "Claude Roblox VS Voxl.pdf p3"
+      },
+      {
+        "quote": "The problem with 'Roblox Killers' is that they improve on the basis but don't differentiate enough in the ways that kids care about.",
+        "source": "FAQQQ.pdf p9"
+      },
+      {
+        "quote": "Even with AI acceleration, if you're not differentiated you have to directly compete for player attention with Roblox which is a losing battle.",
+        "source": "FAQQQ.pdf p9"
+      }
+    ]
+  },
+
+  "comparison_matrix": {
+    "title": "Feature Comparison Matrix",
+    "description": "Rigorous feature-by-feature comparison across 4 competitor categories + VOXL. Each cell is a status (yes/no/partial) with hover detail.",
+
+    "competitors": [
+      {
+        "id": "roblox",
+        "name": "Roblox",
+        "category": "Roblox-class UGC",
+        "color": "#FF4444",
+        "description": "Dominant UGC gaming platform. 70M+ DAU. Creation in separate Studio app. Lua scripting. Centralized marketplace with platform-controlled economics.",
+        "logo_note": "Roblox logo"
+      },
+      {
+        "id": "fortnite_uefn",
+        "name": "Fortnite UEFN",
+        "category": "Roblox-class UGC",
+        "color": "#FF6B35",
+        "description": "Epic's creator platform built on Unreal Engine. Professional-grade but complex. Verse scripting language. Limited marketplace. Islands model.",
+        "logo_note": "Fortnite Creative / UEFN logo"
+      },
+      {
+        "id": "minecraft",
+        "name": "Minecraft",
+        "category": "Minecraft / Modding",
+        "color": "#7BC67E",
+        "description": "The original voxel game. 170M+ monthly players. Modding ecosystem is massive but external. Marketplace has no remix/resale. Building is in-world but not social-first.",
+        "logo_note": "Minecraft logo"
+      },
+      {
+        "id": "asset_stores",
+        "name": "Unity/Sketchfab",
+        "category": "Asset Marketplaces",
+        "color": "#999999",
+        "description": "Professional 3D asset marketplaces. High quality, no platform distribution. Dev-to-dev sales. No end-user gameplay integration. No remix economy.",
+        "logo_note": "Unity Asset Store / Sketchfab"
+      },
+      {
+        "id": "web3_tools",
+        "name": "Zora / Foundation",
+        "category": "Web3 Creator Tools",
+        "color": "#9B59B6",
+        "description": "NFT / on-chain creator platforms. Strong on ownership and royalties. No gameplay, no platform distribution, no composability. Creator-to-collector, not creator-to-player.",
+        "logo_note": "Zora / Foundation logos"
+      },
+      {
+        "id": "voxl",
+        "name": "VOXL",
+        "category": "New Genre",
+        "color": "#FFD700",
+        "description": "Runtime social creation platform. Building IS the game. Composable voxel assets with on-chain provenance, enforceable derivative royalties, and platform distribution. A new genre.",
+        "logo_note": "VOXL logo"
+      }
+    ],
+
+    "dimensions": [
+      {
+        "id": "runtime_creation",
+        "label": "Runtime Creation (Build = Play)",
+        "description": "Can players create assets and worlds during live gameplay, as a social activity? Or is creation a separate, offline workflow?",
+        "critical": true,
+        "source": "Claude Roblox VS Voxl.pdf p1-2",
+        "cells": {
+          "roblox": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Creation in Roblox Studio — a separate, offline, developer-facing environment. You build a game, publish it, then people play it. Creation and play are totally separated. Fundamental architectural choice that cannot be undone without rebuilding everything.",
+            "source": "Claude Roblox VS Voxl.pdf p1"
+          },
+          "fortnite_uefn": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "UEFN is a desktop application (Unreal editor). Fortnite Creative mode allows some in-game building but limited to pre-made props. Not runtime asset creation.",
+            "source": "Industry knowledge"
+          },
+          "minecraft": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "Minecraft lets you build while in the world — that's the Minecraft leap. But it wasn't designed as a platform. No marketplace integration, no publish-from-gameplay, no economic loop. Building is isolated to your world.",
+            "source": "Claude Roblox VS Voxl.pdf p2"
+          },
+          "asset_stores": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Pure dev tools. Creation happens in Blender/Maya/Unity. Upload to marketplace. No gameplay context whatsoever."
+          },
+          "web3_tools": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Mint and list. No creation tools, no gameplay, no social experience."
+          },
+          "voxl": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "Building IS playing. Creation happens in the game world, in real time, socially. The creation loop is the retention loop. You see other players' creations, remix them, and publish — all without leaving the game.",
+            "source": "Claude Roblox VS Voxl.pdf p1-2, voxl_pitch.pdf p9"
+          }
+        }
+      },
+      {
+        "id": "derivative_royalties",
+        "label": "Enforceable Derivative Royalties",
+        "description": "When someone remixes your asset and sells the remix, do you automatically earn royalties? On-chain enforcement, not just a policy?",
+        "critical": true,
+        "source": "voxl_pitch.pdf p20",
+        "cells": {
+          "roblox": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "No remix royalties. Roblox Limiteds (2024) allow P2P resale with limited royalties, but no derivative/remix tracking. Platform controls economics entirely.",
+            "source": "voxl_pitch.pdf p20"
+          },
+          "fortnite_uefn": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Epic's engagement-based payout model. No per-asset royalties, no derivative tracking. Revenue share is platform-calculated, not creator-controlled."
+          },
+          "minecraft": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Minecraft Marketplace: no re-sale royalties, no remixing allowed. Creators sell once — that's it.",
+            "source": "voxl_pitch.pdf p20"
+          },
+          "asset_stores": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "One-time purchase. No resale, no derivative tracking. If someone buys your model and uses it in their game, you get nothing further."
+          },
+          "web3_tools": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "NFT platforms support resale royalties, but not derivative/remix royalties. If someone is 'inspired by' your NFT and creates a new one, there's no automatic link or payment. Plus, royalty enforcement has been weakened (Blur, OpenSea optional)."
+          },
+          "voxl": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "On-chain royalty cascade: 70% seller → 10% parent creator → 5% grandparent → 2.5% great-grandparent. Enforced by smart contract — the platform literally cannot change the split. Atomic multi-party settlement on every sale.",
+            "source": "voxl_pitch.pdf p20"
+          }
+        }
+      },
+      {
+        "id": "asset_composability",
+        "label": "Asset Composability (Inside Platform)",
+        "description": "Can assets from different creators be combined, remixed, and composed into new assets/worlds — within the platform, with provenance tracked?",
+        "critical": true,
+        "source": "voxl_pitch.pdf p15-16",
+        "cells": {
+          "roblox": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Assets are game-specific. You can't take a weapon from one Roblox game and use it in another. No cross-game composability. The Toolbox has some reusable assets but no provenance, no remix tracking, no economic chain.",
+            "source": "Industry knowledge"
+          },
+          "fortnite_uefn": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "UEFN has some prop libraries, but assets are primarily within your island. No cross-island composability or remix economy."
+          },
+          "minecraft": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "Mods are composable in the sense that multiple mods can run together, but there's no platform-level system for combining assets. No economic tracking of derivatives."
+          },
+          "asset_stores": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Assets are standalone files. You download them into your project. No in-platform composition, no provenance tracking after purchase."
+          },
+          "web3_tools": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "NFTs are standalone tokens. No mechanism for composing multiple NFTs into new ones with tracked provenance. Some experimental 'composable NFT' projects exist but none at scale."
+          },
+          "voxl": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "Every object is a primitive to be remixed. Vox Boxes are inherently composable — Intuitive, Modular, Recursive. Buy a mech, remix its colors, add new parts, publish as a new blueprint. The Asset Graph DAG tracks every derivation. Composability is the core mechanic, not a feature.",
+            "source": "voxl_pitch.pdf p11, p15 — 'every object is a primitive to be remixed'"
+          }
+        }
+      },
+      {
+        "id": "aesthetic_coherence",
+        "label": "Aesthetic Coherence / Trust",
+        "description": "Does the platform maintain visual consistency? Can players trust the quality of content they discover? Or is it aesthetically incoherent?",
+        "critical": true,
+        "source": "Claude Roblox VS Voxl.pdf p2",
+        "cells": {
+          "roblox": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Roblox's aesthetic is incoherent. Ultra-polished games next to MS Paint nightmares. This isn't just a vibe problem — it's a trust problem. Players don't know what quality to expect, so they stick to the top charts. Winner-take-all dynamics where small creators never break through because discovery is broken.",
+            "source": "Claude Roblox VS Voxl.pdf p2"
+          },
+          "fortnite_uefn": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "Better than Roblox due to Unreal Engine's baseline quality, but still wide variation. Epic curates featured islands which helps but limits discovery."
+          },
+          "minecraft": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "Minecraft's block aesthetic creates inherent coherence. Everything looks 'Minecraft.' This is actually one of its greatest strengths — similar to what VOXL achieves with voxels.",
+            "source": "Claude Roblox VS Voxl.pdf p2"
+          },
+          "asset_stores": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Wildly varying styles. A low-poly character next to a photorealistic prop. No aesthetic unity — it's a catalog, not a platform."
+          },
+          "web3_tools": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Maximally diverse. NFT platforms are aesthetically chaotic by design — any media type, any style. No coherence."
+          },
+          "voxl": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "The voxel constraint is the aesthetic moat. Every creator on VOXL starts from the same aesthetic foundation — voxel art. This lowers the trust barrier and allows organic discovery across the long tail. The real long-tail argument: not that you have more content, but that the content is legible. Curatorial discipline baked into the architecture (voxel constraints do this mechanically), not just the team's taste.",
+            "source": "Claude Roblox VS Voxl.pdf p2 — 'voxel art as shared medium is actually your strongest card'"
+          }
+        }
+      },
+      {
+        "id": "creation_speed",
+        "label": "Dev-Grade Velocity (5-Min Creation)",
+        "description": "How quickly can a new player go from zero to published, monetizable asset? Minutes, hours, or weeks?",
+        "critical": false,
+        "source": "voxl_pitch.pdf p16",
+        "cells": {
+          "roblox": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Weeks to months for a publishable game. Roblox Studio has a steep learning curve. Lua scripting required for anything beyond basic builds. The barrier is high enough that most players never create.",
+            "source": "Industry knowledge"
+          },
+          "fortnite_uefn": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "UEFN is a professional Unreal editor. Learning curve is substantial. Verse scripting required. Days to weeks for a basic island."
+          },
+          "minecraft": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "Block placement is instant and intuitive, but there's no publish pipeline. You build in your world. To create something 'shareable' requires external tooling (world downloads, maps, resource packs)."
+          },
+          "asset_stores": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Professional workflow: model in Blender/Maya (days-weeks), export, upload to marketplace. Not accessible to casual creators."
+          },
+          "web3_tools": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "Minting is fast, but you need to create the art elsewhere first. The platform is for distribution, not creation."
+          },
+          "voxl": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "5 minutes to create gives the player instant agency. Voxels simplify creation to the basics — no textures, no topology. Add Glyphs for behavior (drag-drop, no code). Tag, license, and publish to marketplace — listing feels like posting on a feed. Players Monetise as Fast as They Can Build.",
+            "source": "voxl_pitch.pdf p11, p16"
+          }
+        }
+      },
+      {
+        "id": "platform_distribution",
+        "label": "Platform Distribution (Built-In Audience)",
+        "description": "Does the platform provide built-in discovery and distribution to an active player base? Or is the creator responsible for finding their own audience?",
+        "critical": false,
+        "source": "voxl_pitch.pdf p15",
+        "cells": {
+          "roblox": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "Massive built-in audience (70M+ DAU). Top charts, search, recommendations. Strong distribution — but winner-take-all dynamics favor established creators.",
+            "source": "Industry knowledge"
+          },
+          "fortnite_uefn": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "Huge player base through Fortnite. Discovery through the in-game browser. Epic curates featured islands."
+          },
+          "minecraft": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "Marketplace has some distribution but limited. Most discovery happens externally (YouTube, forums, word of mouth). Mods distribute through CurseForge/Modrinth."
+          },
+          "asset_stores": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "Professional dev audience. Decent search/browse. But the audience is developers, not end-users/players. Limited market size."
+          },
+          "web3_tools": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Minimal built-in distribution. Creator brings their own audience (Twitter, Discord). Platform provides a listing, not discovery."
+          },
+          "voxl": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "In development. Marketplace + Atlas provide the distribution layer. Boxy ML powers recommendations. However, the audience doesn't exist yet — must be built. Phased: 5K DAU (Seed) → 40K → 100K.",
+            "source": "pathtovoxl.pdf p3"
+          }
+        }
+      },
+      {
+        "id": "on_chain_settlement",
+        "label": "On-Chain Settlement / Provenance",
+        "description": "Are asset ownership, provenance, and transactions settled on a public blockchain? Or is everything centralized and platform-controlled?",
+        "critical": false,
+        "source": "voxl_pitch.pdf p19-20",
+        "cells": {
+          "roblox": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Fully centralized. Roblox controls all economics. Platform can change revenue splits, delist assets, or modify terms unilaterally. Creators have no verifiable ownership.",
+            "source": "Industry knowledge"
+          },
+          "fortnite_uefn": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Fully centralized by Epic Games. Engagement-based payouts calculated by Epic. No on-chain anything."
+          },
+          "minecraft": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Centralized Microsoft marketplace. No blockchain. No verifiable ownership beyond your purchase receipt."
+          },
+          "asset_stores": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "Standard e-commerce. License agreements, not ownership. Centralized platforms."
+          },
+          "web3_tools": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "Full on-chain provenance, ownership, and settlement. This is their core value proposition. However, royalty enforcement has weakened across the NFT ecosystem (marketplace wars eroding creator royalties)."
+          },
+          "voxl": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "Sui mainnet. Asset provenance in a DAG. License enforcement via smart contracts. Atomic multi-party royalty settlement. Creators trust the contract, not the company. Combines Web3's ownership guarantees with an actual game platform.",
+            "source": "voxl_pitch.pdf p19-20, pathtovoxl.pdf p3"
+          }
+        }
+      },
+      {
+        "id": "ip_enforcement",
+        "label": "IP Enforcement / License Control",
+        "description": "Can creators set and enforce usage rights on their assets? Are licenses respected across the platform, not just by convention?",
+        "critical": false,
+        "source": "voxl_pitch.pdf p15",
+        "cells": {
+          "roblox": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "DMCA takedowns exist but are reactive. No proactive license enforcement. Asset theft is common. Platform polices after the fact, not by design."
+          },
+          "fortnite_uefn": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "Epic controls what props/assets are available. Limited creator IP control. Content is within Epic's ecosystem."
+          },
+          "minecraft": {
+            "status": "no",
+            "icon": "cross",
+            "detail": "No license enforcement within the game. Mods are shared freely. Marketplace has basic terms but no technical enforcement."
+          },
+          "asset_stores": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "License terms exist (Standard vs Extended) but enforcement is legal, not technical. If someone violates the license, you sue them."
+          },
+          "web3_tools": {
+            "status": "partial",
+            "icon": "warning",
+            "detail": "On-chain ownership is verifiable but licensing is mostly off-chain convention. CC0 vs All Rights Reserved is stated but not enforced by code."
+          },
+          "voxl": {
+            "status": "yes",
+            "icon": "check",
+            "detail": "4 license presets (Open Remix, Commercial, Non-Commercial, Collector Only) enforced at the smart contract level. You literally cannot list a 'Collector Only' asset for remixing — the contract prevents it. License travels with the asset permanently.",
+            "source": "voxl_pitch.pdf p15, slide_07 data"
+          }
+        }
+      }
+    ]
+  },
+
+  "objection_handler": {
+    "title": "\"Why Not Just...\" — Objection Handler",
+    "description": "Clickable cards addressing the most common investor objections. Each card has the objection, the honest response, and the critical insight.",
+
+    "objections": [
+      {
+        "id": "why_not_roblox",
+        "category": "Roblox-class",
+        "objection": "Why not just use Roblox? They have 70M+ DAU and a massive creator ecosystem.",
+        "short_answer": "Roblox is for passive play. VOXL is for creative social play.",
+        "full_response": {
+          "weak_argument": "VOXL gives creators better tools. — This is an iteration argument. The 1kx investor correctly identified that Roblox already has enough supply of UGC — there are hundreds of thousands of games on the platform. Adding more games with better tools doesn't solve a consumer problem.",
+          "strong_argument": "Roblox's creation happens in Studio — a separate, offline, developer-facing environment. You build a game, publish it, then people play it. The creation and the play are totally separated. That's a fundamental architectural choice Roblox made. It cannot be undone without rebuilding everything. VOXL collapses that separation. Building IS playing. The creation loop IS the retention loop. That's a genuinely new user behavior, not an iteration.",
+          "user_demand": "The demand isn't for more games, it's for creative social play — a behavior that Roblox can't serve because of how it's built.",
+          "economic_gap": "Roblox takes 30%+ platform fee, controls all economics, no remix royalties, no derivative tracking. Creators have no ownership rights — platform can delist at will.",
+          "source": "Claude Roblox VS Voxl.pdf p1-2, FAQQQ.pdf p8-9"
+        },
+        "key_quotes": [
+          "The problem with 'Roblox Killers' is that they improve on the basis but don't differentiate enough in the ways that kids care about.",
+          "Even with AI acceleration, if you're not differentiated you have to directly compete for player attention with Roblox which is a losing battle.",
+          "Players shouldn't have to choose between VOXL and Roblox. They should already know what they want to play."
+        ]
+      },
+      {
+        "id": "why_not_minecraft",
+        "category": "Minecraft / Modding",
+        "objection": "Minecraft already lets you build in-game with blocks. How is VOXL different?",
+        "short_answer": "Minecraft let you build while in the world. VOXL makes building the game itself — with an economy.",
+        "full_response": {
+          "what_minecraft_proved": "Minecraft proved the Minecraft leap — you build while in the world. But it wasn't designed as a platform. No marketplace integration, no publish-from-gameplay, no economic loop. Building is isolated to your world or server.",
+          "what_voxl_adds": "VOXL takes the Minecraft leap further. It's not just 'build while in the world' — it's 'building is the game, and the economy rewards it.' Every creation becomes a tradeable, remixable blueprint. The marketplace is integrated, not bolted on. And the voxel constraint creates the same aesthetic coherence that makes Minecraft's content legible.",
+          "modding_gap": "Minecraft's modding ecosystem is massive but external. CurseForge, resource packs, map downloads — none of this has economic infrastructure. Modders create for free. Minecraft Marketplace has no re-sale royalties, no remixing allowed. Creators sell once — that's it.",
+          "dreams_cautionary": "Dreams (PS4/5) attempted social creation but failed — Sony killed it and it was too complex. The creation tools need to be radically simple (voxels) to work at scale.",
+          "source": "Claude Roblox VS Voxl.pdf p2, voxl_pitch.pdf p20"
+        }
+      },
+      {
+        "id": "why_not_asset_store",
+        "category": "Asset Marketplaces",
+        "objection": "Unity Asset Store, Sketchfab, and TurboSquid already have massive 3D asset marketplaces. Why would creators choose VOXL?",
+        "short_answer": "Asset stores are catalogs. VOXL is a platform where the assets live, play, and earn.",
+        "full_response": {
+          "fundamental_difference": "Asset stores sell files. Developers download .fbx and .obj files into their projects. There's no gameplay, no social experience, no persistent world where the assets exist. The assets are raw materials, not living creations.",
+          "economic_gap": "One-time purchase, no resale, no derivative tracking. If someone buys your model and uses it in a game that earns millions, you get the one-time purchase price. No downstream economics.",
+          "audience_gap": "The audience is professional developers, not players. The total addressable market is narrow. VOXL's audience is every player — because every player is a potential creator.",
+          "composability_gap": "Asset stores have no in-platform composition. You download standalone files. In VOXL, assets are composable primitives that combine inside the game world, with provenance tracked and royalties flowing.",
+          "source": "voxl_pitch.pdf p15-16"
+        }
+      },
+      {
+        "id": "why_not_web3",
+        "category": "Web3 Creator Tools",
+        "objection": "Zora, Foundation, and other Web3 platforms already offer on-chain creator royalties. What does VOXL add?",
+        "short_answer": "Web3 tools have ownership without utility. VOXL has ownership WITH a game platform.",
+        "full_response": {
+          "what_web3_proved": "NFTs proved the signal was real: people want verifiable ownership and creator royalties. The execution was wrong — speculation, gas fees, complexity, and zero utility beyond collectibility.",
+          "what_voxl_fixes": "VOXL takes the signal (ownership, royalties) and fixes the execution: hidden blockchain, fiat interface, kid-friendly, and actual utility inside a game. The assets DO something — they're playable, remixable, composable game primitives.",
+          "royalty_enforcement": "Web3 royalty enforcement has weakened. Blur and OpenSea moved to optional royalties. VOXL enforces royalties at the smart contract level — atomic, unavoidable, part of every transaction.",
+          "platform_distribution": "Web3 tools have no built-in audience. Creators bring their own following. VOXL provides the platform, the players, and the discovery engine (marketplace + Boxy ML).",
+          "derivative_tracking": "NFT platforms track resale royalties but NOT derivative/remix royalties. If someone is 'inspired by' your NFT and creates a new one, there's no link. VOXL's Asset Graph DAG tracks every derivation and routes royalties upstream automatically.",
+          "source": "voxl_pitch.pdf p20 — 'NFTs failed - we think they were a signal'"
+        }
+      }
+    ]
+  },
+
+  "differentiation_bullets": {
+    "title": "Four Pillars of Differentiation",
+    "description": "The four structural advantages that compound together. No competitor has all four.",
+
+    "bullets": [
+      {
+        "number": 1,
+        "label": "Runtime Social Creation",
+        "tagline": "Building IS the Game",
+        "color": "#FFD700",
+        "icon": "cube_sparkle",
+        "summary": "The creation loop is the retention loop. No separate editor, no offline workflow, no publish-and-wait. You build, play, and trade in the same real-time social environment.",
+        "evidence": [
+          "Roblox creation is in Studio (separate, offline) — fundamental architectural split that can't be undone",
+          "Minecraft lets you build in-world but has no platform/economic integration",
+          "Dreams attempted this but failed (complexity + Sony killed it)",
+          "VOXL: 5 minutes from idea to published, tradeable blueprint — all in-game"
+        ],
+        "why_it_compounds": "When creation IS gameplay, every player is a potential creator. This grows the supply side of the marketplace automatically — the opposite of Roblox's ~2% creator rate.",
+        "source": "Claude Roblox VS Voxl.pdf p1-2, voxl_pitch.pdf p9, p16"
+      },
+      {
+        "number": 2,
+        "label": "Compounding Creator Economics",
+        "tagline": "Earn Forever, Not Once",
+        "color": "#00D4AA",
+        "icon": "chart_compound",
+        "summary": "On-chain royalty cascade means creators earn on every downstream sale and remix. One popular asset can generate 14.7× the direct sale price through compound earnings. The more the ecosystem grows, the more every creator earns.",
+        "evidence": [
+          "Royalty cascade: 70% seller → 10% parent → 5% grandparent → 2.5% great-grandparent",
+          "Alice's White Mech example: 350 Bytes direct sale → 5,150 Bytes total compound (14.7×)",
+          "Roblox: no derivative royalties. Minecraft: no resale royalties. Web3: derivative tracking broken",
+          "Atomic multi-party settlement — single transaction, no escrow, no trust required"
+        ],
+        "why_it_compounds": "Creators are incentivized to create high-quality remixable assets (not just end products), because their downstream earnings scale with ecosystem activity. Quality begets remixes begets royalties begets more quality.",
+        "source": "voxl_pitch.pdf p20, slide_07 data"
+      },
+      {
+        "number": 3,
+        "label": "Asset Composability Inside Platform",
+        "tagline": "Every Object is a Building Block",
+        "color": "#4A90D9",
+        "icon": "puzzle_piece",
+        "summary": "Every creation is a composable primitive that can be remixed, combined, and deployed inside the game. Vox Boxes are Intuitive, Modular, and Recursive — they work at every scale from individual voxels to entire worlds.",
+        "evidence": [
+          "Voxels simplify creation to basics — no textures, no topology",
+          "Glyphs add behavior without code — object-specific physics modifiers",
+          "Every creation becomes the blueprint for the next, compounding from single object → world scale",
+          "Marketplace integrates knowledge with motivation to build and connect"
+        ],
+        "why_it_compounds": "Composability creates a network effect on the supply side. More assets → more possible combinations → more new assets → richer ecosystem. Each asset multiplies the creative possibilities for every other asset.",
+        "source": "voxl_pitch.pdf p11, p15-16"
+      },
+      {
+        "number": 4,
+        "label": "Aesthetic Coherence as Moat",
+        "tagline": "Voxel Constraint = Trust + Discovery",
+        "color": "#FF6B35",
+        "icon": "eye_sparkle",
+        "summary": "The voxel constraint creates a coherent visual language across the entire platform. Every creator starts from the same aesthetic foundation. This enables organic long-tail discovery — something Roblox's incoherent aesthetic fundamentally breaks.",
+        "evidence": [
+          "Roblox: ultra-polished games next to MS Paint nightmares. Trust problem, not just vibe problem",
+          "Roblox: players stick to top charts because discovery is broken → winner-take-all dynamics",
+          "VOXL: voxel constraint = shared medium → all content is legible → organic discovery",
+          "Nintendo framing: compete on world/aesthetic, not specs or content volume. Curatorial discipline baked into architecture"
+        ],
+        "why_it_compounds": "Aesthetic coherence enables fair discovery. When every creation looks like it belongs, small creators can compete with established ones. This is how you build a healthy long tail — and a long tail is what makes an economy sustainable.",
+        "source": "Claude Roblox VS Voxl.pdf p2"
+      }
+    ]
+  },
+
+  "critical_analysis": {
+    "title": "Honest Assessment (From External Analysis)",
+    "description": "Key insights from the Claude Roblox VS Voxl analysis document. Included in Investor mode for maximum transparency — shows the team takes criticism seriously.",
+
+    "insights": [
+      {
+        "topic": "The YouTube analogy doesn't hold",
+        "content": "YouTube wasn't 'better tools for creators' — it was the elimination of a gatekeeping bottleneck. Anyone with a camera could publish globally overnight. The content (vlogs, gameplay, tutorials) genuinely didn't exist on TV because TV had no format for it. The medium enabled a new form of human expression. VOXL's argument can't be 'better tools than Roblox' — it must be 'new behavior that Roblox can't serve.'",
+        "source": "Claude Roblox VS Voxl.pdf p1",
+        "implication": "Lead with the new behavior (creative social play), not the better tools."
+      },
+      {
+        "topic": "The iPhone vs BlackBerry framing is close but not right",
+        "content": "The iPhone found the non-BlackBerry user who had a latent need. BlackBerry users weren't underserved by their keyboards. Non-BlackBerry users were underserved by phones in general. For VOXL to be the iPhone of gaming, you can't be building for Roblox users who are already satisfied. You need to find the non-Roblox user who has a latent need that Roblox fundamentally cannot serve.",
+        "source": "Claude Roblox VS Voxl.pdf p1",
+        "implication": "Target the non-Roblox user with a latent need for creative social play."
+      },
+      {
+        "topic": "The voxel aesthetic is undersold",
+        "content": "The voxel art as shared medium is actually VOXL's strongest card, and it's being undersold. Voxel constraints create aesthetic coherence. When everything shares a visual language, the platform develops a culture. Roblox's aesthetic is incoherent — ultra-polished next to MS Paint. This isn't just a vibe problem — it's a trust problem and a discovery problem. The voxel constraint means every creator starts from the same foundation, lowering trust barriers and enabling organic long-tail discovery.",
+        "source": "Claude Roblox VS Voxl.pdf p2",
+        "implication": "Elevate the voxel aesthetic from 'art style choice' to 'structural competitive advantage.'"
+      },
+      {
+        "topic": "The honest problem with the current pitch",
+        "content": "You have the ingredients of a genuinely differentiated argument but you're not making it clearly. You're leading with creator tool improvements and the blockchain ownership angle, which both sound like features. The real thesis — runtime social creation as a new user behavior, enabled by a coherent visual medium — is buried or implicit.",
+        "source": "Claude Roblox VS Voxl.pdf p3",
+        "implication": "This slide specifically exists to fix that. Lead with the thesis, not the features."
+      },
+      {
+        "topic": "New genre, not iteration",
+        "content": "The answer to 1kx's question 'where is the user demand?' is: the demand is from people who want to play at creating together in real time — a behavior that doesn't exist at scale anywhere today. Roblox can't serve it. Minecraft doesn't have the platform layer. Dreams failed because Sony killed it and it was too complex. VOXL is the first platform where making things together is the game.",
+        "source": "Claude Roblox VS Voxl.pdf p3",
+        "implication": "Frame VOXL as creating a new category, not entering an existing one."
+      }
+    ]
+  },
+
+  "positioning_statement": {
+    "title": "Positioning Statement",
+    "one_liner": "VOXL isn't Roblox 2. It's the first platform where making things together IS the game.",
+    "expanded": "Players shouldn't have to choose between VOXL and Roblox. They should already know what they want to play. VOXL creates a new genre — runtime social creation with compounding economics — that no existing platform can serve without rebuilding from scratch.",
+    "anti_positioning": [
+      "NOT 'Roblox but better' — that's an iteration, not a differentiation",
+      "NOT 'another asset marketplace' — we have a game platform, not a catalog",
+      "NOT 'blockchain gaming' — blockchain is infrastructure, invisible to players",
+      "NOT 'Minecraft with economy' — Minecraft has no platform layer"
+    ],
+    "source": "Claude Roblox VS Voxl.pdf p3, FAQQQ.pdf p8-10"
+  },
+
+  "modes": {
+    "presenter": {
+      "description": "Comparison matrix with clean icons (check/cross/warning) + 4 differentiation bullets. Compact, scannable. No objection handler, no critical analysis.",
+      "show_matrix": true,
+      "show_bullets": true,
+      "show_objection_handler": false,
+      "show_critical_analysis": false,
+      "show_positioning": true,
+      "matrix_detail_on_hover": false,
+      "bullet_auto_expand": false
+    },
+    "investor": {
+      "description": "Full matrix with hover details and source citations. Objection handler cards expanded. Critical analysis section visible (shows the team takes honest feedback seriously). All differentiation bullets expandable with full evidence.",
+      "show_matrix": true,
+      "show_bullets": true,
+      "show_objection_handler": true,
+      "show_critical_analysis": true,
+      "show_positioning": true,
+      "matrix_detail_on_hover": true,
+      "bullet_auto_expand": false
+    },
+    "builder": {
+      "description": "Matrix cells editable (change status, edit detail text). Competitors can be added or removed. Objections editable. New differentiation bullets addable.",
+      "show_matrix": true,
+      "show_bullets": true,
+      "show_objection_handler": true,
+      "show_critical_analysis": true,
+      "show_positioning": true,
+      "editable_matrix": true,
+      "editable_objections": true,
+      "editable_bullets": true,
+      "add_remove_competitors": true
+    }
+  },
+
+  "design_spec": {
+    "route": "/differentiation",
+    "background": "#0D0D0D",
+    "font": "monospace",
+    "matrix_style": {
+      "header_row": "#1A1A2E with competitor name + color accent",
+      "voxl_column": "highlighted with #FFD700 border + subtle glow",
+      "check_icon": "✅ green #00C853",
+      "cross_icon": "❌ red #FF4444",
+      "warning_icon": "⚠️ yellow #FFB300",
+      "cell_hover": "expand to show detail text + source citation"
+    },
+    "objection_card_style": {
+      "background": "#1A1A2E",
+      "border": "1px solid #333",
+      "hover_border": "competitor category color",
+      "expanded_state": "slide-down with full response"
+    },
+    "bullet_card_style": {
+      "background": "#1A1A2E",
+      "accent": "bullet color as left border",
+      "number": "large, colored",
+      "expanded": "evidence list + compound explanation"
+    }
+  },
+
+  "metadata": {
+    "data_sources": [
+      "Claude Roblox VS Voxl.pdf — ALL 3 pages (critical competitive analysis)",
+      "FAQQQ.pdf p8-10 — 'Roblox Killers' positioning, own lane, coexistence",
+      "voxl_pitch.pdf p9 — Digital Lego for Making Games in Real Time",
+      "voxl_pitch.pdf p10 — One Formula (simple objects + simple rules + social marketplace)",
+      "voxl_pitch.pdf p11 — Universal Language (Intuitive, Modular, Recursive)",
+      "voxl_pitch.pdf p12 — Game Logic Follows (Glyphs)",
+      "voxl_pitch.pdf p15 — Marketplace for Sharing and Discovery",
+      "voxl_pitch.pdf p16 — Economic Flywheel (Voxels × Blueprints × Marketplace)",
+      "voxl_pitch.pdf p20 — Economy Unlocked by Web3 (competitor trends)"
+    ],
+    "key_document": "Claude Roblox VS Voxl.pdf — This 24KB document is the single most important source for this slide. Every core insight comes from it.",
+    "video_references": [],
+    "image_references": [],
+    "note": "This slide is text/matrix-heavy. No video or image assets — pure analysis and positioning."
+  }
+}

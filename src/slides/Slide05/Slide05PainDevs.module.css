@@ -1,0 +1,247 @@
+.slide {
+  background: var(--bg);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* ---- Pain Cards ---- */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-2xl);
+}
+
+.painCard {
+  border-left: 4px solid;
+}
+
+.cardHeadline {
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.cardBody {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: var(--space-md);
+}
+
+.kicker {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--muted);
+  line-height: 1.4;
+  margin-top: auto;
+}
+
+.contrastBox {
+  padding: var(--space-sm) var(--space-md);
+  background: rgba(0, 204, 102, 0.06);
+  border-left: 3px solid #00CC66;
+  border-radius: var(--radius);
+}
+
+.contrastDetail {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ---- Time Comparison ---- */
+.timeSection {
+  margin-bottom: var(--space-2xl);
+}
+
+.timeSectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--text);
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.timelineTrack {
+  margin-bottom: var(--space-md);
+}
+
+.trackLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  margin-bottom: var(--space-xs);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.trackLabelText {
+  color: var(--text);
+}
+
+.trackDuration {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.trackBar {
+  display: flex;
+  border-radius: var(--radius);
+  overflow: hidden;
+  height: 52px;
+}
+
+.trackStep {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--space-xs) var(--space-sm);
+  color: #fff;
+  min-width: 0;
+  transition: opacity 0.2s;
+}
+
+.trackStep:hover {
+  opacity: 0.9;
+}
+
+.stepName {
+  font-family: var(--font-pixel);
+  font-size: 0.95rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stepDuration {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.speedBadge {
+  text-align: center;
+  margin: var(--space-md) 0;
+}
+
+.speedBadgeInner {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+  color: #00CC66;
+  background: rgba(0, 204, 102, 0.1);
+  padding: var(--space-sm) var(--space-xl);
+  border-radius: var(--radius-xl);
+  border: 2px solid #00CC66;
+}
+
+/* ---- Ecosystem Diagram ---- */
+.diagramSection {
+  text-align: center;
+}
+
+.diagramSectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--text);
+  margin-bottom: var(--space-md);
+}
+
+.toggleWrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--space-lg);
+}
+
+.diagramCanvas {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.diagram {
+  width: 100%;
+  height: auto;
+}
+
+/* ---- SVG text classes ---- */
+.svgLabelLg {
+  font-family: var(--font-pixel);
+  font-size: 18px;
+  fill: var(--text);
+  font-weight: bold;
+}
+
+.svgLabel {
+  font-family: var(--font-pixel);
+  font-size: 14px;
+  fill: var(--text);
+}
+
+.svgLabelSm {
+  font-family: var(--font-body);
+  font-size: 12px;
+  fill: var(--muted);
+}
+
+.svgLabelVoxl {
+  font-family: var(--font-pixel);
+  font-size: 22px;
+  fill: var(--color-voxl-blue);
+  font-weight: bold;
+}
+
+.svgCaption {
+  font-family: var(--font-body);
+  font-size: 14px;
+  fill: var(--muted);
+}
+
+.svgCaptionGreen {
+  font-family: var(--font-body);
+  font-size: 14px;
+  fill: #22c55e;
+  font-weight: bold;
+}
+
+/* ---- Investor Quotes ---- */
+.quotesSection {
+  margin-top: var(--space-2xl);
+}
+
+.quoteCard {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  padding: var(--space-md);
+  background: var(--surface);
+  border-left: 3px solid var(--color-voxl-blue);
+  border-radius: var(--radius);
+  margin-bottom: var(--space-md);
+}
+
+.quoteSource {
+  display: block;
+  font-style: normal;
+  font-family: var(--font-pixel);
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: var(--space-xs);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .cardsGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,50 @@
+.funnel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.title {
+  font-family: var(--font-pixel);
+  font-size: 0.875rem;
+  margin-bottom: var(--space-sm);
+}
+
+.stage {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  justify-content: center;
+}
+
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  color: white;
+  min-height: 36px;
+  transition: width 0.5s ease;
+}
+
+.label {
+  font-family: var(--font-micro);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+.value {
+  font-family: var(--font-pixel);
+  font-size: 0.8rem;
+}
+
+.rate {
+  font-family: var(--font-micro);
+  font-size: 0.8rem;
+  color: var(--muted);
+  white-space: nowrap;
+  min-width: 40px;
+}

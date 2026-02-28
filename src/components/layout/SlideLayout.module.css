@@ -1,0 +1,38 @@
+.slide {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-2xl) var(--space-lg);
+}
+
+.content {
+  width: 100%;
+  max-width: var(--slide-max-width);
+}
+
+.fullContent {
+  width: 100%;
+}
+
+/* Variants */
+.default {
+  background: var(--bg);
+}
+
+.hero {
+  background: var(--bg-sky);
+  background-image: url('/assets/shared/background.png');
+  background-size: cover;
+  background-position: center;
+  color: var(--text-on-dark);
+}
+
+.dark {
+  background: #111111;
+  color: var(--text-on-dark);
+}
+
+.full {
+  padding: 0;
+}

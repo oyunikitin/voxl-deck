@@ -1,0 +1,423 @@
+.slide {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: var(--space-xl) 0;
+}
+
+.headline {
+  font-family: var(--font-pixel);
+  font-size: 2.2rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.sub {
+  font-family: var(--font-body);
+  color: var(--muted);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Funnels */
+.sectionTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.3rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.funnelsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+@media (max-width: 900px) {
+  .funnelsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.funnelColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.funnelTitle {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  margin: 0 0 var(--space-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.funnelColorDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.funnelStages {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.funnelStage {
+  position: relative;
+}
+
+.funnelBar {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 36px;
+  transition: width var(--transition-base);
+}
+
+.funnelBarLabel {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.funnelBarValue {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: white;
+  white-space: nowrap;
+}
+
+.funnelRate {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  text-align: center;
+  padding: 2px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.funnelRateArrow {
+  font-size: 1rem;
+}
+
+.funnelSummary {
+  margin-top: var(--space-md);
+  padding: var(--space-sm);
+  background: var(--surface);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.funnelOverall {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.funnelInsight {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+/* Cross-Funnel Bridge */
+.bridgeSection {
+  padding: var(--space-lg);
+  border: 2px solid var(--color-voxl-gold);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 215, 0, 0.04);
+  text-align: center;
+}
+
+.bridgeTitle {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+  margin: 0 0 var(--space-md);
+}
+
+.bridgeFlow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.bridgeFlowLabel {
+  font-family: var(--font-pixel);
+  font-size: 1.2rem;
+}
+
+.bridgeFlowArrow {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--color-voxl-gold);
+}
+
+.bridgeBenchmarks {
+  display: flex;
+  gap: var(--space-xl);
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: var(--space-md);
+}
+
+.benchmarkItem {
+  text-align: center;
+}
+
+.benchmarkValue {
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  display: block;
+}
+
+.benchmarkLabel {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  display: block;
+}
+
+.bridgeHighlight {
+  display: inline-block;
+  background: var(--color-voxl-gold);
+  color: var(--text);
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  padding: 4px 12px;
+  border-radius: 4px;
+}
+
+.bridgeExplanation {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-top: var(--space-md);
+  line-height: 1.5;
+}
+
+/* KPI Dashboard */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+@media (max-width: 900px) {
+  .kpiGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .kpiGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.kpiCard {
+  padding: var(--space-md);
+}
+
+.kpiHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.kpiIcon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  color: white;
+}
+
+.kpiLabel {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.kpiValue {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--muted);
+  margin: var(--space-sm) 0;
+  text-align: center;
+}
+
+.sparklineRow {
+  margin: var(--space-sm) 0;
+  display: flex;
+  justify-content: center;
+}
+
+.kpiTarget {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  text-align: center;
+  margin: var(--space-xs) 0;
+}
+
+.kpiStatus {
+  text-align: center;
+}
+
+.kpiStatusBadge {
+  display: inline-block;
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: white;
+  background: var(--muted);
+}
+
+/* KPI phase targets */
+.kpiPhaseTargets {
+  margin-top: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.kpiPhaseItem {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+/* North Star */
+.northStarGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .northStarGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.northStarCard {
+  padding: var(--space-lg);
+  text-align: center;
+}
+
+.northStarPhase {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.northStarMetric {
+  font-family: var(--font-pixel);
+  font-size: 1.1rem;
+  color: var(--text);
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.northStarTarget {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: var(--space-sm);
+}
+
+.northStarRationale {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.currentBadge {
+  display: inline-block;
+  background: var(--color-voxl-blue);
+  color: white;
+  font-family: var(--font-micro);
+  font-size: 1rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-top: var(--space-xs);
+}
+
+/* Summary Table */
+.summaryTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-body);
+  font-size: 1rem;
+}
+
+.summaryTable th {
+  font-family: var(--font-micro);
+  font-size: 1.05rem;
+  color: var(--muted);
+  text-align: left;
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 2px solid var(--border);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.summaryTable td {
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.personaDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: var(--space-xs);
+}
+
+.crossFunnelRow {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--text);
+  padding: var(--space-md);
+  background: rgba(255, 215, 0, 0.06);
+  border-radius: var(--radius);
+  margin-top: var(--space-md);
+  text-align: center;
+}
